@@ -1,0 +1,272 @@
+.sectionContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 100px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 250px 0px 0px;
+  background-color: var(--background-primary);
+}
+.static {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 0 98px;
+   margin: 0 auto;
+}
+.headerContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 32px;
+  width: 50%;
+  text-align: right;
+}
+.headerContainer h2 {
+  font-family: var(--font-family-titles);
+  font-size: var(--font-title-xl);
+  width: 80%;
+}
+.headerContainer h3 {
+  font-family: var(--font-family-base);
+  font-size: var(--font-p-m);
+  line-height: 30px;
+  width: 80%;
+}
+.partnersContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 26px;
+}
+.twoCards {
+  display: flex;
+  flex-direction: row;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 26px;
+  width: 100%;
+}
+
+.certus {
+  max-width: 800px;
+  width: 100%;
+  align-self: stretch;
+}
+.customCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center !important;
+  justify-content: center !important;
+  align-self: stretch;
+  max-width: 800px;
+  max-height: 250px;
+  height: auto;
+}
+.customCard img {
+  width: 80px;
+  display: flex;
+  align-items: center !important;
+  justify-content: center !important;
+}
+.marqueeContainer {
+  margin-top: 224px;
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+.twoCards :global(.card-title) {
+  text-align: center;
+  width: 60%;
+}
+.certus :global(.card-title) {
+  text-align: center;
+  width: 15%;
+}
+
+/* ==========================================
+   BREAKPOINTS 
+   ========================================== */
+
+/* --- SMALLER MOBILES --- */
+@media (max-width: 345px) {
+.sectionContainer {
+  gap: 100px;
+  padding: 150px 0px 0px;
+}
+.static {
+  flex-direction: column-reverse;
+  align-items: flex-start;
+  gap: 54px;
+  padding: 0 20px;
+}
+.headerContainer {
+  align-items: flex-start;
+  gap: 0px;
+  width: 100%;
+  text-align: left;
+}
+.headerContainer h2 {
+  font-size: var(--font-title-l);
+  width: 100%;
+}
+.headerContainer h3 {
+  font-size: var(--font-p-s);
+  width: 100%;
+}
+.customCard img {
+  width: 60px;
+}
+.marqueeContainer {
+  margin-top: 150px;
+}
+.twoCards :global(.card-title) {
+  text-align: center;
+  width: 100%;
+}
+.certus :global(.card-title) {
+  text-align: center;
+  width: 20%;
+}
+
+}
+
+/* --- MOBILE ---  */
+@media (min-width: 346px) and (max-width: 480px) {
+.sectionContainer {
+  gap: 100px;
+  padding: 150px 0px 0px;
+}
+.static {
+  flex-direction: column-reverse;
+  align-items: flex-start;
+  gap: 54px;
+  padding: 0 20px;
+}
+.headerContainer {
+  align-items: flex-start;
+  gap: 0px;
+  width: 100%;
+  text-align: left;
+}
+.headerContainer h2 {
+  font-size: var(--font-title-l);
+  width: 100%;
+}
+.headerContainer h3 {
+  font-size: var(--font-p-m);
+  width: 90%;
+}
+.customCard img {
+  width: 70px;
+}
+.marqueeContainer {
+  margin-top: 150px;
+}
+.twoCards :global(.card-title) {
+  text-align: center;
+  width: 100%;
+}
+.certus :global(.card-title) {
+  text-align: center;
+  width: 50%;
+}
+}
+/* --- MOBILE LARGE / PHABLETS ---  */
+@media screen and (min-width: 481px) and (max-width: 767px) {
+.sectionContainer {
+  gap: 100px;
+  padding: 150px 0px 0px;
+}
+.static {
+  flex-direction: column-reverse;
+  align-items: flex-start;
+  gap: 54px;
+  padding: 0 20px;
+}
+.headerContainer {
+  align-items: flex-start;
+  gap: 0px;
+  width: 100%;
+  text-align: left;
+}
+.headerContainer h2 {
+  font-size: var(--font-title-l);
+  width: 100%;
+}
+.headerContainer h3 {
+  font-size: var(--font-p-m);
+  width: 90%;
+}
+.customCard img {
+  width: 70px;
+}
+.marqueeContainer {
+  margin-top: 150px;
+}
+.twoCards :global(.card-title) {
+  text-align: center;
+  width: 100%;
+}
+.certus :global(.card-title) {
+  text-align: center;
+  width: 50%;
+}
+}
+
+/* ---  TABLETS PORTRAIT ---  */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+.sectionContainer {
+  gap: 100px;
+  padding: 150px 0px 0px;
+}
+.static {
+  flex-direction: column-reverse;
+  align-items: center;
+  margin: 0 auto;
+  gap: 54px;
+  padding: 0 20px;
+}
+.headerContainer {
+  align-items: center;
+  gap: 0px;
+  width: 80%;
+  text-align: center;
+}
+.headerContainer h2 {
+  font-size: var(--font-title-l);
+  width: 100%;
+}
+.headerContainer h3 {
+  font-size: var(--font-p-m);
+  width: 90%;
+}
+.customCard img {
+  width: 70px;
+}
+.marqueeContainer {
+  margin-top: 150px;
+}
+.twoCards :global(.card-title) {
+  text-align: center;
+  width: 100%;
+}
+.certus :global(.card-title) {
+  text-align: center;
+  width: 50%;
+}
+}
+
+/* --- 5. DESKTOP WIDER --- */
+@media (min-width: 1440px) {
+
+}
+/* 6.LANDSCAPE*/
+@media (max-height: 480px) and (orientation: landscape) {
+}
+

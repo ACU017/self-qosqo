@@ -1,0 +1,204 @@
+.sectionContainer {
+  width: 100%;
+  position: relative;
+  overflow: clip;
+  padding: 100px 98px;
+  margin: 0 auto;
+}
+.bcgImg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover;
+  z-index: -1;
+}
+.headerContainer {
+  position: relative;
+  z-index: 1;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  margin-bottom: 200px;
+}
+.headerRow {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 50px;
+}
+.headerContainer h1 {
+  font-family: var(--font-family-titles);
+  font-size: var(--font-title-xl);
+}
+.headerContainer h2 {
+  font-family: var(--font-family-base);
+  font-size: var(--font-subt-l);
+}
+.highlight {
+  font-family: var(--font-family-titles) !important;
+  font-size: var(--font-title-xl) !important;
+  color: var(--accent-color-secondary);
+}
+.normal {
+  margin-top: 30px;
+}
+.cardContainer {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+  z-index: 999;
+}
+.bold {
+  font-weight: var(--font-weight-bold);
+}
+
+/* ============================================================
+                         MEDIA QUERIES
+   ============================================================ */
+
+/* 1. SMALLER MOBILE */
+@media (max-width: 345px) {
+  .sectionContainer {
+    padding: 40px 8px;
+  }
+  .bcgImg {
+    bottom: 10px;
+    right: 10px;
+  }
+  .headerContainer {
+    gap: 0px;
+    margin-bottom: 100px;
+  }
+  .headerRow {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0px;
+  }
+  .headerContainer h1 {
+    font-size: var(--font-title-l);
+  }
+  .headerContainer h2 {
+    font-size: var(--font-p-m);
+  }
+  .highlight {
+    font-size: var(--font-title-l) !important;
+  }
+  .normal {
+    margin-top: 30px;
+  }
+  .cardContainer {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* 2. MOBILE */
+@media (min-width: 346px) and (max-width: 480px) {
+  .sectionContainer {
+    padding: 40px 20px;
+  }
+  .bcgImg {
+    bottom: 10px;
+    right: 10px;
+  }
+  .headerContainer {
+    gap: 0px;
+    margin-bottom: 100px;
+  }
+  .headerRow {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0px;
+  }
+  .headerContainer h1 {
+    font-size: var(--font-title-l);
+  }
+  .headerContainer h2 {
+    font-size: var(--font-p-m);
+  }
+  .highlight {
+    font-size: var(--font-title-l) !important;
+  }
+  .normal {
+    margin-top: 30px;
+  }
+  .cardContainer {
+    flex-direction: column;
+  }
+}
+/* 3. MOBILE LARGE / PHABLETS  */
+@media screen and (min-width: 481px) and (max-width: 767px) {
+  .sectionContainer {
+    padding: 40px 20px;
+  }
+  .bcgImg {
+    bottom: 10px;
+    right: 10px;
+  }
+  .headerContainer {
+    gap: 0px;
+    margin-bottom: 100px;
+  }
+  .headerRow {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0px;
+  }
+  .headerContainer h1 {
+    font-size: var(--font-title-l);
+  }
+  .headerContainer h2 {
+    font-size: var(--font-p-m);
+  }
+  .highlight {
+    font-size: var(--font-title-l) !important;
+  }
+  .normal {
+    margin-top: 30px;
+  }
+  .cardContainer {
+    flex-direction: column;
+  }
+}
+
+/* 4.  TABLETS PORTRAIT  */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+  .sectionContainer {
+    padding: 50px 35px;
+  }
+  .headerContainer {
+    gap: 20px;
+    margin-bottom: 100px;
+  }
+  .headerRow {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0px;
+  }
+  .headerContainer h1 {
+    font-size: var(--font-title-l);
+  }
+  .headerContainer h2 {
+    font-size: var(--font-subt-m);
+  }
+  .highlight {
+    font-size: var(--font-title-l) !important;
+  }
+  .normal {
+    margin-top: 0px;
+  }
+  .cardContainer {
+    gap: 20px;
+  }
+}
+/* 5.LANDSCAPE*/
+@media (max-height: 480px) and (orientation: landscape) {
+}
+/* 6. DESKTOP WIDER */
+@media (min-width: 1700px) {
+}

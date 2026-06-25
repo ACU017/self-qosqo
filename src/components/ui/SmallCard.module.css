@@ -1,0 +1,137 @@
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 32px 42px;
+  border-radius: 6px;
+  overflow: hidden;
+  height: 100%;
+  width: 100%;
+  max-width: 650px;
+  min-height: 250px;
+}
+
+:global(.card-title) {
+  margin: 0;
+  font-family: var(--font-family-base);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-p-m);
+  z-index: 2;
+  width: 100%;
+  text-align: left;
+}
+
+:global(.card-icon-container) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 32px;
+  z-index: 2;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  background-color: var(--color-primary);
+}
+
+/* --- VARIANTS --- */
+.primary {
+  background-color: var(--content-secondary);
+  color: var(--content-primary);
+}
+.featured {
+  background-color: var(--color-primary);
+  color: var(--content-primary);
+}
+
+/* --- BACKGROUND IMG --- */
+:global(.card-image-container) {
+  display: flex;
+  justify-content: inherit;
+  margin-bottom: 20px;
+  z-index: 2;
+}
+
+:global(.card-img) {
+  object-fit: contain;
+  display: block;
+}
+
+/* ==========================================
+   BREAKPOINTS 
+   ========================================== */
+
+/* --- SMALLER MOBILES --- */
+@media (max-width: 345px) {
+  .card {
+    padding: 20px 24px;
+    min-height: 140px;
+    gap: 12px;
+  }
+  :global(.card-title) {
+    font-size: 0.9rem;
+  }
+  :global(.card-icon-container) {
+    width: 48px;
+    height: 48px;
+  }
+}
+
+/* --- MOBILE ---  */
+@media (min-width: 346px) and (max-width: 480px) {
+  .card {
+    padding: 20px 30px;
+    min-height: 150px;
+  }
+  :global(.card-title) {
+    font-size: 1rem;
+  }
+  :global(.card-icon-container) {
+    width: 56px;
+    height: 56px;
+  }
+}
+/* --- MOBILE LARGE / PHABLETS ---  */
+@media screen and (min-width: 481px) and (max-width: 767px) {
+  .card {
+    padding: 20px 24px;
+  }
+  :global(.card-title) {
+    font-size: 1rem;
+  }
+  :global(.card-icon-container) {
+    width: 56px;
+    height: 56px;
+  }
+}
+
+/* ---  TABLETS PORTRAIT ---  */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+    .card {
+    padding: 28px 36px;
+  }
+}
+
+/* --- 5. DESKTOP WIDER --- */
+@media (min-width: 1440px) {
+    .card {
+    padding: 40px 50px;
+  }
+  :global(.card-title) {
+    font-size: 1.2rem;
+  }
+}
+/* 6.LANDSCAPE*/
+@media (max-height: 480px) and (orientation: landscape) {
+}
+
+
+/* LAPTOPS / DESKTOP */
+@media (min-width: 1025px) and (max-width: 1439px) {
+  :global(.card-title) {
+    font-size: var(--font-p-m);
+  }
+}
+

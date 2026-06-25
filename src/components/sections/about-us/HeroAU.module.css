@@ -1,0 +1,486 @@
+.sectionContainer {
+  width: 100%;
+  position: relative;
+  overflow: visible;
+  padding: 100px 0px;
+  margin: 0 auto;
+  height: 90vh;
+  z-index: 2;
+}
+
+.bcgImg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover;
+  z-index: -1;
+}
+
+.headerContainer {
+  position: relative;
+  z-index: 1;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  margin-bottom: 100px;
+  width: 50%;
+  color: var(--content-primary);
+  padding: 0px 98px;
+}
+
+.headerContainer h1 {
+  font-family: var(--font-family-titles);
+  font-size: var(--font-title-xl);
+}
+
+.headerContainer h2 {
+  font-family: var(--font-family-base);
+  font-size: var(--font-p-m);
+  margin-top: 30px;
+  line-height: normal;
+  width: 90%;
+}
+
+.floatingContent {
+  position: absolute;
+  bottom: -300px;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 0px;
+  padding: 0 120px;
+}
+.floatingWrapper {
+  background-color: var(--color-primary);
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 800px;
+}
+.imgContainer {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  border-radius: 6px;
+  width: 800px;
+  overflow: hidden;
+}
+.imgContainer img {
+  border-top-right-radius: 6px;
+  border-top-left-radius: 6px;
+  object-fit: cover;
+  width: 100%;
+  height: auto;
+}
+.imgContainer span {
+  background-color: var(--background-primary);
+  padding: 22px 32px 32px;
+  border-bottom-right-radius: 6px;
+  border-bottom-left-radius: 6px;
+}
+.imgContainer p {
+  font-family: var(--font-family-base);
+  font-size: var(--font-p-m);
+  color: var(--content-primary);
+  padding: 0;
+  margin: 0;
+}
+.cardsStack {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  padding-top: 40px;
+  position: relative;
+  min-height: 600px;
+}
+.card {
+  padding: 0px 44px 32px !important;
+  border: 1px solid var(--color-primary);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end !important;
+  justify-content: center;
+  min-width: 400px;
+}
+.wrapperA {
+  position: absolute;
+  top: -180px;
+  left: -100px;
+}
+
+.wrapperB {
+  position: absolute;
+  top: 50px;
+  left: -50px;
+}
+
+.wrapperC {
+  position: absolute;
+  top: 450px;
+  left: -60px;
+}
+.eLeft {
+  position: absolute;
+  left: 18px !important;
+  top: 10px;
+  max-width: 29px;
+  max-height: 29px;
+}
+.textLeft {
+  text-align: left !important;
+  align-self: flex-start !important;
+}
+/* ==========================================
+   BREAKPOINTS 
+   ========================================== */
+
+/* --- SMALLER MOBILES --- */
+@media (max-width: 345px) {
+  .sectionContainer {
+    padding: 100px 20px;
+  }
+  .headerContainer {
+    margin-bottom: 32px;
+    width: 100%;
+    padding: 0;
+  }
+  .headerContainer h1 {
+    font-size: var(--font-title-m);
+    width: 100%;
+  }
+  .headerContainer h2 {
+    width: 100%;
+  }
+  .floatingContent {
+    position: relative;
+    bottom: 0px;
+    flex-direction: column;
+    align-items: center;
+    padding: 0;
+  }
+  .floatingWrapper {
+    width: 100%;
+    height: 1050px;
+  }
+  .imgContainer {
+    width: 100%;
+  }
+  .cardsStack {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+    padding-top: 40px;
+    position: relative;
+    min-height: 600px;
+  }
+  .card {
+    padding: 0px 20px 20px !important;
+    border: 1px solid var(--color-primary);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end !important;
+    justify-content: center;
+    gap: 0 !important;
+    min-width: 320px !important;
+  }
+  .wrapperA {
+    position: relative;
+    top: 0px;
+    left: 0px;
+  }
+
+  .wrapperB {
+    position: relative;
+    top: 30px;
+    left: 0px;
+  }
+
+  .wrapperC {
+    position: relative;
+    top: 100px;
+    left: 0px;
+  }
+  .eLeft {
+    position: absolute;
+    left: -260px !important;
+    top: 10px;
+    max-width: 29px;
+    max-height: 29px;
+  }
+  .eRight {
+    position: absolute;
+    left: 0px !important;
+    right: 0px !important;
+  }
+}
+
+/* --- MOBILE ---  */
+@media (min-width: 346px) and (max-width: 480px) {
+  .sectionContainer {
+    padding: 100px 0px;
+  }
+  .headerContainer {
+    margin-bottom: 32px;
+    width: 100%;
+    padding: 0 20px;
+  }
+  .headerContainer h1 {
+    font-size: var(--font-title-m);
+    width: 100%;
+  }
+  .headerContainer h2 {
+    width: 100%;
+  }
+  .floatingContent {
+    position: relative;
+    bottom: 0px;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 10px;
+  }
+  .floatingWrapper {
+    width: 100%;
+    height: 1050px;
+  }
+  .imgContainer {
+    width: 100%;
+  }
+  .cardsStack {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+    padding-top: 40px;
+    position: relative;
+    min-height: 600px;
+    width: 100%;
+  }
+  .card {
+    padding: 0px 30px 20px !important;
+    border: 1px solid var(--color-primary);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end !important;
+    justify-content: center;
+    gap: 0 !important;
+    min-width: 0px !important;
+    width: 100%;
+    position: relative;
+  }
+  .wrapperA {
+    position: relative;
+    top: 0px;
+    left: 0px;
+  }
+
+  .wrapperB {
+    position: relative;
+    top: 50px;
+    left: 0px;
+  }
+
+  .wrapperC {
+    position: relative;
+    top: 100px;
+    left: 0px;
+  }
+  .eLeft {
+    position: absolute !important;
+    right: 20px !important;
+    top: 10px;
+    max-width: 29px;
+    max-height: 29px;
+  }
+  .eRight {
+    position: relative ;
+    left: 0px !important;
+    right: 0px !important;
+  }
+}
+/* --- MOBILE LARGE / PHABLETS ---  */
+@media screen and (min-width: 481px) and (max-width: 767px) {
+  .sectionContainer {
+    padding: 100px 0px;
+  }
+  .headerContainer {
+    margin-bottom: 32px;
+    width: 100%;
+    padding: 0 20px;
+  }
+  .headerContainer h1 {
+    font-size: var(--font-title-m);
+    width: 100%;
+  }
+  .headerContainer h2 {
+    width: 100%;
+  }
+  .floatingContent {
+    position: relative;
+    bottom: 0px;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 10px;
+  }
+  .floatingWrapper {
+    width: 100%;
+    height: 1050px;
+  }
+  .imgContainer {
+    width: 100%;
+  }
+  .cardsStack {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+    padding-top: 40px;
+    position: relative;
+    min-height: 600px;
+    width: 100%;
+  }
+  .card {
+    padding: 0px 30px 20px !important;
+    border: 1px solid var(--color-primary);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end !important;
+    justify-content: center;
+    min-width: 0px !important;
+    width: 100%;
+  }
+  .wrapperA {
+    position: relative;
+    top: 0px;
+    left: 0px;
+  }
+
+  .wrapperB {
+    position: relative;
+    top: 60px;
+    left: 0px;
+  }
+
+  .wrapperC {
+    position: relative;
+    top: 70px;
+    left: 0px;
+  }
+  .eLeft {
+    position: relative;
+    left: -440px !important;
+    top: 10px;
+    max-width: 29px;
+    max-height: 29px;
+  }
+  .eRight {
+    position: absolute;
+    left: 0px !important;
+    right: 0px !important;
+  }
+}
+
+/* ---  TABLETS PORTRAIT ---  */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+  .sectionContainer {
+    padding: 100px 0px;
+  }
+  .headerContainer {
+    margin-bottom: 32px;
+    width: 100%;
+    padding: 0 20px;
+  }
+  .headerContainer h1 {
+    font-size: var(--font-title-m);
+    width: 100%;
+  }
+  .headerContainer h2 {
+    width: 100%;
+  }
+  .floatingContent {
+    position: relative;
+    bottom: 0px;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 10px;
+  }
+  .floatingWrapper {
+    width: 100%;
+    height: 1050px;
+  }
+  .imgContainer {
+    width: 100%;
+  }
+  .cardsStack {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+    padding-top: 40px;
+    position: relative;
+    min-height: 600px;
+    width: 100%;
+    margin: 0 auto;
+  }
+  .card {
+    padding: 0px 30px 20px !important;
+    border: 1px solid var(--color-primary);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end !important;
+    justify-content: center;
+    width: 100%;
+  }
+  .wrapperA {
+    position: relative;
+    top: 100px;
+    left: 150px;
+  }
+
+  .wrapperB {
+    position: relative;
+    top: 0px;
+    left: 150px;
+  }
+
+  .wrapperC {
+    position: relative;
+    top: 200px;
+    left: 150px;
+  }
+  .eLeft {
+    position: absolute !important;
+    left: 20px !important;
+    top: 10px;
+    max-width: 29px;
+    max-height: 29px;
+  }
+  .eRight {
+    position: absolute !important;
+    left: 350px !important;
+  }
+}
+
+/* 5. DESKTOP WIDER */
+@media (min-width: 1750px) {
+  .sectionContainer {
+    overflow: visible;
+    height: 60vh;
+  }
+  .floatingContent {
+    bottom: -400px;
+  }
+  .floatingWrapper {
+    padding: 100px 120px;
+    height: 600px;
+  }
+}
+/* 6.LANDSCAPE*/
+@media (max-height: 480px) and (orientation: landscape) {
+}

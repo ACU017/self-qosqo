@@ -1,0 +1,206 @@
+.sectionContainer {
+  width: 100%;
+  padding: 98px 0px 224px;
+  margin: 0 auto;
+}
+.mapContainer {
+  display: flex;
+  justify-content: center;
+  padding: 98px;
+  background-color: var(--color-primary) !important;
+  margin: 0 auto;
+}
+.contentContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%;
+}
+.cardContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 54px 98px;
+  font-family: var(--font-family-base);
+  color: var(--content-primary);
+  background-color: var(--background-primary);
+}
+.cardContainer h4 {
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-subt-l);
+}
+.cardContainer p {
+  font-weight: var(--font-weight-regular);
+  font-size: var(--font-p-m);
+  padding: 0;
+  margin: 0;
+}
+.highlight {
+  color: var(--accent-color-secondary);
+}
+.marqueeContainer {
+  width: 100%;
+  overflow: hidden;
+  padding-top: 224px;
+  background-color: var(--color-primary) !important;
+}
+
+/* ==========================================
+   BREAKPOINTS 
+   ========================================== */
+
+/* --- SMALLER MOBILES --- */
+@media (max-width: 345px) {
+  .sectionContainer {
+    padding: 0px 0px 186px;
+  }
+  .mapContainer {
+    padding: 198px 0px;
+  }
+  .mapContainer img {
+    transform: scale(1.5);
+    transform-origin: left center;
+  }
+  .contentContainer {
+    flex-direction: column;
+    justify-content: center;
+    gap: 0px;
+    width: 100%;
+  }
+  .cardContainer {
+    padding: 54px 20px;
+    width: 100%;
+  }
+  .cardContainer h4 {
+    font-size: var(--font-subt-l);
+    width: 100%;
+  }
+  .cardContainer p {
+    font-size: var(--font-subt-xs);
+    width: 100%;
+  }
+  .marqueeContainer {
+    width: 100%;
+    padding: 98px 0 54px;
+    overflow: hidden;
+  }
+}
+
+/* --- MOBILE ---  */
+@media (min-width: 346px) and (max-width: 480px) {
+  .sectionContainer {
+    padding: 0px 0px 186px;
+  }
+  .mapContainer {
+    padding: 198px 0px;
+  }
+  .mapContainer img {
+    transform: scale(1.5);
+    transform-origin: left center;
+  }
+  .contentContainer {
+    flex-direction: column;
+    justify-content: center;
+    gap: 0px;
+    width: 100%;
+  }
+  .cardContainer {
+    padding: 54px 20px;
+    width: 100%;
+  }
+  .cardContainer h4 {
+    font-size: var(--font-subt-l);
+    width: 100%;
+  }
+  .cardContainer p {
+    font-size: var(--font-subt-xs);
+    width: 100%;
+  }
+  .marqueeContainer {
+    width: 100%;
+    padding: 98px 0 54px;
+    overflow: hidden;
+  }
+}
+/* --- MOBILE LARGE / PHABLETS ---  */
+@media screen and (min-width: 481px) and (max-width: 767px) {
+  .sectionContainer {
+    padding: 0px 0px 186px;
+  }
+  .mapContainer {
+    padding: 198px 0px;
+  }
+  .mapContainer img {
+    transform: scale(1.5);
+    transform-origin: left center;
+  }
+  .contentContainer {
+    flex-direction: column;
+    justify-content: center;
+    gap: 0px;
+    width: 100%;
+  }
+  .cardContainer {
+    padding: 54px 20px;
+    width: 100%;
+  }
+  .cardContainer h4 {
+    font-size: var(--font-subt-l);
+    width: 100%;
+  }
+  .cardContainer p {
+    font-size: var(--font-subt-xs);
+    width: 100%;
+  }
+  .marqueeContainer {
+    width: 100%;
+    padding: 98px 0 54px;
+    overflow: hidden;
+  }
+}
+
+/* ---  TABLETS PORTRAIT ---  */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+  .sectionContainer {
+    padding: 54px 0px 186px;
+  }
+  .mapContainer {
+    padding: 198px 0px;
+  }
+  .mapContainer img {
+    transform: scale(1.5);
+    transform-origin: left center;
+  }
+  .contentContainer {
+    flex-direction: column;
+    justify-content: center;
+    gap: 0px;
+    width: 100%;
+  }
+  .cardContainer {
+    padding: 54px 40px;
+    width: 100%;
+  }
+  .cardContainer h4 {
+    font-size: var(--font-subt-l);
+    width: 100%;
+  }
+  .cardContainer p {
+    font-size: var(--font-subt-xs);
+    width: 100%;
+  }
+  .marqueeContainer {
+    width: 100%;
+    padding: 98px 0 54px;
+    overflow: hidden;
+  }
+}
+
+/* --- 5. DESKTOP WIDER --- */
+@media (min-width: 1440px) {
+}
+/* 6.LANDSCAPE*/
+@media (max-height: 480px) and (orientation: landscape) {
+}

@@ -1,0 +1,171 @@
+.sectionContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 150px;
+  gap: 54px;
+  margin: 0 auto;
+  background-color: var(--color-primary);
+  overflow: clip;
+}
+.testimonialsDesktop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  align-self: stretch;
+  gap: 30px;
+  margin: 20px 0 0;
+  width: 100%;
+}
+.testimonialsMobile {
+  display: none;
+}
+.carouselWrapper {
+  display: none;
+  width: 100%;
+}
+/* ==========================================
+   BREAKPOINTS 
+   ========================================== */
+
+/* --- SMALLER MOBILES --- */
+@media (max-width: 345px) {
+  .sectionContainer {
+    padding: 150px 10px;
+  }
+  .carouselWrapper {
+    display: block;
+    width: 100%;
+  }
+  .testimonialsDesktop {
+    display: none;
+  }
+
+  .testimonialsMobile {
+    display: flex !important;
+    overflow-x: auto !important;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    -webkit-overflow-scrolling: touch;
+    gap: 22px;
+  }
+
+  .testimonialsMobile::-webkit-scrollbar {
+    display: none;
+  }
+
+  .carouselItem {
+    flex: 0 0 15vw;
+    scroll-snap-align: center;
+  }
+}
+
+/* --- MOBILE ---  */
+@media (min-width: 346px) and (max-width: 480px) {
+  .sectionContainer {
+    padding: 150px 10px;
+  }
+  .carouselWrapper {
+    display: block;
+    width: 100%;
+  }
+  .testimonialsDesktop {
+    display: none;
+  }
+
+  .testimonialsMobile {
+    display: flex !important;
+    overflow-x: auto !important;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    -webkit-overflow-scrolling: touch;
+    gap: 22px;
+  }
+
+  .testimonialsMobile::-webkit-scrollbar {
+    display: none;
+  }
+
+  .carouselItem {
+    flex: 0 0 15vw;
+    scroll-snap-align: center;
+  }
+}
+/* --- MOBILE LARGE / PHABLETS ---  */
+@media screen and (min-width: 481px) and (max-width: 767px) {
+  .sectionContainer {
+    padding: 150px 10px;
+  }
+  .carouselWrapper {
+    display: block;
+    width: 100%;
+  }
+  .testimonialsDesktop {
+    display: none;
+  }
+
+  .testimonialsMobile {
+    display: flex !important;
+    overflow-x: auto !important;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    -webkit-overflow-scrolling: touch;
+    gap: 22px;
+  }
+
+  .testimonialsMobile::-webkit-scrollbar {
+    display: none;
+  }
+
+  .carouselItem {
+    flex: 0 0 15vw;
+    scroll-snap-align: center;
+  }
+}
+
+/* ---  TABLETS PORTRAIT ---  */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+  .sectionContainer {
+    padding: 150px 10px;
+  }
+  .carouselWrapper {
+    display: block;
+    width: 100%;
+  }
+  .testimonialsDesktop {
+    display: none;
+  }
+
+  .testimonialsMobile {
+    display: flex !important;
+    overflow-x: auto !important;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    -webkit-overflow-scrolling: touch;
+    gap: 10px;
+  }
+
+  .testimonialsMobile::-webkit-scrollbar {
+    display: none;
+  }
+
+  .carouselItem {
+    flex: 0 0 40vw;
+    scroll-snap-align: center;
+  }
+}
+
+/* --- 5. DESKTOP WIDER --- */
+@media (min-width: 1700px) {
+  .testimonialsDesktop {
+    margin: 0 auto;
+    gap: 100px;
+  }
+}
+/* 6.LANDSCAPE*/
+@media (max-height: 480px) and (orientation: landscape) {
+}

@@ -1,0 +1,222 @@
+.addonsContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 32px;
+  padding: 44px 32px;
+  width: 645px;
+  border: 1px solid var(--color-primary);
+  border-radius: 6px;
+  background: var(--background-primary);
+  font-family: var(--font-family-base);
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+.addonsContainer:hover {
+  background-color: rgba(206, 207, 255, 0.3);
+}
+.addonsContainer.active {
+  background-color: rgba(206, 207, 255, 0.3);
+}
+.title {
+  font-size: var(--font-p-m);
+  font-weight: var(--font-weight-medium);
+  color: var(--content-primary);
+}
+.subtitle {
+  font-size: var(--font-p-s);
+  font-weight: var(--font-weight-regular);
+  color: var(--content-tetriary);
+  margin: 0;
+}
+.priceContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  color: var(--content-primary);
+  font-size: var(--font-p-l);
+}
+.packContainer {
+  font-size: var(--font-p-s);
+  font-weight: var(--font-weight-regular);
+  color: var(--content-primary);
+}
+.packContainer ul {
+  list-style: disc;
+}
+
+/* ==========================================
+   BREAKPOINTS 
+   ========================================== */
+
+/* --- SMALLER MOBILES --- */
+@media (max-width: 345px) {
+  .addonsContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 32px;
+    padding: 22px;
+    width: 100%;
+    border: 1px solid var(--color-primary);
+    border-radius: 6px;
+    background: var(--background-primary);
+    font-family: var(--font-family-base);
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+  }
+  .addonsContainer:hover {
+    background-color: rgba(206, 207, 255, 0.3);
+  }
+  .addonsContainer.active {
+    background-color: rgba(206, 207, 255, 0.3);
+  }
+  .title {
+    font-size: var(--font-p-m);
+    font-weight: var(--font-weight-medium);
+    color: var(--content-primary);
+  }
+  .subtitle {
+    font-size: var(--font-p-s);
+    font-weight: var(--font-weight-regular);
+    color: var(--content-tetriary);
+    margin: 0;
+  }
+  .priceContainer {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    color: var(--content-primary);
+    font-size: var(--font-p-l);
+  }
+  .packContainer {
+    font-size: var(--font-p-s);
+    font-weight: var(--font-weight-regular);
+    color: var(--content-primary);
+  }
+  .packContainer ul {
+    list-style: disc;
+  }
+}
+
+/* --- MOBILE ---  */
+@media (min-width: 346px) and (max-width: 480px) {
+    .addonsContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 32px;
+    padding: 22px;
+    width: 100%;
+    border: 1px solid var(--color-primary);
+    border-radius: 6px;
+    background: var(--background-primary);
+    font-family: var(--font-family-base);
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+  }
+  .addonsContainer:hover {
+    background-color: rgba(206, 207, 255, 0.3);
+  }
+  .addonsContainer.active {
+    background-color: rgba(206, 207, 255, 0.3);
+  }
+  .title {
+    font-size: var(--font-p-m);
+    font-weight: var(--font-weight-medium);
+    color: var(--content-primary);
+  }
+  .subtitle {
+    font-size: var(--font-p-s);
+    font-weight: var(--font-weight-regular);
+    color: var(--content-tetriary);
+    margin: 0;
+  }
+  .priceContainer {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    color: var(--content-primary);
+    font-size: var(--font-p-l);
+  }
+  .packContainer {
+    font-size: var(--font-p-s);
+    font-weight: var(--font-weight-regular);
+    color: var(--content-primary);
+  }
+  .packContainer ul {
+    list-style: disc;
+  }
+}
+/* --- MOBILE LARGE / PHABLETS ---  */
+@media screen and (min-width: 481px) and (max-width: 767px) {
+      .addonsContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 32px;
+    padding: 22px;
+    width: 100%;
+    border: 1px solid var(--color-primary);
+    border-radius: 6px;
+    background: var(--background-primary);
+    font-family: var(--font-family-base);
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+  }
+  .addonsContainer:hover {
+    background-color: rgba(206, 207, 255, 0.3);
+  }
+  .addonsContainer.active {
+    background-color: rgba(206, 207, 255, 0.3);
+  }
+  .title {
+    font-size: var(--font-p-m);
+    font-weight: var(--font-weight-medium);
+    color: var(--content-primary);
+  }
+  .subtitle {
+    font-size: var(--font-p-s);
+    font-weight: var(--font-weight-regular);
+    color: var(--content-tetriary);
+    margin: 0;
+  }
+  .priceContainer {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    color: var(--content-primary);
+    font-size: var(--font-p-l);
+  }
+  .packContainer {
+    font-size: var(--font-p-s);
+    font-weight: var(--font-weight-regular);
+    color: var(--content-primary);
+  }
+  .packContainer ul {
+    list-style: disc;
+  }
+}
+
+/* ---  TABLETS PORTRAIT ---  */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+}
+
+/* --- 5. DESKTOP WIDER --- */
+@media (min-width: 1440px) {
+}
+/* 6.LANDSCAPE*/
+@media (max-height: 480px) and (orientation: landscape) {
+}

@@ -1,0 +1,224 @@
+/* --- BASE STYLES --- */
+.footer {
+  background-color: var(--background-primary);
+  color: var(--content-primary);
+  padding: 0px 98px 64px !important;
+  width: 100%;
+  margin-top: 224px;
+}
+.wrapper {
+  font-family: var(--font-family-base);
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.title {
+  font-size: var(--font-subt-s);
+  font-weight: var(--font-weight-semibold);
+  margin: 0;
+}
+.titlePlaceholder {
+  font-size: var(--font-subt-s);
+  line-height: 1.4;
+  visibility: hidden;
+  pointer-events: none;
+  user-select: none;
+  margin: 0;
+  height: calc(var(--font-subt-s) * 1.4);
+}
+.list,
+.listLegal {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.contactItem,
+.link {
+  font-size: var(--font-subt-xs);
+  text-decoration: none;
+  color: inherit;
+  transition: opacity 0.2s ease;
+  margin: 0 !important;
+}
+.linkInline {
+  text-decoration: none;
+  color: inherit;
+}
+.link:hover {
+  color: var(--content-tetriary);
+}
+.copyrightRow {
+  font-size: var(--font-subt-xs);
+  color: var(--content-tetriary);
+  text-align: left;
+  margin-top: 60px;
+}
+.copyrightRow p {
+  margin: 0;
+}
+
+
+
+/* ==========================================
+   BREAKPOINTS 
+   ========================================== */
+
+/* --- SMALLER MOBILES --- */
+@media (max-width: 345px) {
+  .footer {
+    padding: 0px 20px 54px !important;
+    width: 100%;
+    margin-top: 186px;
+    height: auto !important;
+  }
+  .wrapper {
+    flex-direction: column-reverse;
+    align-items: center;
+    gap: 54px;
+  }
+  .column {
+    align-items: center;
+    gap: 0px;
+  }
+  .contactItem,
+  .link {
+    padding: 20px 0px;
+  }
+  .list,
+  .listLegal {
+    align-items: center;
+    gap: 0px;
+  }
+  .copyrightRow {
+    text-align: center;
+    margin-top: 32px;
+  }
+  .titlePlaceholder{
+    display: none;
+  }
+}
+
+/* --- MOBILE ---  */
+@media (min-width: 346px) and (max-width: 480px) {
+  .footer {
+    padding: 0px 20px 54px !important;
+    width: 100%;
+    margin-top: 186px;
+    height: auto !important;
+  }
+  .wrapper {
+    flex-direction: column-reverse;
+    align-items: center;
+    gap: 54px;
+  }
+  .column {
+    align-items: center;
+    gap: 0px;
+  }
+  .contactItem,
+  .link {
+    padding: 20px 0px;
+  }
+  .list,
+  .listLegal {
+    align-items: center;
+    gap: 0px;
+  }
+  .copyrightRow {
+    text-align: center;
+    margin-top: 32px;
+  }
+    .titlePlaceholder{
+    display: none;
+  }
+}
+/* --- MOBILE LARGE / PHABLETS ---  */
+@media screen and (min-width: 481px) and (max-width: 767px) {
+  .footer {
+    padding: 0px 20px 54px !important;
+    width: 100%;
+    margin-top: 186px;
+    height: auto !important;
+  }
+  .wrapper {
+    flex-direction: column-reverse;
+    align-items: center;
+    gap: 54px;
+  }
+   .column {
+    align-items: center;
+    gap: 0px;
+  }
+  .contactItem,
+  .link {
+    padding: 20px 0px;
+  }
+  .list,
+  .listLegal {
+    align-items: center;
+    gap: 0px;
+  }
+  .copyrightRow {
+    text-align: center;
+    margin-top: 32px;
+  }
+    .titlePlaceholder{
+    display: none;
+  }
+}
+
+/* ---  TABLETS PORTRAIT ---  */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+  .footer {
+    padding: 0px 40px 64px !important;
+    margin-top: 186px;
+  }
+  .wrapper {
+    font-family: var(--font-family-base);
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between !important;
+  }
+  .list,
+  .listLegal {
+    gap: 32px;
+  }
+  .listLegal {
+    gap: 28px;
+  }
+  .contactItem,
+  .link {
+    font-size: var(--font-subt-xs);
+    text-decoration: none;
+    color: inherit;
+    transition: opacity 0.2s ease;
+    margin: 0 !important;
+    padding: 10px 0px;
+  }
+  .linkInline {
+    text-decoration: none;
+    color: inherit;
+  }
+  .link:hover {
+    color: var(--content-tetriary);
+  }
+  .copyrightRow {
+    margin-top: 64px;
+  }
+}
+
+/* --- 5. DESKTOP WIDER --- */
+@media (min-width: 1440px) {
+}
+/* 6.LANDSCAPE*/
+@media (max-height: 480px) and (orientation: landscape) {
+}

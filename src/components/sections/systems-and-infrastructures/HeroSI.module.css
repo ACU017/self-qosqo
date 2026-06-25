@@ -1,0 +1,154 @@
+.sectionContainer {
+  width: 100%;
+  position: relative;
+  overflow: clip;
+  padding: 100px 98px;
+  margin: 0 auto;
+}
+.bcgImg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover;
+  z-index: -1;
+}
+.headerContainer {
+  position: relative;
+  z-index: 1;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  margin-bottom: 50px;
+  width: 50%;
+}
+.headerContainer h1 {
+  font-family: var(--font-family-titles);
+  font-size: var(--font-title-xl);
+}
+.headerContainer h2 {
+  font-family: var(--font-family-base);
+  font-size: var(--font-p-m);
+  margin-top: 30px;
+  line-height: normal;
+  width: 80%;
+}
+.btnContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 28px;
+  position: relative;
+  z-index: 1;
+}
+
+.btnContainer .transparent:hover {
+  background-color: transparent !important;
+}
+
+/* ==========================================
+   BREAKPOINTS 
+   ========================================== */
+
+/* --- SMALLER MOBILES --- */
+@media (max-width: 345px) {
+  .sectionContainer {
+    padding: 100px 20px;
+  }
+  .headerContainer {
+    margin-bottom: 32px;
+    width: 100%;
+  }
+  .headerContainer h1 {
+    font-size: var(--font-title-m);
+    width: 100%;
+  }
+  .headerContainer h2 {
+    width: 100%;
+  }
+  .btnContainer {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 22px;
+    width: 100%;
+  }
+  .transparent, .normal {
+   font-size: var(--font-subt-xs) !important;
+  }
+}
+
+/* --- MOBILE ---  */
+@media (min-width: 346px) and (max-width: 480px) {
+  .sectionContainer {
+    padding: 100px 20px;
+  }
+  .headerContainer {
+    margin-bottom: 32px;
+    width: 100%;
+  }
+  .headerContainer h1 {
+    font-size: 50px;
+    width: 100%;
+  }
+  .headerContainer h2 {
+    width: 100%;
+  }
+  .btnContainer {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 22px;
+    width: 100%;
+  }
+  .transparent, .normal {
+   font-size: var(--font-subt-xs) !important;
+  }
+}
+/* --- MOBILE LARGE / PHABLETS ---  */
+@media screen and (min-width: 481px) and (max-width: 767px) {
+  .sectionContainer {
+    padding: 100px 20px;
+  }
+  .headerContainer {
+    margin-bottom: 32px;
+    width: 100%;
+  }
+  .headerContainer h1 {
+    font-size: 50px;
+    width: 100%;
+  }
+  .headerContainer h2 {
+    width: 100%;
+  }
+  .btnContainer {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 22px;
+    width: 100%;
+  }
+  .transparent, .normal {
+   font-size: var(--font-subt-xs) !important;
+  }
+}
+
+/* ---  TABLETS PORTRAIT ---  */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+  .sectionContainer {
+    padding: 100px 40px;
+  }
+  .headerContainer {
+    margin-bottom: 50px;
+    width: 100%;
+  }
+}
+
+/* 5. DESKTOP WIDER */
+@media (min-width: 1700px) {
+  .sectionContainer {
+    height: 100vh;
+  }
+}
+/* 6.LANDSCAPE*/
+@media (max-height: 480px) and (orientation: landscape) {
+}

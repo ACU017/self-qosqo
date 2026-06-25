@@ -1,0 +1,55 @@
+.wrapper {
+  padding: 2rem 98px;
+  min-height: 60vh;
+}
+
+.content {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  overflow: visible !important;
+}
+
+.content[style*="overflow"] {
+  overflow: visible !important;
+  overflow-y: visible !important;
+  overflow-x: visible !important;
+}
+
+.content[style*="height"] {
+  height: auto !important;
+  max-height: none !important;
+}
+
+.content :global(*) {
+  max-width: none !important;
+}
+
+.content :global([style*="overflow"]) {
+  overflow: visible !important;
+  overflow-y: visible !important;
+  overflow-x: visible !important;
+}
+
+.content :global([style*="height"]) {
+  height: auto !important;
+  max-height: none !important;
+}
+
+.content :global(p),
+.content :global(li) {
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+@media (max-width: 1024px) {
+  .wrapper {
+    padding: 2rem 40px;
+  }
+}
+
+@media (max-width: 767px) {
+  .wrapper {
+    padding: 1.5rem 20px;
+  }
+}

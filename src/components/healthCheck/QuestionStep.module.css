@@ -1,0 +1,344 @@
+/* ==========================================
+   1. BASE STYLES 
+   ========================================== */
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start !important;
+  align-items: flex-start !important;
+  width: 100%;
+  border-radius: 6px;
+  max-width: 900px;
+}
+
+.testContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin: 0 auto;
+  border: 1px solid var(--color-primary);
+  border-radius: 10px;
+  width: 100%;
+  max-width: 900px;
+  height: 100%;
+  min-height: 700px;
+  background-color: var(--background-primary);
+}
+.question {
+  display: flex;
+  flex-direction: column;
+  justify-content: center !important;
+  align-items: flex-start !important;
+  min-height: 90px;
+}
+.question h2 {
+  font-family: var(--font-family-base);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-p-m);
+  color: var(--content-primary);
+  text-align: left;
+}
+.progressHeader {
+  width: 100%;
+}
+.progressTrack {
+  width: 100%;
+  height: 8px;
+  background-color: var(--background-secondary);
+  border-radius: 6px;
+  overflow: hidden;
+}
+.progressBar {
+  height: 100%;
+  background-color: var(--accent-color-secondary);
+  transition: width 0.4s ease-out;
+}
+.progressText {
+  display: block;
+  text-align: right;
+  font-size: var(--font-p-s);
+  color: var(--content-tetriary);
+  margin-top: 16px;
+}
+.options {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+.optionCard {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  border: 1px solid var(--color-primary);
+  border-radius: 6px;
+  background: var(--background-primary);
+  width: 100%;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.optionCard:hover,
+.optionCard.active {
+  background-color: var(--color-primary);
+}
+
+.radioCircle {
+  border: 1px solid var(--color-primary);
+  border-radius: 50%;
+  background-color: var(--background-primary);
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.optionCard.active .radioCircle::after {
+  content: "";
+  border-radius: 50%;
+  background-color: var(--color-primary);
+  display: block;
+}
+
+.optionText {
+  font-family: var(--font-family-base);
+  font-weight: var(--font-weight-regular);
+  font-size: var(--font-subt-xs);
+  color: var(--content-primary);
+  text-align: left;
+}
+
+.optionCard.active .optionText {
+  font-weight: var(--font-weight-semibold);
+}
+
+.btnContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+.btnQ {
+  width: 40% !important;
+  color: var(--content-primary);
+  font-size: var(--font-subt-xs);
+}
+/* ==========================================
+   2. MEDIA QUERIES 
+   ========================================== */
+
+/* --- SMALLER MOBILES--- */
+@media (max-width: 375px) {
+  .container {
+    padding: 0px;
+    gap: 15px;
+    width: 100%;
+    margin: 0 auto;
+  }
+  .testContainer {
+    padding: 0px;
+    gap: 2rem;
+    min-height: auto !important;
+    height: auto;
+    border: none;
+  }
+  .headerContainer h1 {
+    font-size: 24px;
+  }
+  .question {
+    display: flex;
+    flex-direction: column;
+    justify-content: center !important;
+    align-items: flex-start !important;
+    min-height: 90px;
+  }
+  .question h2 {
+    font-size: 18px;
+    margin-top: 15px;
+  }
+  .counter {
+    font-size: 15px;
+    padding: 4px 12px;
+  }
+  .optionCard {
+    padding: 12px 10px;
+    gap: 10px;
+    min-height: 90px;
+  }
+  .options {
+    gap: 1.25rem;
+  }
+  .radioCircle {
+    height: 16px;
+    width: 16px;
+  }
+  .optionCard.active .radioCircle::after {
+    width: 8px;
+    height: 8px;
+  }
+  .optionText {
+    font-size: 16px;
+  }
+  .btnContainer {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .btnQ {
+    width: 100% !important;
+    font-size: 15px !important;
+    padding: 10px 28px !important;
+    white-space: normal;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+
+/* --- MOBILE --- */
+@media (min-width: 376px) and (max-width: 767px) {
+  .container {
+    padding: 0px;
+    gap: 20px;
+    width: 100% !important;
+    margin: 0 auto;
+  }
+  .headerContainer h1 {
+    font-size: var(--font-title-s);
+  }
+  .headerContainer p {
+    font-size: 20px;
+  }
+  .testContainer {
+    padding: 0px;
+    gap: 2.5rem;
+    min-height: auto !important;
+    height: auto;
+    border: none;
+  }
+  .question {
+    display: flex;
+    flex-direction: column;
+    justify-content: center !important;
+    align-items: flex-start !important;
+    min-height: 90px;
+  }
+  .question h2 {
+    margin-top: 20px;
+  }
+  .counter {
+    padding: 8px 16px;
+  }
+  .options {
+    gap: 1.25rem;
+  }
+  .optionCard {
+    padding: 15px 10px;
+    gap: 15px;
+    min-height: 90px;
+  }
+  .radioCircle {
+    height: 18px;
+    width: 18px;
+  }
+  .optionText {
+    font-size: 18px;
+  }
+  .btnContainer {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .btnQ {
+    width: 100% !important;
+    font-size: 15px !important;
+    padding: 10px 28px !important;
+  }
+}
+
+/* --- TABLETS / IPADS  --- */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .container {
+    padding: 40px;
+    width: 100%;
+  }
+  .testContainer {
+    padding: 50px 40px;
+    gap: 45px;
+  }
+  .question h2 {
+    font-size: 22px;
+    margin-top: 20px;
+  }
+  .counter {
+    font-size: 20px;
+    padding: 6px 16px;
+  }
+  .optionCard {
+    padding: 18px 15px;
+    gap: 20px;
+  }
+  .options {
+    gap: 20px;
+  }
+  .radioCircle {
+    height: 20px;
+    width: 20px;
+  }
+  .optionText {
+    font-size: 19px;
+  }
+  .btnQ {
+    width: 50% !important;
+    font-size: 18px !important;
+  }
+}
+
+/* --- DESKTOP  --- */
+@media (min-width: 1025px) {
+  .container {
+    gap: 20px;
+  }
+  .headerContainer h1 {
+    font-size: var(--font-title-m);
+  }
+  .headerContainer p {
+    font-size: var(--font-p-s);
+  }
+  .testContainer {
+    padding: 50px;
+    gap: 50px;
+    min-height: 500px;
+  }
+  .question h2 {
+    font-size: var(--font-p-l);
+    margin-top: 30px;
+  }
+  .counter {
+    font-size: var(--font-p-s);
+    padding: 10px 20px;
+  }
+  .options {
+    gap: 20px;
+  }
+  .optionCard {
+    padding: 20px 15px;
+    gap: 20px;
+  }
+  .radioCircle {
+    height: 20px;
+    width: 20px;
+  }
+  .optionCard.active .radioCircle::after {
+    width: 10px;
+    height: 10px;
+  }
+  .optionText {
+    font-size: 20px;
+  }
+  .btnContainer button {
+    width: 25%;
+  }
+}
+
+/* --- ULTRA WIDE DESKTOP --- */
+@media (min-width: 1440px) {
+}

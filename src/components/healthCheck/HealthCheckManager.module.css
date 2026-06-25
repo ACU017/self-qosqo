@@ -1,0 +1,452 @@
+/* ==========================================
+   1. BASE STYLES 
+   ========================================== */
+.viewContainer {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: space-around;
+  width: 100%;
+  margin: 0 auto;
+  box-sizing: border-box;
+  padding: 98px;
+  background-color: var(--color-primary);
+  background-image:
+    radial-gradient(at 0% 0%, rgba(255, 145, 77, 0.5) 0px, transparent 30%),
+    radial-gradient(at 100% 10%, rgba(255, 145, 77, 0.4) 0px, transparent 20%),
+    radial-gradient(at 100% 100%, rgba(255, 145, 77, 1) 0px, transparent 40%),
+    radial-gradient(at 30% 100%, rgba(255, 145, 77, 0.4) 0px, transparent 30%);
+
+  background-attachment: fixed;
+}
+.headerContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start !important;
+  align-items: flex-start !important;
+  gap: 32px;
+  text-align: left;
+  width: 30%;
+  color: var(--content-primary);
+}
+
+.headerContainer h1 {
+  font-family: var(--font-family-titles);
+  font-weight: var(--font-weight-semibold);
+  color: var(--content-primary);
+  font-size: var(--font-title-xl);
+}
+.headerContainer p {
+  font-family: var(--font-family-base);
+  font-weight: var(--font-weight-regular);
+  font-size: var(--font-p-m);
+}
+
+.finalView {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 32px;
+  padding: 44px 64px;
+  border-radius: 6px;
+  border: 1px solid var(--color-primary);
+  background-color: var(--background-primary);
+  max-width: 800px;
+}
+.resultsMainContent {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  align-self: stretch;
+  gap: 50px;
+}
+.textContent {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 32px;
+  font-family: var(--font-family-base);
+  color: var(--content-primary);
+  font-size: var(--font-subt-xs);
+  font-weight: var(--font-weight-regular);
+  width: 356px;
+}
+.resultTitle {
+  font-size: var(--font-p-m) !important;
+  font-weight: var(--font-weight-semibold) !important;
+}
+.scoreList {
+  list-style: disc;
+}
+.scoreCircle {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+  border-radius: 50%;
+  background: var(--color-primary);
+}
+
+.scoreValue {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--font-title-m);
+  font-family: var(--font-family-base);
+  font-weight: var(--font-weight-bold);
+  color: var(--content-primary);
+  margin: 0px;
+}
+.scoreDivider {
+  width: 72px;
+  height: 3px;
+  background-color: var(--content-primary);
+}
+.resultsFooter {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 32px;
+}
+.finalPromptText {
+  font-family: var(--font-family-base);
+  color: var(--content-primary);
+  font-size: var(--font-subt-xs);
+  font-weight: var(--font-weight-regular);
+}
+.actionButtons {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 22px;
+}
+.button {
+  font-size: var(--font-subt-xs) !important;
+}
+.contactSection {
+  width: 800px;
+  max-width: 900px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+  padding: 44px 64px;
+  background-color: var(--background-primary);
+  border-radius: 6px;
+}
+.lightText {
+  font-family: var(--font-family-base);
+  font-size: var(--font-p-s);
+  color: var(--content-tetriary);
+  text-align: center;
+  margin-top: 10px;
+  align-self: center;
+}
+.restartBtn{
+  font-size: var(--font-subt-xs) !important;
+  padding: 16px 28px;
+}
+
+/* ==========================================
+   BREAKPOINTS 
+   ========================================== */
+/* --- MOBILE ---  */
+.introWrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  flex-shrink: 0;
+  padding: 54px 22px;
+  gap: 32px;
+  min-height: 100dvh;
+}
+.backContainer {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--font-p-s);
+  gap: 10px;
+}
+.headerMobile {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 32px;
+  text-align: left;
+  color: var(--content-primary);
+}
+.headerMobile h1 {
+  font-family: var(--font-family-titles);
+  font-weight: var(--font-weight-semibold);
+  color: var(--content-primary);
+  font-size: var(--font-title-m);
+}
+.headerMobile p {
+  font-family: var(--font-family-base);
+  font-weight: var(--font-weight-regular);
+  font-size: var(--font-subt-xs);
+}
+.startContainer {
+  width: 100%;
+  margin-top: auto;
+  display: flex;
+  justify-content: center;
+}
+/* --bar--*/
+.barContainer {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-end;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+.staticProgressBar {
+  width: 100%;
+  height: 8px;
+  background-color: var(--background-secondary);
+  border-radius: 6px;
+}
+.staticBarText {
+  font-size: var(--font-p-s);
+  color: var(--content-tetriary);
+  align-self: flex-end;
+}
+.quizWrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-end;
+  flex-shrink: 0;
+  padding: 54px 12px;
+  gap: 32px;
+}
+.closeContainer {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-end;
+  font-size: var(--font-p-s);
+  gap: 10px;
+  align-self: flex-end;
+}
+.resultsWrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  flex-shrink: 0;
+  padding: 54px 22px;
+  gap: 32px;
+}
+.textContentMobile {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 22px;
+  font-family: var(--font-family-base);
+  color: var(--content-primary);
+  font-size: var(--font-subt-xs);
+  font-weight: var(--font-weight-regular);
+}
+.resultTitleMobile {
+  font-size: var(--font-p-m) !important;
+  font-weight: var(--font-weight-semibold) !important;
+}
+.scoreListMobile {
+  list-style: disc;
+}
+.scoreCircleMobile {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+  border-radius: 50%;
+  background: var(--color-primary);
+  width: 180px;
+  height: 180px;
+}
+.scoreValueMobile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--font-title-m);
+  font-family: var(--font-family-base);
+  font-weight: var(--font-weight-bold);
+  color: var(--content-primary);
+  margin: 0px;
+}
+.scoreDividerMobile {
+  width: 72px;
+  height: 3px;
+  background-color: var(--content-primary);
+}
+.resultsFooterMobile {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 22px;
+}
+.finalPromptTextMobile {
+  font-family: var(--font-family-base);
+  color: var(--content-primary);
+  font-size: var(--font-subt-xs);
+  font-weight: var(--font-weight-regular);
+}
+.actionButtonsMobile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  width: 100%;
+}
+.btnFull {
+  width: 100%;
+}
+.contactWrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  flex-shrink: 0;
+  padding: 54px 22px;
+  gap: 32px;
+  min-height: 100dvh;
+}
+.btnContainerMobile {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* ---  TABLETS PORTRAIT ---  */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+  .viewContainer {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    padding: 50px 40px;
+  }
+  .headerContainer {
+    gap: 12px;
+    width: 100%;
+    align-items: center;
+  }
+
+  .headerContainer h1 {
+    font-size: var(--font-title-l);
+  }
+  .headerContainer p {
+    font-size: var(--font-p-m);
+  }
+  .finalView {
+    margin-top: 30px;
+  }
+
+  .contactSection {
+    margin-top: 30px;
+    width: 100%;
+    padding: 44px 34px;
+  }
+  .resultsContainer h1 {
+    font-size: var(--font-title-s);
+  }
+  .scoreCircle p {
+    font-size: var(--font-title-s);
+  }
+
+  .resultsContainer p {
+    font-size: var(--font-p-m);
+  }
+
+  .results h2 {
+    font-size: var(--font-subt-m);
+  }
+  .resultsDescription {
+    font-size: var(--font-p-s);
+  }
+  .scoreCircle {
+    width: 180px;
+    height: 180px;
+  }
+  .scoreKey {
+    font-size: var(--font-p-s);
+  }
+  .resultsContainer h1 {
+    font-size: var(--font-title-m);
+  }
+  .scoreCircle p {
+    font-size: var(--font-title-l);
+  }
+
+  .resultsContainer p {
+    font-size: var(--font-p-m);
+  }
+  .resultsDescription {
+    font-size: var(--font-p-s);
+  }
+  .scoreCircle {
+    width: 200px;
+    height: 200px;
+  }
+  .results h2 {
+    margin: 30px;
+  }
+}
+
+/* --- 5. DESKTOP WIDER --- */
+@media (min-width: 1440px) {
+  .headerContainer {
+    gap: 10px;
+  }
+  .resultsContainer h1 {
+    font-size: var(--font-title-m);
+  }
+  .resultsContainer p {
+    font-size: var(--font-p-s);
+  }
+  .results h2 {
+    font-size: var(--font-title-s);
+    margin: 40px;
+  }
+  .scoreCircle {
+    width: 200px;
+    height: 200px;
+  }
+  .scoreCircle p {
+    font-size: var(--font-subt-l);
+  }
+  .scoreKey {
+    font-size: var(--font-p-m);
+    margin-top: 40px;
+  }
+  .contactSection {
+    gap: 22px;
+    padding: 24px 44px;
+  }
+}
+
+/* --- ULTRA WIDE DESKTOP --- */
+@media (min-width: 1600px) {
+
+}
+
+/* 6.LANDSCAPE*/
+@media (max-height: 480px) and (orientation: landscape) {
+}

@@ -1,0 +1,208 @@
+/* --- BASE STYLES (Mobile First) --- */
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  border-radius: 6px;
+  max-width: 568px;
+  width: 100%;
+  background-color: var(--content-secondary);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  cursor: pointer;
+  border: none;
+  background: none;
+  padding: 1rem;
+  text-align: left;
+  gap: 1rem;
+}
+
+.number {
+  max-width: 59px;
+  max-height: 48px;
+  padding: 12px 8px;
+  border-radius: 6px;
+  background-color: var(--accent-color-secondary);
+  color: var(--content-secondary);
+  font-family: var(--font-family-titles);
+  font-size: var(--font-title-s);
+  font-weight: var(--font-weight-regular);
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.title {
+  color: var(--content-primary);
+  font-family: var(--font-family-base);
+  font-size: var(--font-subt-m);
+  font-weight: var(--font-weight-semibold);
+  flex-grow: 1;
+}
+.extraContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+/* ANIMATION */
+.contentWrapper {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition:
+    grid-template-rows 0.3s ease-out,
+    opacity 0.2s ease-out;
+  opacity: 0;
+}
+
+.contentWrapper.open {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.contentInner {
+  overflow: hidden;
+}
+
+.list {
+  margin: 0;
+  list-style-position: outside;
+  list-style-type: disc;
+  color: var(--content-primary);
+  font-family: var(--font-family-base);
+  font-size: var(--font-subt-xs);
+  font-weight: var(--font-weight-regular);
+}
+
+/* ==========================================
+   BREAKPOINTS 
+   ========================================== */
+
+/* --- SMALLER MOBILES --- */
+@media (max-width: 345px) {
+  .header {
+    padding: 0.75rem;
+    gap: 0.5rem;
+  }
+  .title {
+    font-size: var(--font-p-m);
+  }
+  .number {
+    width: 30px;
+    height: 30px;
+    font-size: var(--font-p-s);
+  }
+  .list {
+    padding: 0 1rem 1rem 2.5rem;
+    font-size: var(--font-p-m) !important;
+  }
+  .extraContent {
+    padding: 0 5px;
+  }
+}
+
+/* --- MOBILE ---  */
+@media (min-width: 346px) and (max-width: 480px) {
+  .header {
+    padding: 0.75rem;
+    gap: 0.5rem;
+  }
+  .title {
+    font-size: var(--font-p-m);
+  }
+  .number {
+    width: 30px;
+    height: 30px;
+    font-size: var(--font-p-s);
+  }
+  .list {
+    padding: 0 1rem 1rem 2.5rem;
+    font-size: var(--font-p-m);
+  }
+  .extraContent {
+    padding: 0 5px;
+  }
+}
+/* --- MOBILE LARGE / PHABLETS ---  */
+@media screen and (min-width: 481px) and (max-width: 767px) {
+  .header {
+    padding: 1.25rem;
+  }
+  .title {
+    font-size: var(--font-p-m);
+  }
+  .number {
+    font-size: var(--font-p-m);
+    width: 40px;
+    height: 40px;
+  }
+  .list {
+    padding: 0 2rem 1.5rem 4.5rem;
+  }
+}
+
+/* ---  TABLETS PORTRAIT ---  */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+  .header {
+    padding: 1.25rem;
+  }
+  .title {
+    font-size: var(--font-p-m);
+  }
+  .number {
+    font-size: var(--font-p-m);
+    width: 40px;
+    height: 40px;
+  }
+  .list {
+    padding: 0 2rem 1.5rem 4.5rem;
+  }
+}
+
+/* --- 5. DESKTOP WIDER --- */
+@media (min-width: 1440px) {
+}
+/* 6.LANDSCAPE*/
+@media (max-height: 480px) and (orientation: landscape) {
+}
+
+/* --- LAPTOPS / DESKTOP ---  */
+@media (min-width: 1025px) and (max-width: 1439px) {
+  .header {
+    padding: 1.5rem;
+  }
+  .title {
+    font-size: 1.2rem;
+  }
+  .number {
+    width: 45px;
+    height: 45px;
+  }
+  .list {
+    padding: 0 2rem 2rem 5rem;
+  }
+}
+
+/* --- 5. DESKTOP WIDER--- */
+@media (min-width: 1440px) {
+  .header {
+    padding: 1.5rem 2rem;
+  }
+  .title {
+    font-size: 1.25rem;
+  }
+  .number {
+    width: 48px;
+    height: 48px;
+  }
+  .list {
+    padding: 0 2rem 2.5rem 5.5rem;
+    font-size: 1.1rem;
+  }
+}

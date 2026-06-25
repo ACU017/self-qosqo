@@ -1,0 +1,160 @@
+.sectionContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-self: stretch;
+  align-items: stretch;
+  gap: 200px;
+  padding: 224px 98px 0;
+  margin: 0 auto;
+}
+.imgContainer {
+  width: 100%;
+  max-height: 1200px;
+}
+.imgContainer img {
+  object-fit: fill;
+  width: 850px;
+  height: 100%;
+}
+.contentContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 32px;
+  color: var(--content-primary);
+}
+.contentContainer h2 {
+  font-family: var(--font-family-titles);
+  font-size: var(--font-title-xl);
+}
+.faqWrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 44px;
+}
+.faq {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 8px;
+  color: var(--content-primary);
+  font-family: var(--font-family-base);
+}
+.faq h3 {
+  font-size: var(--font-subt-s);
+  font-weight: var(--font-weight-semibold);
+}
+.faq p {
+  font-size: var(--font-p-m);
+  font-weight: var(--font-weight-regular);
+}
+/* ==========================================
+   BREAKPOINTS 
+   ========================================== */
+
+/* --- SMALLER MOBILES --- */
+@media (max-width: 345px) {
+  .sectionContainer {
+    flex-direction: column;
+    gap: 54px;
+    padding: 186px 20px;
+  }
+  .contentContainer {
+    gap: 22px;
+  }
+  .contentContainer h2 {
+    font-size: var(--font-title-m);
+  }
+  .faqWrapper {
+    gap: 32px;
+  }
+  .faq h3 {
+    font-size: var(--font-subt-xs);
+  }
+  .faq p {
+    font-size: var(--font-subt-xs);
+  }
+}
+
+/* --- MOBILE ---  */
+@media (min-width: 346px) and (max-width: 480px) {
+  .sectionContainer {
+    flex-direction: column;
+    gap: 54px;
+    padding: 186px 20px;
+  }
+  .contentContainer {
+    gap: 22px;
+  }
+  .contentContainer h2 {
+    font-size: var(--font-title-m);
+  }
+  .faqWrapper {
+    gap: 32px;
+  }
+  .faq h3 {
+    font-size: var(--font-subt-xs);
+  }
+  .faq p {
+    font-size: var(--font-subt-xs);
+  }
+}
+/* --- MOBILE LARGE / PHABLETS ---  */
+@media screen and (min-width: 481px) and (max-width: 767px) {
+  .sectionContainer {
+    flex-direction: column;
+    gap: 54px;
+    padding: 186px 20px;
+  }
+  .contentContainer {
+    gap: 22px;
+  }
+  .contentContainer h2 {
+    font-size: var(--font-title-l);
+  }
+  .faqWrapper {
+    gap: 32px;
+  }
+  .faq h3 {
+    font-size: var(--font-subt-s);
+  }
+  .faq p {
+    font-size: var(--font-subt-xs);
+  }
+}
+
+/* ---  TABLETS PORTRAIT ---  */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+  .sectionContainer {
+    flex-direction: column;
+    gap: 150px;
+    padding: 186px 40px;
+  }
+  .contentContainer {
+    gap: 22px;
+  }
+  .contentContainer h2 {
+    font-size: var(--font-title-l);
+  }
+  .faqWrapper {
+    gap: 32px;
+  }
+}
+
+
+/* --- 5. DESKTOP WIDER --- */
+@media (min-width: 1700px) {
+  .sectionContainer {
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 0px;
+  }
+}
+/* 6.LANDSCAPE*/
+@media (max-height: 480px) and (orientation: landscape) {
+}

@@ -1,0 +1,411 @@
+.sectionContainerA {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 98px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 98px 98px 200px;
+  background-color: var(--color-primary);
+}
+.contentContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: flex-start;
+}
+.headerContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 32px;
+  color: var(--content-primary);
+}
+.headerContainer h2 {
+  font-family: var(--font-family-titles);
+  font-size: var(--font-title-xl);
+  width: 50%;
+}
+.servicesContainer {
+  font-family: var(--font-family-base);
+  font-size: var(--font-p-m);
+  font-weight: var(--font-weight-regular);
+  width: 80%;
+}
+.servicesContainer ul {
+  display: flex;
+  flex-direction: column;
+  align-self: stretch;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 5px;
+  padding: 0;
+}
+.servicesContainer li {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+.cardContainer {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: center;
+  align-items: center;
+  gap: 26px;
+}
+.twoCards {
+  display: flex;
+  flex-direction: row;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 26px;
+  width: 100%;
+}
+.certus {
+  max-width: 800px;
+  width: 100%;
+  align-self: stretch;
+}
+.customCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center !important;
+  justify-content: center !important;
+  align-self: stretch;
+  max-width: 800px;
+  max-height: 250px;
+  height: auto;
+}
+.customCard img {
+  width: 64px;
+  display: flex;
+  align-items: center !important;
+  justify-content: center !important;
+}
+.twoCards img {
+  width: 80px;
+}
+.twoCards :global(.card-title) {
+  text-align: center;
+  width: 100%;
+}
+.certus :global(.card-title) {
+  text-align: center;
+  width: 40%;
+}
+
+.sectionContainerB {
+  display: flex;
+  flex-direction: column;
+  padding: 0px 0px 224px;
+  width: 100%;
+  margin: 0 auto;
+}
+.testimonialContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: flex-start;
+  width: 100%;
+  padding: 54px 98px;
+}
+.cardTestimonial {
+  display: flex;
+  flex-direction: row-reverse !important;
+  justify-content: center;
+  align-items: center;
+  gap: 54px;
+  max-width: 970px !important;
+}
+.cardTestimonial :global(.testimonial-img-custom) {
+  object-fit: contain;
+  width: 298px;
+  height: 298px;
+  margin-left: 50px;
+}
+
+.marqueeContainer {
+  background-color: var(--color-primary);
+  padding-top: 200px;
+  overflow: hidden;
+}
+.testimonialContainerMobile {
+  display: none;
+}
+/* ==========================================
+   BREAKPOINTS 
+   ========================================== */
+
+/* --- SMALLER MOBILES --- */
+@media (max-width: 345px) {
+  .sectionContainerA {
+    gap: 26px;
+    padding: 98px 20px 200px;
+  }
+  .contentContainer {
+    flex-direction: column;
+    gap: 54px;
+  }
+  .headerContainer {
+    align-items: center;
+    gap: 22px;
+  }
+  .headerContainer h2 {
+    font-size: var(--font-title-m);
+    width: 100%;
+  }
+  .servicesContainer {
+    font-size: var(--font-subt-xs);
+    width: 100%;
+  }
+  .testimonialContainer {
+    display: none;
+  }
+  .testimonialContainerMobile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    padding: 54px 20px;
+  }
+  .cardTestimonialMobile {
+    display: flex;
+    flex-direction: column !important;
+    justify-content: center;
+    align-items: center;
+    gap: 0px !important;
+    max-width: 900px !important;
+  }
+  .cardTestimonialMobile :global(.testimonial-img-custom) {
+    object-fit: contain;
+    width: 298px;
+    height: 298px;
+    margin-left: 0px;
+  }
+  .cardContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 26px;
+    width: 100%;
+  }
+  .twoCards :global(.card-title) {
+    text-align: center;
+    width: 100%;
+  }
+  .certus :global(.card-title) {
+    text-align: center;
+    width: 20%;
+  }
+}
+
+/* --- MOBILE ---  */
+@media (min-width: 346px) and (max-width: 480px) {
+  .sectionContainerA {
+    gap: 26px;
+    padding: 98px 20px 200px;
+  }
+  .contentContainer {
+    flex-direction: column;
+    gap: 54px;
+  }
+  .headerContainer {
+    align-items: center;
+    gap: 22px;
+  }
+  .headerContainer h2 {
+    font-size: var(--font-title-m);
+    width: 100%;
+  }
+  .servicesContainer {
+    font-size: var(--font-subt-xs);
+    width: 100%;
+  }
+  .testimonialContainer {
+    display: none;
+  }
+  .testimonialContainerMobile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    padding: 54px 20px;
+  }
+  .cardTestimonialMobile {
+    display: flex;
+    flex-direction: column !important;
+    justify-content: center;
+    align-items: center;
+    gap: 0px !important;
+    max-width: 900px !important;
+  }
+  .cardTestimonialMobile :global(.testimonial-img-custom) {
+    object-fit: contain;
+    width: 298px;
+    height: 298px;
+    margin-left: 0px;
+  }
+  .cardContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 26px;
+    width: 100%;
+  }
+  .twoCards :global(.card-title) {
+    text-align: center;
+    width: 100%;
+  }
+  .certus :global(.card-title) {
+    text-align: center;
+    width: 50%;
+  }
+}
+/* --- MOBILE LARGE / PHABLETS ---  */
+@media screen and (min-width: 481px) and (max-width: 767px) {
+  .sectionContainerA {
+    gap: 26px;
+    padding: 98px 20px 200px;
+  }
+  .contentContainer {
+    flex-direction: column;
+    gap: 54px;
+  }
+  .headerContainer {
+    align-items: center;
+    gap: 22px;
+  }
+  .headerContainer h2 {
+    font-size: var(--font-title-m);
+    width: 100%;
+  }
+  .servicesContainer {
+    font-size: var(--font-subt-xs);
+    width: 100%;
+  }
+  .testimonialContainer {
+    display: none;
+  }
+  .testimonialContainerMobile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    padding: 104px 20px 54px;
+  }
+  .cardTestimonialMobile {
+    display: flex;
+    flex-direction: column !important;
+    justify-content: center;
+    align-items: center;
+    gap: 0px !important;
+    max-width: 900px !important;
+  }
+  .cardTestimonialMobile :global(.testimonial-img-custom) {
+    object-fit: contain;
+    width: 180px;
+    height: 180px;
+    margin-left: 0px;
+  }
+  .cardContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 26px;
+    width: 100%;
+  }
+  .twoCards :global(.card-title) {
+    text-align: center;
+    width: 100%;
+  }
+  .certus :global(.card-title) {
+    text-align: center;
+    width: 50%;
+  }
+}
+
+/* ---  TABLETS PORTRAIT ---  */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+  .sectionContainerA {
+    gap: 98px;
+    padding: 184px 40px 200px;
+  }
+  .contentContainer {
+    flex-direction: column;
+    align-items: center;
+    gap: 54px;
+  }
+  .headerContainer {
+    align-items: center;
+    gap: 22px;
+  }
+  .headerContainer h2 {
+    font-size: var(--font-title-l);
+    width: 100%;
+  }
+  .servicesContainer {
+    font-size: var(--font-subt-s);
+    width: 100%;
+  }
+  .testimonialContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: flex-start;
+    width: 100%;
+    padding: 54px 40px;
+  }
+  .cardTestimonial {
+    display: flex;
+    flex-direction: row-reverse !important;
+    justify-content: center;
+    align-items: center;
+    gap: 54px;
+    width: 800px;
+    max-width: none !important;
+  }
+  .cardTestimonial :global(.testimonial-img-custom) {
+    object-fit: contain;
+    width: 298px;
+    height: 298px;
+    margin-left: 0px;
+  }
+
+  .testimonialContainerMobile {
+    display: none;
+  }
+  .cardContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 26px;
+    width: 100%;
+    max-width: 800px;
+  }
+  .certus {
+    width: 100% !important;
+  }
+  .twoCards :global(.card-title) {
+    text-align: center;
+    width: 100%;
+  }
+  .certus :global(.card-title) {
+    text-align: center;
+    width: 100%;
+  }
+}
+
+/* --- 5. DESKTOP WIDER --- */
+@media (min-width: 1440px) {
+}
+/* 6.LANDSCAPE*/
+@media (max-height: 480px) and (orientation: landscape) {
+}

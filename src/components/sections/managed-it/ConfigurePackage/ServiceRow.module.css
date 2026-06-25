@@ -1,0 +1,288 @@
+.rowContainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  align-self: stretch;
+  padding: 22px 0 22px 28px;
+  border: 1px solid var(--color-primary);
+  border-radius: 6px;
+  background-color: var(--background-primary);
+  color: var(--content-primary);
+  font-family: var(--font-family-base);
+  font-size: var(--font-subt-xs);
+  width: 645px;
+  max-height: 75px;
+}
+/* --- VARIANT: with-controls --- */
+.with-controls {
+  width: 464px;
+}
+
+/* --- VARIANT: input-only --- */
+.input-only {
+  padding: 22px !important;
+  max-width: 165px !important;
+  min-width: 165px !important;
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+}
+
+.input-only .label {
+  color: var(--content-tetriary);
+}
+
+.leftSection {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+.checkbox {
+  appearance: none;
+  -webkit-appearance: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--color-primary);
+  background-color: var(--background-primary);
+  border-radius: 1px;
+  cursor: pointer;
+  isolation: isolate;
+  position: relative;
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.checkbox:checked {
+  background-color: var(--color-primary);
+}
+
+.checkbox::before {
+  content: "";
+  z-index: 1;
+  width: 11px;
+  height: 11px;
+  background-color: white;
+  clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%);
+  transform: scale(0);
+  transform-origin: center;
+  transition: 120ms transform ease-in-out;
+}
+
+.checkbox:checked::before {
+  transform: scale(1);
+}
+.checkbox:checked::before {
+  transform: scale(1);
+}
+.selectWrapper {
+  display: flex;
+  align-items: center;
+  position: relative;
+  width: fit-content;
+}
+.select {
+  appearance: none;
+  -webkit-appearance: none;
+  background-color: transparent;
+  width: auto;
+  border: none;
+  padding: 8px 50px 8px 12px;
+  cursor: pointer;
+  font-family: inherit;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 12px;
+  color: var(--content-tetriary);
+}
+.select option {
+  background-color: var(--background-primary);
+  border: 1px solid var(--color-primary);
+  border-radius: 6px;
+  padding: 10px;
+  border: none;
+}
+.select:focus {
+  outline: none;
+  box-shadow: none;
+  border: none;
+}
+.inputNumber {
+  border: none;
+  background: transparent;
+  width: 40px;
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: bold;
+  color: var(--content-primary);
+  text-align: center;
+  outline: none;
+}
+
+/* ==========================================
+   BREAKPOINTS 
+   ========================================== */
+
+/* --- SMALLER MOBILES --- */
+@media (max-width: 345px) {
+  .rowContainer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    align-self: stretch;
+    flex-wrap: wrap;
+    padding: 22px 22px;
+    font-size: var(--font-p-s);
+    width: 100%;
+    max-height: none;
+  }
+  .selectWrapper {
+    transition: all 0.3s ease;
+    display: block;
+  }
+  .mobileHidden {
+    display: none;
+  }
+
+  .controlsGroup {
+    width: 100%;
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .select {
+    padding: 22p 22px;
+    border: 1px solid var(--color-primary);
+    border-radius: 6px;
+    background-color: var(--background-primary);
+    color: var(--content-primary);
+    font-family: var(--font-family-base);
+    font-size: var(--font-p-s);
+  }
+  /* --- VARIANT: with-controls --- */
+  .with-controls {
+    width: 100%;
+  }
+
+  /* --- VARIANT: input-only --- */
+  .input-only {
+    padding: 22px !important;
+    max-width: 330px !important;
+  }
+}
+
+/* --- MOBILE ---  */
+@media (min-width: 346px) and (max-width: 480px) {
+  .rowContainer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    align-self: stretch;
+    flex-wrap: wrap;
+    padding: 22px 22px;
+    font-size: var(--font-p-s);
+    width: 100%;
+    max-height: none;
+  }
+  .selectWrapper {
+    transition: all 0.3s ease;
+    display: block;
+  }
+  .mobileHidden {
+    display: none;
+  }
+
+  .controlsGroup {
+    width: 100%;
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .select {
+    padding: 22p 22px;
+    border: 1px solid var(--color-primary);
+    border-radius: 6px;
+    background-color: var(--background-primary);
+    color: var(--content-primary);
+    font-family: var(--font-family-base);
+    font-size: var(--font-p-s);
+  }
+  /* --- VARIANT: with-controls --- */
+  .with-controls {
+    width: 100%;
+  }
+
+  /* --- VARIANT: input-only --- */
+  .input-only {
+    padding: 22px !important;
+    width: 100%;
+    max-width: none !important;
+  }
+}
+/* --- MOBILE LARGE / PHABLETS ---  */
+@media screen and (min-width: 481px) and (max-width: 767px) {
+  .rowContainer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    align-self: stretch;
+    flex-wrap: wrap;
+    padding: 22px 22px;
+    font-size: var(--font-p-s);
+    width: 100%;
+    max-height: none;
+  }
+  .selectWrapper {
+    transition: all 0.3s ease;
+    display: block;
+  }
+  .mobileHidden {
+    display: none;
+  }
+
+  .controlsGroup {
+    width: 100%;
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .select {
+    padding: 22p 22px;
+    border: 1px solid var(--color-primary);
+    border-radius: 6px;
+    background-color: var(--background-primary);
+    color: var(--content-primary);
+    font-family: var(--font-family-base);
+    font-size: var(--font-p-s);
+  }
+  /* --- VARIANT: with-controls --- */
+  .with-controls {
+    max-width: none !important;
+    width: 100% !important;
+  }
+
+  /* --- VARIANT: input-only --- */
+  .input-only {
+    padding: 22px !important;
+    width: 100% !important;
+    max-width: none !important;
+  }
+}
+
+/* ---  TABLETS PORTRAIT ---  */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+}
+
+/* --- 5. DESKTOP WIDER --- */
+@media (min-width: 1440px) {
+}
+/* 6.LANDSCAPE*/
+@media (max-height: 480px) and (orientation: landscape) {
+}

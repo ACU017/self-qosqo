@@ -1,0 +1,29 @@
+.heroUnderline {
+    display: block;
+    width: 260px; 
+    height: auto;
+    overflow: visible;
+}
+
+.underlinePath {
+    fill: none;
+    stroke: #7A3DF0;
+    stroke-width: 10;
+    stroke-linecap: round;
+    stroke-dasharray: var(--path-length);
+    stroke-dashoffset: var(--path-length);
+    animation: underlineDraw 900ms cubic-bezier(.2,.8,.2,1) 250ms forwards;
+}
+
+@keyframes underlineDraw {
+    to {
+        stroke-dashoffset: 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .underlinePath {
+        animation: none;
+        stroke-dashoffset: 0;
+    }
+}

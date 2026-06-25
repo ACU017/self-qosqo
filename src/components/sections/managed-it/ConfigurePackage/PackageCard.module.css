@@ -1,0 +1,177 @@
+.cardContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  align-self: stretch;
+  gap: 32px;
+  padding: 44px 32px 32px;
+  border: 1px solid var(--color-primary);
+  border-radius: 6px;
+  position: relative;
+  max-width: 300px;
+  height: 450px;
+  transition: background-color 0.2s ease;
+}
+.cardContainer:hover {
+  background-color: rgba(206, 207, 255, 0.3);
+}
+.cardContainer.active {
+  background-color: rgba(206, 207, 255, 0.3);
+}
+.badge {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 8px 22px;
+  gap: 10px;
+  position: absolute;
+  left: 10px;
+  top: -18px;
+  border: 1px solid var(--color-primary);
+  border-radius: 40px;
+  background-color: var(--color-primary);
+  color: var(--content-secondary);
+  font-family: var(--font-family-base);
+  font-weight: var(--font-weight-regular);
+  font-size: var(--font-p-s);
+}
+.topContent,
+.priceContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  font-family: var(--font-family-base);
+}
+.title {
+  color: var(--content-primary);
+  font-weight: var(--font-family-medium);
+  font-size: var(--font-p-m);
+}
+.amount {
+  color: var(--content-primary);
+  font-weight: var(--font-family-regular);
+  font-size: var(--font-p-l);
+}
+.greyTxt,
+.greymobile {
+  font-weight: var(--font-weight-regular);
+  font-size: var(--font-p-s);
+  color: var(--content-tetriary);
+}
+.featuresLink {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  font-weight: var(--font-weight-regular);
+  font-size: var(--font-p-s);
+  color: var(--content-primary);
+  cursor: pointer;
+}
+.featuresLink:hover {
+  color: var(--content-tetriary);
+}
+.featuresLink:active {
+  color: var(--content-tetriary);
+}
+.mobileTxt {
+  display: none;
+}
+/* ==========================================
+   BREAKPOINTS 
+   ========================================== */
+
+/* --- SMALLER MOBILES --- */
+@media (max-width: 345px) {
+  .cardContainer {
+    gap: 22px;
+    padding: 32px 12px 22px;
+    max-width: 146px;
+    width: 100%;
+    height: 350px;
+  }
+  .badge {
+    padding: 6px 12px;
+    position: absolute;
+    left: 10px;
+    top: -18px;
+  }
+  .greyTxt,
+  .featuresLink {
+    display: none;
+  }
+
+  .amount {
+    font-size: var(--font-p-m);
+  }
+  .mobileTxt {
+    display: flex;
+  }
+}
+
+/* --- MOBILE ---  */
+@media (min-width: 346px) and (max-width: 480px) {
+  .cardContainer {
+    gap: 22px;
+    padding: 32px 22px 22px;
+    max-width: 300px;
+    height: 350px;
+  }
+  .badge {
+    padding: 6px 12px;
+    position: absolute;
+    left: 10px;
+    top: -18px;
+  }
+  .greyTxt,
+  .featuresLink {
+    display: none;
+  }
+
+  .amount {
+    font-size: var(--font-p-m);
+  }
+  .mobileTxt {
+    display: flex;
+  }
+}
+/* --- MOBILE LARGE / PHABLETS ---  */
+@media screen and (min-width: 481px) and (max-width: 767px) {
+  .cardContainer {
+    gap: 22px;
+    padding: 32px 22px 22px;
+    max-width: 300px;
+    height: 450px;
+  }
+  .badge {
+    padding: 6px 12px;
+    position: absolute;
+    left: 10px;
+    top: -18px;
+  }
+  .greyTxt,
+  .featuresLink {
+    display: none;
+  }
+
+  .amount {
+    font-size: var(--font-p-m);
+  }
+  .mobileTxt {
+    display: flex;
+  }
+}
+
+/* ---  TABLETS PORTRAIT ---  */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+}
+
+/* --- 5. DESKTOP WIDER --- */
+@media (min-width: 1440px) {
+}
+/* 6.LANDSCAPE*/
+@media (max-height: 480px) and (orientation: landscape) {
+}

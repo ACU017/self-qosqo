@@ -1,0 +1,52 @@
+.pill {
+  display: inline-block;
+  padding: 16px 28px;
+  border-radius: 40px;
+  font-size: var(--font-subt-xs);
+  text-decoration: none;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+  cursor: pointer;
+  color: var(--content-primary);
+}
+
+/* VARIANTS */
+/* primary */
+.primary {
+  border: 2px solid var(--accent-color-secondary);
+}
+.primary:hover {
+  color: var(--content-secondary);
+  background-color: var(--accent-color-secondary);
+}
+/* secondary */
+.secondary {
+  border: 2px solid var(--background-primary);
+  background-color: var(--background-primary);
+  cursor: default;
+}
+/* active state */
+.active {
+  background-color: var(--accent-color-secondary);
+  color: var(--content-secondary);
+}
+
+/* ==========================================
+   BREAKPOINTS 
+   ========================================== */
+
+/* --- SMALLER MOBILES --- */
+@media (max-width: 345px) {
+  .secondary {
+    padding: 6px 16px;
+    font-size: var(--font-p-s);
+  }
+}
+
+/* --- MOBILE ---  */
+@media (min-width: 346px) and (max-width: 480px) {
+  .secondary {
+    padding: 6px 16px;
+    font-size: var(--font-p-s);
+  }
+}

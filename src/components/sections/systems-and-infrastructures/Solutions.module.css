@@ -1,0 +1,249 @@
+.sectionContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 98px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0px 98px 224px;
+}
+.headerContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+  color: var(--content-primary);
+}
+.headerContainer h2 {
+  font-family: var(--font-family-titles);
+  font-size: var(--font-title-xl);
+  text-align: center;
+  margin: 0;
+}
+.headerContainer h3 {
+  font-family: var(--font-family-base);
+  font-size: var(--font-p-m);
+  line-height: 30px;
+  text-align: center;
+  width: 55%;
+}
+.progressContainer,
+.bottomContainer {
+  width: 100%;
+}
+.contentContainer {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 32px 42px;
+}
+.cardContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  font-family: var(--font-family-base);
+  text-align: left !important;
+}
+.cardContainer h4 {
+  font-size: var(--font-p-m);
+  font-weight: var(--font-weight-medium);
+  width: 70%;
+}
+.cardContainer p {
+  font-size: var(--font-subt-xs);
+  width: 70%;
+}
+
+/* ==========================================
+   BREAKPOINTS 
+   ========================================== */
+
+/* --- SMALLER MOBILES --- */
+@media (max-width: 345px) {
+  .sectionContainer {
+    gap: 26px;
+    padding: 156px 10px;
+  }
+  .headerContainer {
+    align-items: flex-start;
+    gap: 22px;
+    width: 100%;
+    text-align: left !important;
+  }
+  .headerContainer h2 {
+    font-size: var(--font-title-m);
+    margin: 0;
+    text-align: left !important;
+  }
+  .headerContainer h3 {
+    width: 100% !important;
+    text-align: left !important;
+  }
+  .cardContainer {
+    gap: 10px;
+  }
+  .bottomContainer {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start !important;
+    align-items: stretch;
+    align-self: flex-start !important;
+  }
+  .contentContainer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 22px;
+    width: 100%;
+    padding: 0;
+  }
+  .progressContainer {
+    width: 100px;
+  }
+  .cardContainer h4 {
+    font-size: var(--font-subt-xs);
+    font-weight: var(--font-weight-semibold);
+  }
+  .cardContainer p {
+    font-size: var(--font-subt-xs);
+  }
+}
+
+/* --- MOBILE ---  */
+@media (min-width: 346px) and (max-width: 480px) {
+  .sectionContainer {
+    gap: 26px;
+    padding: 156px 10px;
+  }
+  .headerContainer {
+    align-items: flex-start;
+    gap: 22px;
+    width: 100%;
+  }
+  .headerContainer h2 {
+    font-size: var(--font-title-m);
+    margin: 0;
+    text-align: left !important;
+  }
+  .headerContainer h3 {
+    width: 100% !important;
+    text-align: left !important;
+  }
+  .cardContainer {
+    gap: 10px;
+  }
+  .bottomContainer {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start !important;
+    align-items: stretch;
+    align-self: flex-start !important;
+  }
+  .contentContainer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 40px;
+    width: 100%;
+    padding: 0;
+  }
+  .progressContainer {
+    width: 100px;
+  }
+  .cardContainer h4 {
+    font-size: var(--font-subt-xs);
+    font-weight: var(--font-weight-semibold);
+  }
+  .cardContainer p {
+    font-size: var(--font-subt-xs);
+  }
+}
+/* --- MOBILE LARGE / PHABLETS ---  */
+@media screen and (min-width: 481px) and (max-width: 767px) {
+  .sectionContainer {
+    gap: 26px;
+    padding: 156px 10px;
+  }
+  .headerContainer {
+    align-items: flex-start;
+    gap: 22px;
+    width: 100%;
+  }
+  .headerContainer h2 {
+    font-size: var(--font-title-m);
+    margin: 0;
+    text-align: left;
+  }
+  .headerContainer h3 {
+    width: 100% !important;
+    text-align: left;
+  }
+  .cardContainer {
+    gap: 10px;
+  }
+  .bottomContainer {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start !important;
+    align-items: stretch;
+    align-self: flex-start !important;
+    margin: 0 auto;
+  }
+  .contentContainer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 22px;
+    width: 100%;
+    padding: 0;
+  }
+  .progressContainer {
+    width: 100px;
+  }
+}
+
+/* ---  TABLETS PORTRAIT ---  */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+  .sectionContainer {
+    gap: 98px;
+    padding: 184px 40px;
+  }
+  .headerContainer {
+    align-items: flex-start;
+  }
+  .headerContainer h2 {
+    font-size: var(--font-title-l);
+    text-align: left !important;
+  }
+  .headerContainer h3 {
+    text-align: left !important;
+    width: 100%;
+  }
+  .bottomContainer {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start !important;
+    align-items: stretch;
+    align-self: flex-start !important;
+    margin: 0 auto;
+  }
+  .contentContainer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 22px;
+    width: 100%;
+    padding: 0;
+  }
+  .progressContainer {
+    width: 100px;
+  }
+}
+
+/* --- 5. DESKTOP WIDER --- */
+@media (min-width: 1440px) {
+}
+/* 6.LANDSCAPE*/
+@media (max-height: 480px) and (orientation: landscape) {
+}

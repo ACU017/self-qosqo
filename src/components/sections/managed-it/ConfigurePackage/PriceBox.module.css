@@ -1,0 +1,129 @@
+.priceContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 32px;
+  padding: 32px 22px;
+  background-color: var(--background-primary);
+  border-radius: 6px;
+  font-family: var(--font-family-base);
+  max-width: 400px;
+}
+.title {
+  font-size: var(--font-subt-s);
+  font-weight: var(--font-weight-semibold);
+}
+.summarie {
+  display: flex;
+  flex-direction: column;
+}
+.sectionSubtitle {
+  font-size: var(--font-p-s);
+  font-weight: var(--font-weight-regular);
+}
+.summaryLine,
+.textGroup {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.textGroup {
+  gap: 10px;
+}
+.itemPrice,
+.itemLabel,
+.itemDetails {
+  font-size: var(--font-p-s);
+  font-weight: var(--font-weight-regular);
+  color: var(--content-tetriary);
+}
+.prices {
+  display: flex;
+  flex-direction: column;
+}
+.priceRow {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  font-size: var(--font-subt-xs);
+  font-weight: var(--font-weight-semibold);
+  margin-top: 16px;
+}
+.totalRow {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin: 16px 0 16px;
+  font-size: var(--font-subt-s);
+  font-weight: var(--font-weight-semibold);
+}
+.requestButton {
+  width: 100%;
+  align-self: center;
+}
+.footerInfo {
+  font-size: var(--font-p-s);
+  font-weight: var(--font-weight-regular);
+  color: var(--content-tetriary);
+}
+.footerInfo p {
+  margin: 0;
+}
+.separator {
+  width: 100%;
+  height: 1px;
+  background-color: var(--color-primary);
+  align-self: center;
+  margin-top: 16px;
+}
+/* ==========================================
+   BREAKPOINTS 
+   ========================================== */
+
+/* --- SMALLER MOBILES --- */
+@media (max-width: 345px) {
+  .priceContainer {
+    gap: 0px;
+  }
+  .requestButton {
+    margin-bottom: 22px;
+  }
+}
+
+/* --- MOBILE ---  */
+@media (min-width: 346px) and (max-width: 480px) {
+  .priceContainer {
+    gap: 0px;
+  }
+  .requestButton {
+    margin-bottom: 22px;
+  }
+}
+/* --- MOBILE LARGE / PHABLETS ---  */
+@media screen and (min-width: 481px) and (max-width: 767px) {
+  .priceContainer {
+    gap: 0px;
+  }
+  .requestButton {
+    margin-bottom: 22px;
+  }
+}
+
+/* ---  TABLETS PORTRAIT ---  */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+  .priceContainer {
+    max-width: none;
+    width: 100%;
+    margin: 0 auto;
+  }
+}
+
+/* --- 5. DESKTOP WIDER --- */
+@media (min-width: 1440px) {
+}
+/* 6.LANDSCAPE*/
+@media (max-height: 480px) and (orientation: landscape) {
+}

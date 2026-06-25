@@ -1,0 +1,693 @@
+.sectionContainerA {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 98px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 98px 98px 200px;
+  background-color: var(--color-primary);
+}
+.contentContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.cardContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  gap: 26px;
+  margin-bottom: 200px;
+}
+.customCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center !important;
+  justify-content: center !important;
+  align-self: stretch;
+  max-width: 300px;
+  max-height: 210px;
+  height: auto;
+  text-align: center;
+}
+.customCard img {
+  width: 64px;
+  height: 64px;
+  display: flex;
+  align-items: center !important;
+  justify-content: center !important;
+}
+.customCard :global(.card-title) {
+  text-align: center;
+  width: 50%;
+}
+.headerContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 32px;
+  color: var(--content-primary);
+  text-align: center;
+}
+.headerContainer h2 {
+  font-family: var(--font-family-titles);
+  font-size: var(--font-title-xl);
+  width: 100%;
+}
+.headerContainer h3 {
+  font-family: var(--font-family-base);
+  font-size: var(--font-p-m);
+  width: 70%;
+  align-self: center;
+}
+.tableContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-self: stretch;
+  align-items: center;
+  gap: 22px;
+  width: 100%;
+  background-color: var(--background-primary);
+  padding: 44px 84px;
+  border-radius: 6px;
+}
+.headerRow {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: flex-start;
+  width: 100%;
+}
+.headerTitles {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  font-family: var(--font-family-base);
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-subt-m);
+  text-align: center;
+}
+.headerSpan {
+  flex: 3;
+  display: flex;
+  justify-content: center;
+}
+
+.sectionContainerB {
+  display: flex;
+  flex-direction: column;
+  padding: 0px 0px 224px;
+  width: 100%;
+  margin: 0 auto;
+}
+.testimonialContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: flex-start;
+  width: 100%;
+  padding: 54px 98px;
+}
+.cardTestimonial {
+  display: flex;
+  flex-direction: row-reverse !important;
+  justify-content: center;
+  align-items: center;
+  gap: 54px;
+  max-width: 970px !important;
+}
+.cardTestimonial :global(.testimonial-img-custom) {
+  object-fit: contain;
+  width: 298px;
+  height: 298px;
+  margin-left: 50px;
+}
+
+.marqueeContainer {
+  background-color: var(--color-primary);
+  padding-top: 200px;
+  overflow: hidden;
+}
+.testimonialContainerMobile,
+.tableContainerMobile {
+  display: none;
+}
+
+/* ==========================================
+   BREAKPOINTS 
+   ========================================== */
+
+/* --- SMALLER MOBILES --- */
+@media (max-width: 345px) {
+  .sectionContainerA {
+    gap: 0px;
+    padding: 98px 20px;
+  }
+  .contentContainer {
+    flex-direction: column;
+    gap: 0px;
+  }
+  .headerContainer {
+    gap: 22px;
+    text-align: left !important;
+    width: 100%;
+  }
+  .headerContainer h2 {
+    font-size: var(--font-title-m);
+    width: 100%;
+  }
+  .headerContainer h3 {
+    width: 100%;
+  }
+  .testimonialContainer,
+  .tableContainer {
+    display: none !important;
+  }
+  .tableContainerMobile {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 54px;
+    margin-top: 54px;
+  }
+  .positive,
+  .negative {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 32px;
+    padding: 32px;
+    background-color: var(--content-secondary);
+    color: var(--content-primary);
+    font-family: var(--font-family-base);
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+  }
+  .positive h4,
+  .negative h4 {
+    font-size: var(--font-subt-m);
+    font-weight: var(--font-weight-semibold);
+  }
+  .list {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 32px;
+  }
+  .listItem {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+  }
+  .listItem span {
+    color: var(--content-primary);
+    font-family: var(--font-family-base);
+    font-size: var(--font-subt-xs);
+    font-weight: var(--font-weight-regular);
+  }
+  .iconContainerGreen,
+  .iconContainerRed {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    flex-shrink: 0;
+  }
+  .iconContainerRed {
+    background-color: var(--negative);
+    border-radius: 50%;
+    color: var(--background-primary);
+  }
+  .iconContainerGreen {
+    background-color: var(--positive);
+    color: var(--background-primary);
+    border-radius: 50%;
+  }
+  .testimonialContainerMobile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    padding: 54px 20px;
+  }
+  .cardTestimonialMobile {
+    display: flex;
+    flex-direction: column !important;
+    justify-content: center;
+    align-items: center;
+    gap: 0px !important;
+    max-width: 900px !important;
+  }
+  .cardTestimonialMobile :global(.testimonial-img-custom) {
+    object-fit: contain;
+    width: 298px;
+    height: 298px;
+    margin-left: 0px;
+  }
+  .cardContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 26px;
+    width: 100%;
+  }
+  .customCard {
+    max-width: none !important;
+    width: 100%;
+  }
+  .sectionContainerB {
+    padding: 0px 0px;
+  }
+  .marqueeContainer {
+    padding-top: 98px;
+  }
+}
+
+/* --- MOBILE ---  */
+@media (min-width: 346px) and (max-width: 480px) {
+  .sectionContainerA {
+    gap: 0px;
+    padding: 98px 20px;
+  }
+  .contentContainer {
+    flex-direction: column;
+    gap: 98px;
+  }
+  .headerContainer {
+    gap: 22px;
+    text-align: left !important;
+    width: 100%;
+  }
+  .headerContainer h2 {
+    font-size: var(--font-title-m);
+    width: 100%;
+  }
+  .headerContainer h3 {
+    width: 100%;
+  }
+  .testimonialContainer,
+  .tableContainer {
+    display: none !important;
+  }
+  .tableContainerMobile {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 54px;
+    margin-top: 54px;
+  }
+  .positive,
+  .negative {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 32px;
+    padding: 32px;
+    background-color: var(--content-secondary);
+    color: var(--content-primary);
+    font-family: var(--font-family-base);
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+  }
+  .positive h4,
+  .negative h4 {
+    font-size: var(--font-subt-m);
+    font-weight: var(--font-weight-semibold);
+  }
+  .list {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 32px;
+  }
+  .listItem {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+  }
+  .listItem span {
+    color: var(--content-primary);
+    font-family: var(--font-family-base);
+    font-size: var(--font-subt-xs);
+    font-weight: var(--font-weight-regular);
+  }
+  .iconContainerGreen,
+  .iconContainerRed {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    flex-shrink: 0;
+  }
+  .iconContainerRed {
+    background-color: var(--negative);
+    border-radius: 50%;
+    color: var(--background-primary);
+  }
+  .iconContainerGreen {
+    background-color: var(--positive);
+    color: var(--background-primary);
+    border-radius: 50%;
+  }
+  .testimonialContainerMobile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    padding: 54px 20px;
+  }
+  .cardTestimonialMobile {
+    display: flex;
+    flex-direction: column !important;
+    justify-content: center;
+    align-items: center;
+    gap: 0px !important;
+    max-width: 900px !important;
+  }
+  .cardTestimonialMobile :global(.testimonial-img-custom) {
+    object-fit: contain;
+    width: 298px;
+    height: 298px;
+    margin-left: 0px;
+  }
+  .cardContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 26px;
+    width: 100%;
+    margin: 0 auto;
+  }
+  .customCard {
+    max-width: none !important;
+    width: 100%;
+  }
+  .sectionContainerB {
+    padding: 0px 0px;
+  }
+  .marqueeContainer {
+    padding-top: 98px;
+  }
+}
+/* --- MOBILE LARGE / PHABLETS ---  */
+@media screen and (min-width: 481px) and (max-width: 767px) {
+.sectionContainerA {
+    gap: 0px;
+    padding: 98px 20px;
+  }
+  .contentContainer {
+    flex-direction: column;
+    gap: 98px;
+  }
+  .headerContainer {
+    gap: 22px;
+    text-align: left !important;
+    width: 100%;
+  }
+  .headerContainer h2 {
+    font-size: var(--font-title-m);
+    width: 100%;
+  }
+  .headerContainer h3 {
+    width: 100%;
+  }
+  .testimonialContainer,
+  .tableContainer {
+    display: none !important;
+  }
+  .tableContainerMobile {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 54px;
+    margin-top: 54px;
+  }
+  .positive,
+  .negative {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 32px;
+    padding: 32px;
+    background-color: var(--content-secondary);
+    color: var(--content-primary);
+    font-family: var(--font-family-base);
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+  }
+  .positive h4,
+  .negative h4 {
+    font-size: var(--font-subt-m);
+    font-weight: var(--font-weight-semibold);
+  }
+  .list {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 32px;
+  }
+  .listItem {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+  }
+  .listItem span {
+    color: var(--content-primary);
+    font-family: var(--font-family-base);
+    font-size: var(--font-subt-xs);
+    font-weight: var(--font-weight-regular);
+  }
+  .iconContainerGreen,
+  .iconContainerRed {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    flex-shrink: 0;
+  }
+  .iconContainerRed {
+    background-color: var(--negative);
+    border-radius: 50%;
+    color: var(--background-primary);
+  }
+  .iconContainerGreen {
+    background-color: var(--positive);
+    color: var(--background-primary);
+    border-radius: 50%;
+  }
+  .testimonialContainerMobile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    padding: 54px 20px;
+  }
+  .cardTestimonialMobile {
+    display: flex;
+    flex-direction: column !important;
+    justify-content: center;
+    align-items: center;
+    gap: 0px !important;
+    max-width: 900px !important;
+  }
+  .cardTestimonialMobile :global(.testimonial-img-custom) {
+    object-fit: contain;
+    width: 298px;
+    height: 298px;
+    margin-left: 0px;
+  }
+  .cardContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 26px;
+    width: 100%;
+    margin: 0 auto;
+  }
+  .customCard {
+    max-width: none !important;
+    width: 100%;
+  }
+  .sectionContainerB {
+    padding: 0px 0px;
+  }
+  .marqueeContainer {
+    padding-top: 98px;
+  }
+}
+
+/* ---  TABLETS PORTRAIT ---  */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+  .sectionContainerA {
+    gap: 0px;
+    padding: 98px 40px;
+  }
+  .contentContainer {
+    flex-direction: column;
+    gap: 98px;
+  }
+  .headerContainer {
+    gap: 22px;
+    text-align: left !important;
+    width: 100%;
+  }
+  .headerContainer h2 {
+    font-size: var(--font-title-m);
+    width: 100%;
+  }
+  .headerContainer h3 {
+    width: 100%;
+  }
+  .testimonialContainer,
+  .tableContainer {
+    display: none !important;
+  }
+  .tableContainerMobile {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 54px;
+    margin-top: 54px;
+  }
+  .positive,
+  .negative {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 32px;
+    padding: 32px;
+    background-color: var(--content-secondary);
+    color: var(--content-primary);
+    font-family: var(--font-family-base);
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+  }
+  .positive h4,
+  .negative h4 {
+    font-size: var(--font-subt-m);
+    font-weight: var(--font-weight-semibold);
+  }
+  .list {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 32px;
+  }
+  .listItem {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+  }
+  .listItem span {
+    color: var(--content-primary);
+    font-family: var(--font-family-base);
+    font-size: var(--font-subt-xs);
+    font-weight: var(--font-weight-regular);
+  }
+  .iconContainerGreen,
+  .iconContainerRed {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    flex-shrink: 0;
+  }
+  .iconContainerRed {
+    background-color: var(--negative);
+    border-radius: 50%;
+    color: var(--background-primary);
+  }
+  .iconContainerGreen {
+    background-color: var(--positive);
+    color: var(--background-primary);
+    border-radius: 50%;
+  }
+  .testimonialContainerMobile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    padding: 54px 20px;
+  }
+  .cardTestimonialMobile {
+    display: flex;
+    flex-direction: column !important;
+    justify-content: center;
+    align-items: center;
+    gap: 0px !important;
+    max-width: 900px !important;
+  }
+  .cardTestimonialMobile :global(.testimonial-img-custom) {
+    object-fit: contain;
+    width: 298px;
+    height: 298px;
+    margin-left: 0px;
+  }
+  .cardContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 26px;
+    width: 100%;
+    margin: 0 auto;
+  }
+  .customCard {
+    max-width: none !important;
+    width: 100%;
+  }
+  .sectionContainerB {
+    padding: 0px 0px;
+  }
+  .marqueeContainer {
+    padding-top: 98px;
+  }
+}
+
+/* --- 5. DESKTOP WIDER --- */
+@media (min-width: 1440px) {
+}
+/* 6.LANDSCAPE*/
+@media (max-height: 480px) and (orientation: landscape) {
+}

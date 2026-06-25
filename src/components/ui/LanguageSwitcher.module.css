@@ -1,0 +1,94 @@
+.dropDownContainer {
+  width: 100%;
+}
+.dropdownToggle {
+  width: 100% !important;
+  border: none !important;
+  background-color: transparent !important;
+  color: black !important;
+  font-weight: var(--font-weight-regular) !important;
+  font-size: var(--font-subt-xs) !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  gap: 5px !important;
+}
+.dropDownMenu {
+  border: none;
+  background-color: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(9.5px) !important;
+  padding: 12px !important;
+  min-width: 160px;
+  position: static !important;
+}
+.menuLayout {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 12px !important;
+  width: 100%;
+}
+
+.activeLang {
+  font-weight: var(--font-weight-bold) !important;
+}
+
+.iconLang {
+  margin-right: 0.5rem !important;
+  width: 24px;
+  height: 24px;
+}
+
+:global(.dropdown-item) {
+  display: flex;
+  align-items: center;
+  font-size: 18px;
+  width: 100%;
+  padding: 4px 8px;
+  color: inherit;
+  text-decoration: none;
+}
+
+:global(.dropdown-item:hover) {
+  background: var(--gradient-primary);
+  font-weight: 700;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+/* ==========================================
+   BREAKPOINTS 
+   ========================================== */
+
+/* --- SMALLER MOBILES --- */
+@media (max-width: 345px) {
+  .dropDownMenu {
+    background-color: transparent;
+    backdrop-filter: none !important;
+  }
+}
+
+/* --- MOBILE ---  */
+@media (min-width: 346px) and (max-width: 480px) {
+  .dropDownMenu {
+    background-color: transparent;
+    backdrop-filter: none !important;
+  }
+}
+/* --- MOBILE LARGE / PHABLETS ---  */
+@media screen and (min-width: 481px) and (max-width: 767px) {
+  .dropDownMenu {
+    background-color: transparent;
+    backdrop-filter: none !important;
+  }
+}
+
+/* ---  TABLETS PORTRAIT ---  */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+}
+
+/* --- 5. DESKTOP WIDER --- */
+@media (min-width: 1440px) {
+}
+/* 6.LANDSCAPE*/
+@media (max-height: 480px) and (orientation: landscape) {
+}

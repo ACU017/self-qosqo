@@ -1,0 +1,169 @@
+.sectionContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 54px;
+  padding: 54px 98px;
+  width: 100%;
+  margin: 0 auto;
+  background-color: var(--background-primary);
+}
+.testimonialRight {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+  width: 100%;
+}
+.testimonialLeft {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  width: 100%;
+}
+.cardRight {
+  display: flex;
+  flex-direction: row-reverse !important;
+  justify-content: center !important;
+  align-items: center !important;
+  gap: 54px;
+  max-width: 75% !important;
+}
+.cardLeft {
+  display: flex;
+  flex-direction: row !important;
+  justify-content: center !important;
+  align-items: center !important;
+  gap: 54px;
+  max-width: 75% !important;
+}
+.cardRight :global(.testimonial-img-custom) {
+  object-fit: contain;
+  width: 298px;
+  height: 298px;
+  margin: 1px 0 0 54px;
+}
+.cardLeft :global(.testimonial-img-custom) {
+  object-fit: contain;
+  width: 298px;
+  height: 298px;
+  margin: 1px 54px 0 0;
+}
+.testimonialContainerMobile {
+  display: none;
+}
+
+/* ==========================================
+   BREAKPOINTS 
+   ========================================== */
+
+/* --- SMALLER MOBILES --- */
+@media (max-width: 345px) {
+  .sectionContainer {
+    padding: 0px 20px;
+  }
+  .testimonialContainerMobile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    padding: 54px 20px 27px;
+  }
+  .cardTestimonialMobile :global(.testimonial-img-custom) {
+    width: 258px;
+    height: 258px;
+    margin: 0;
+  }
+  .testimonialLeft,
+  .testimonialRight {
+    display: none;
+  }
+}
+
+/* --- MOBILE ---  */
+@media (min-width: 346px) and (max-width: 480px) {
+  .sectionContainer {
+    padding: 0px 20px;
+  }
+  .testimonialContainerMobile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    padding: 54px 20px 27px;
+  }
+  .cardTestimonialMobile :global(.testimonial-img-custom) {
+    width: 258px;
+    height: 258px;
+    margin: 0;
+  }
+  .testimonialLeft,
+  .testimonialRight {
+    display: none;
+  }
+}
+/* --- MOBILE LARGE / PHABLETS ---  */
+@media screen and (min-width: 481px) and (max-width: 767px) {
+  .sectionContainer {
+    padding: 0px 20px;
+  }
+  .testimonialContainerMobile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    padding: 54px 20px 27px;
+  }
+  .cardTestimonialMobile :global(.testimonial-img-custom) {
+    width: 258px;
+    height: 258px;
+    margin: 0;
+  }
+  .testimonialLeft,
+  .testimonialRight {
+    display: none;
+  }
+}
+
+/* ---  TABLETS PORTRAIT ---  */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+  .sectionContainer {
+    padding: 0px 40px;
+  }
+  .testimonialRight {
+    align-items: center;
+    margin: 0 auto;
+  }
+  .testimonialLeft {
+    align-items: center;
+    margin: 0 auto;
+  }
+  .cardRight {
+    display: flex;
+    flex-direction: row-reverse !important;
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 4px;
+    max-width: none !important;
+    width: 800px !important;
+  }
+  .cardLeft {
+    display: flex;
+    flex-direction: row !important;
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 4px;
+    max-width: none !important;
+    width: 800px !important;
+  }
+}
+
+/* --- 5. DESKTOP WIDER --- */
+@media (min-width: 1440px) {
+}
+/* 6.LANDSCAPE*/
+@media (max-height: 480px) and (orientation: landscape) {
+}

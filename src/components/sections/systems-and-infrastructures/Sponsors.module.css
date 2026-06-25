@@ -1,0 +1,87 @@
+.sectionContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  margin: 0 auto;
+  padding: 54px 98px 224px;
+}
+.sponsorsContainer {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+.sponsorsContainer img {
+  width: 120px;
+  height: auto;
+}
+.sipgate,
+.bitdefender {
+  opacity: 0.5;
+}
+.certus, .ubiquiti{
+  width: 100px !important;
+}
+.sipgate {
+  width: 160px !important;
+}
+
+/* ==========================================
+   BREAKPOINTS 
+   ========================================== */
+
+/* --- SMALLER MOBILES --- */
+@media (max-width: 345px) {
+  .sectionContainer {
+    padding: 54px 10px 180px;
+  }
+  .sponsorsContainer {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap:50px;
+  }
+}
+
+/* --- MOBILE ---  */
+@media (min-width: 346px) and (max-width: 480px) {
+  .sectionContainer {
+    padding: 54px 20px 180px;
+  }
+  .sponsorsContainer {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap:50px;
+  }
+}
+/* --- MOBILE LARGE / PHABLETS ---  */
+@media screen and (min-width: 481px) and (max-width: 767px) {
+  .sectionContainer {
+    padding: 54px 20px 180px;
+  }
+  .sponsorsContainer {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap:50px;
+  }
+}
+
+/* ---  TABLETS PORTRAIT ---  */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+  .sectionContainer {
+    padding: 54px 40px 180px;
+  }
+  .sponsorsContainer {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+  }
+}
+
+/* --- 5. DESKTOP WIDER --- */
+@media (min-width: 1440px) {
+}
+/* 6.LANDSCAPE*/
+@media (max-height: 480px) and (orientation: landscape) {
+}

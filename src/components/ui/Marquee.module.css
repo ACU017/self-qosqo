@@ -1,0 +1,130 @@
+/* --- BASE & ANIMATION --- */
+.marqueeContainer {
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+  max-height: 217px ;
+}
+
+.track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+}
+
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* --- VARIANTS --- */
+
+/* Variant 1*/
+.primary {
+  background-color: var(--color-primary);
+  color: var(--background-primary);
+  font-family: var(--font-family-titles);
+  font-size: 180px;
+}
+
+.primary .track {
+  animation: scroll 40s linear infinite;
+}
+
+/* Variant 2 */
+.secondary {
+  background-color: var(--background-primary);
+  color: var(--color-primary);
+  font-family: var(--font-family-titles);
+  font-size: 180px;
+}
+
+.secondary .track {
+  animation: scroll 35s linear infinite;
+}
+
+/* --- INTERN ELEMENTS --- */
+.item {
+  display: flex;
+  align-items: center;
+  text-transform: uppercase;
+}
+
+/* ==========================================
+   BREAKPOINTS 
+   ========================================== */
+
+/* --- SMALLER MOBILES --- */
+@media (max-width: 345px) {
+  .marqueeContainer {
+    padding: 0;
+  }
+  .item {
+    font-size: var(--font-titles-xs);
+  }
+}
+
+/* --- MOBILE ---  */
+@media (min-width: 346px) and (max-width: 480px) {
+  .marqueeContainer {
+    padding: 0;
+  }
+  .item {
+    font-size: var(--font-titles-xs);
+  }
+}
+/* --- MOBILE LARGE / PHABLETS ---  */
+@media screen and (min-width: 481px) and (max-width: 767px) {
+  .marqueeContainer {
+    padding: 0;
+  }
+  .item {
+    font-size: var(--font-titles-xs);
+  }
+}
+
+/* ---  TABLETS PORTRAIT ---  */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+  .marqueeContainer {
+    padding: 0;
+  }
+  .item {
+    font-size: var(--font-titles-xs);
+  }
+}
+
+/* --- 5. DESKTOP WIDER --- */
+@media (min-width: 1440px) {
+
+}
+/* 6.LANDSCAPE*/
+@media (max-height: 480px) and (orientation: landscape) {
+}
+
+
+
+/* LAPTOPS / DESKTOP */
+@media (min-width: 1025px) and (max-width: 1439px) {
+  .marqueeContainer {
+    padding: 1.5rem 0;
+  }
+  .item {
+    padding: 0 2.5rem;
+  }
+}
+
+/* DESKTOP WIDER */
+@media (min-width: 1440px) {
+  .marqueeContainer {
+    padding: 2rem 0;
+  }
+  .item {
+    padding: 0 3rem;
+  }
+}

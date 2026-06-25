@@ -1,0 +1,177 @@
+.cardContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  padding: 32px 32px;
+  max-width: 378px;
+  min-height: 530px;
+  border-radius: 6px;
+  background-color: var(--background-primary);
+}
+.imgClient {
+  object-fit: contain;
+  width: 150px;
+  height: 150px;
+  margin-top: -105px;
+  flex-shrink: 0;
+}
+.imgCuotes {
+  margin-top: 25px;
+  width: 80px;
+  height: 50px;
+}
+.contentContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  font-family: var(--font-family-base);
+  color: var(--content-primary);
+}
+.contentContainer h3 {
+  font-size: var(--font-subt-m);
+  font-weight: var(--font-weight-semibold);
+}
+.contentContainer h4 {
+  font-size: var(--font-p-m);
+  font-weight: var(--font-weight-regular);
+  color: var(--content-tetriary);
+}
+.contentContainer p {
+  margin-top: 25px;
+  font-size: var(--font-p-m);
+  font-weight: var(--font-weight-regular);
+}
+.center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  min-height: 400px;
+  height: auto;
+}
+
+.right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+  text-align: right;
+  min-height: 280px;
+  height: auto;
+}
+.left{
+    display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  text-align: left;
+  min-height: 280px;
+  height: auto;
+}
+
+/* --- BREAKPOINTS  --- */
+
+/* 1. SMALLER MOBILES */
+@media (max-width: 345px) {
+  .imgClient {
+    width: 100px;
+    height: 100px;
+    margin-top: -80px;
+  }
+  .cardContainer {
+    width: 300px;
+    margin-top: 80px;
+    padding: 20px;
+    gap: 16px;
+  }
+  .contentContainer h3 {
+    font-size: var(--font-subt-s);
+  }
+  .contentContainer h4 {
+    font-size: var(--font-p-s);
+  }
+  .contentContainer p {
+    font-size: var(--font-p-s);
+    margin-top: 15px;
+  }
+  .imgCuotes {
+    width: 50px;
+    height: 30px;
+    margin-top: 15px;
+  }
+}
+
+/* 2. MOBILE */
+@media (min-width: 346px) and (max-width: 480px) {
+  .imgClient {
+    width: 120px;
+    height: 120px;
+    margin-top: -90px;
+  }
+  .cardContainer {
+    width: 300px;
+    margin-top: 90px;
+    gap: 24px;
+  }
+}
+
+/* --- MOBILE LARGE / PHABLETS ---  */
+@media screen and (min-width: 481px) and (max-width: 767px) {
+  .imgClient {
+    width: 120px;
+    height: 120px;
+    margin-top: -90px;
+  }
+  .cardContainer {
+    margin-top: 90px;
+    gap: 24px;
+    height: 500px;
+    width: 300px;
+  }
+  .contentContainer h3 {
+    font-size: var(--font-subt-m);
+  }
+  .contentContainer p {
+    font-size: var(--font-p-m);
+  }
+}
+
+/* ---  TABLETS PORTRAIT ---  */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+  .cardContainer {
+    margin-top: 90px;
+    width: 450px;
+    gap: 24px;
+  }
+  .contentContainer h3 {
+    font-size: var(--font-subt-m);
+  }
+  .contentContainer p {
+    font-size: var(--font-p-m);
+  }
+
+  .right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: center;
+    text-align: right;
+    min-height: 280px;
+    height: auto;
+    width: 100%;
+  }
+}
+
+/* 4. LAPTOPS / DESKTOP */
+@media (min-width: 1025px) and (max-width: 1439px) {
+  .contentContainer h3 {
+    font-size: var(--font-subt-m);
+  }
+}
+
+/* 5. DESKTOP WIDER */
+@media (min-width: 1440px) {
+  .cardContainer {
+    max-width: 420px;
+  }
+}

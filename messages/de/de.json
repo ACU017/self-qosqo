@@ -1,0 +1,1087 @@
+{
+  "Home": {
+    "Hero": {
+      "title": "Ihr Remote-IT-",
+      "partner": "Partner",
+      "subtitle": "Damit Ihre IT einfach funktioniert – ohne, dass Sie daran denken müssen.",
+      "cardHT": "Wir kümmern uns um Ihr IT-Management und die zertifizierte Datenlöschung, damit Ihr Unternehmen <pa>reibungslos und stressfrei laufen kann.</pa>",
+      "cardbtnHT": "IT-Health-Check anfordern",
+      "cardMIT": "Laufender <pa>IT-Support</pa> und <pa>Systemmanagement für Unternehmen</pa>, die Zuverlässigkeit wünschen, ohne ein internes IT-Team aufzubauen.",
+      "cardbtnMIT": "IT-Management entdecken",
+      "bgAlt": "Hero Hintergrundbild"
+    },
+    "Services": {
+      "title": "Worum wir uns kümmern",
+      "text": "Wenn Sie mit QOSQO IT zusammenarbeiten, müssen Sie nicht mehrere Anbieter verwalten. Wir erledigen die wesentlichen Teile Ihrer IT in einem klaren und koordinierten Setup.",
+      "subtitleA": "Wir sind kein Helpdesk.",
+      "subtitleB": "Wir sind ein <pa>Partner.</pa>",
+      "subtitleC": "Ein <pa>Partner.</pa>",
+      "subtitleD": "Vollständige IT-Verantwortung.",
+      "textB": "Wir arbeiten proaktiv, erklären die Dinge klar und bleiben involviert. Sie wissen immer, was passiert und warum.",
+      "textC": "Wir beheben nicht nur Probleme, wenn etwas kaputt geht. Wir übernehmen die Verantwortung für Ihre IT, damit Sie sich beruhigt auf Ihr Geschäft konzentrieren können.",
+      "btnAccordionItem1": "IT-Management entdecken",
+      "btnAccordionItem2": "Infrastrukturlösungen entdecken",
+      "btnAccordionItem3": "Mehr über zertifizierte Löschung"
+    },
+    "Partners": {
+      "title": "Vertrauen ist das Fundament unseres gesamten Handelns.",
+      "text": "Wir befolgen strenge Standards, damit Sie sich keine Sorgen um Sicherheit, Compliance oder Dokumentation machen müssen.",
+      "cardtextA": "DSGVO-konform",
+      "cardtextB": "Vollständig in der EU ansässig",
+      "cardtextC": "CERTUS-Löschung",
+      "cardtextD": "Verifizierte Gerätelöschung",
+      "cardtextE": "Transparente Datenverarbeitung"
+    },
+    "Testimonials": {
+      "items": [
+        {
+          "name": "Sebastian Froesch",
+          "company": "Gründer von Physios Köln",
+          "text": "Sie haben sich um alles gekümmert, vom Design bis zur Sicherheit. Ehrlich gesagt fühlte es sich an, als hätten wir unsere eigene IT-Abteilung."
+        },
+        {
+          "name": "Einzelhandels-Franchise",
+          "company": "aus Bonn",
+          "text": "Das Team ist professionell und zuverlässig. Was besonders hervorstach, war ihre Transparenz und die Bereitstellung von Zertifikaten."
+        },
+        {
+          "name": "Altacom",
+          "company": "Leiter der Geschäftsstelle",
+          "text": "Sie sind professionell und klar in dem, was sie ihren Kunden bieten. Es war eine reibungslose Zusammenarbeit."
+        }
+      ]
+    },
+    "Clients": {
+      "title": "Mit wem wir arbeiten",
+      "text": "Wir arbeiten mit Unternehmen aller Größen zusammen – von Startups bis hin zu etablierten Teams – und bieten IT-Unterstützung, die mit Ihnen wächst und sich Ihrer Arbeitsweise anpasst.",
+      "cardA": "B2B-Anbieter",
+      "cardB": "Wachsende Teams, die professionelle IT benötigen",
+      "cardC": "Gesundheitswesen",
+      "cardD": "Startups",
+      "cardE": "Wellness",
+      "cardF": "Unternehmen mit mehreren Standorten"
+    },
+    "Contact": {
+      "title": "Lassen Sie uns über Ihre IT sprechen",
+      "text": "Wählen Sie aus, wobei Sie Hilfe benötigen, und wir melden uns mit den nächsten Schritten bei Ihnen. Kostenlose Beratung. Klare Antworten.",
+      "subtitle": "Sie sind sich nicht sicher, was Sie brauchen?",
+      "textB": "Beantworten Sie ein paar einfache Fragen und erhalten Sie einen kostenlosen Überblick über Ihre aktuelle IT-Einrichtung. Wir zeigen Ihnen, was funktioniert, was Aufmerksamkeit erfordert und was Sie getrost ignorieren können.",
+      "btnText": "Kostenlosen IT-Health-Check starten",
+      "bgAlt": "Abstrakter technologischer Hintergrund für den IT-Beratungsbereich",
+      "textC": "Wir antworten in der Regel innerhalb von 1–2 Werktagen.",
+      "textD": "Schildern Sie uns kurz Ihre Situation – wir finden gemeinsam das passende IT-Setup für Ihr Unternehmen."
+    }
+  },
+  "Managed": {
+    "Hero": {
+      "title": "Zuverlässiger IT-Support für Unternehmen",
+      "subtitle": "QOSQO IT kümmert sich um Ihre täglichen IT-Aufgaben, Sicherheit und Systeme, damit Ihr Unternehmen reibungslos und stressfrei laufen kann.",
+      "btnText": "Beratung anfordern",
+      "btnTextB": "Pakete und Preise ansehen",
+      "bgAlt": "Hero Hintergrundbild"
+    },
+    "Foryou": {
+      "title": "Ist das die richtige Lösung für Sie?",
+      "subtitle": "IT-Management ist ideal für kleine und mittlere Unternehmen, die zuverlässige Unterstützung benötigen, ohne eine eigene interne IT-Abteilung aufbauen zu müssen.",
+      "subtitleB": "Dieser Service passt zu Ihnen, wenn",
+      "services": [
+        {
+          "id": 1,
+          "text": "IT-Probleme Ihr Team ausbremsen."
+        },
+        {
+          "id": 2,
+          "text": "Sicherheit und Backups ein ungutes Gefühl hinterlassen."
+        },
+        {
+          "id": 3,
+          "text": "Sie einen vertrauenswürdigen Partner für laufenden Support suchen."
+        },
+        {
+          "id": 4,
+          "text": "Ihr Unternehmen wächst und eine klare Struktur benötigt."
+        }
+      ],
+      "cards": [
+        {
+          "id": 1,
+          "title": "Tägliche Hilfe",
+          "text": "Schnelle Hilfe bei Störungen, klare Anleitung für Ihr Team und ein direkter Ansprechpartner bei Support-Bedarf."
+        },
+        {
+          "id": 2,
+          "title": "Sicherheit und Schutz",
+          "text": "Praxisnaher Cyberschutz, Überwachung und Backup-Planung, um Ihr Unternehmen sicher und stabil zu halten."
+        },
+        {
+          "id": 3,
+          "title": "Netzwerk und Stabilität",
+          "text": "Zuverlässiges WLAN und Netzwerk-Support für reibungsloses Arbeiten in Büros, an Standorten und in Remote-Teams."
+        },
+        {
+          "id": 4,
+          "title": "Arbeitsplatz-Tools",
+          "text": "Unterstützung für Microsoft 365, Benutzerkonten, Laptops und Zugriffsverwaltung, damit alles bestens organisiert bleibt."
+        }
+      ]
+    },
+    "Packages": {
+      "title": "Was Sie erhalten",
+      "subtitle": "Alle Pakete beinhalten professionellen IT-Support. Der Unterschied liegt im gewünschten Umfang und der Struktur.",
+      "subtitleB": "Was wir bieten",
+      "subtitleC": "Was wir nicht bieten",
+      "text": "Unser Fokus liegt auf administrativer IT, Sicherheit und Compliance. Für Telematikinfrastruktur (TI) oder ePA-Integration empfehlen wir die Zusammenarbeit mit einem zertifizierten TI-Anbieter.",
+      "positive": [
+        {
+          "id": 1,
+          "text": "Proaktiver IT-Support und Monitoring"
+        },
+        {
+          "id": 2,
+          "text": "Sichere Systeme, Backups und Updates"
+        },
+        {
+          "id": 3,
+          "text": "Klare Kommunikation und Beratung"
+        },
+        {
+          "id": 4,
+          "text": "Langfristige Partnerschaft statt kurzfristiger Notlösungen"
+        }
+      ],
+      "negative": [
+        {
+          "id": 1,
+          "text": "Einmaliger Support ohne Übernahme von Verantwortung"
+        },
+        {
+          "id": 2,
+          "text": "Versteckte Kosten oder unklare Preisgestaltung"
+        },
+        {
+          "id": 3,
+          "text": "Übermäßig technische oder verwirrende Prozesse"
+        }
+      ]
+    },
+    "ChoosePackage": {
+      "title": "Konfigurieren Sie Ihr Paket",
+      "subTitle": "Wählen Sie Ihr Support-Level, die Teamgröße und optionale Extras, um einen geschätzten monatlichen Preis zu sehen. Der endgültige Preis hängt von Ihrer aktuellen Einrichtung ab.",
+      "titleB": "Wie viele Ihrer Mitarbeiter benötigen IT-Support?",
+      "subTitleB": "Zählen Sie Mitarbeiter, die einen Arbeitscomputer, Laptop oder E-Mail nutzen.",
+      "titleC": "Wählen Sie Ihr IT-Support-Level",
+      "subTitleC": "Alle Pakete beinhalten zuverlässigen IT-Support. Der Unterschied liegt im Umfang der Abdeckung, die Sie benötigen.",
+      "titleD": "Monatliche Services (Optional)",
+      "subTitleD": "Fügen Sie zusätzliche Abdeckung hinzu, falls Ihr Unternehmen diese benötigt.",
+      "titleE": "Einmalige Website- und Design-Pakete (Optional)",
+      "subTitleE": "Viele Kunden wünschen sich einen Partner sowohl für die IT als auch für die digitale Präsenz. Diese Pakete sind als optionale Projekte neben Ihrem IT-Management-Service verfügbar.",
+      "text": "Hinweis: M365 Management ist bereits im Professional-Paket enthalten.",
+      "titleForm": "Angebot anfordern",
+      "textForm": "Vielen Dank. Wir haben Ihre Paketauswahl gespeichert.",
+      "textBForm": "Senden Sie uns Ihre Details. Wir bestätigen das beste Setup für Ihr Unternehmen, beantworten Ihre Fragen und erstellen ein klares Angebot.",
+      "disclaimerForm": "*Ihr Kostenvoranschlag ist kein Vertrag. Wir bestätigen die Preise immer basierend auf Ihrer aktuellen IT-Umgebung.",
+      "summaryTitle": "Paketzusammenfassung",
+      "change": "Auswahl ändern"
+    },
+    "Partners": {
+      "title": "Der Einstieg ist einfach",
+      "services": [
+        {
+          "id": 1,
+          "text": "Kostenlose Beratung und schnelle Einschätzung."
+        },
+        {
+          "id": 2,
+          "text": "Wir richten Monitoring, Sicherheit und Support ein."
+        },
+        {
+          "id": 3,
+          "text": "Ihr Team erhält einen klaren und zuverlässigen IT-Ansprechpartner."
+        },
+        {
+          "id": 4,
+          "text": "Wir bleiben proaktiv und verbessern Ihr Setup kontinuierlich."
+        }
+      ],
+      "cards": [
+        {
+          "id": 1,
+          "text": "DSGVO-konform"
+        },
+        {
+          "id": 2,
+          "text": "Dienstleistungen mit Sitz in der EU"
+        },
+        {
+          "id": 3,
+          "text": "Klare Dokumentation"
+        },
+        {
+          "id": 4,
+          "text": "Verantwortungsbewusster Umgang mit Daten"
+        }
+      ],
+      "name": "Sebastian Froesch",
+      "company": "Gründer von Physios Köln",
+      "text": "Es fühlte sich an, als hätten wir unsere eigene IT-Abteilung. Alles wurde schnell und klar erledigt."
+    },
+    "Faq": {
+      "title": "Häufig gestellte Fragen",
+      "items": [
+        {
+          "id": 1,
+          "question": "Arbeiten Sie mit Unternehmen ohne eigene IT zusammen?",
+          "answer": "Ja. Viele unserer Kunden verlassen sich auf uns als ihre externe IT-Abteilung."
+        },
+        {
+          "id": 2,
+          "question": "Unterstützen Sie Remote-Teams oder Teams an mehreren Standorten?",
+          "answer": "Ja. Unsere Dienstleistungen sind für moderne Teams konzipiert, die standortübergreifend arbeiten."
+        },
+        {
+          "id": 3,
+          "question": "Bieten Sie monatliche Festpreise an?",
+          "answer": "Ja. Unsere Pakete bieten klare monatliche Kosten basierend auf Ihren Anforderungen und der Teamgröße."
+        },
+        {
+          "id": 4,
+          "question": "Wie schnell antworten Sie?",
+          "answer": "Im Essential-Paket antworten wir per E-Mail innerhalb von 1–2 Werktagen. Im Professional-Paket erhalten Sie priorisierten Telefon- und Remote-Support."
+        }
+      ]
+    }
+  },
+  "Certified": {
+    "Hero": {
+      "title": "Zertifizierte Datenlöschung und sichere IT-Entsorgung",
+      "subtitle": "Schützen Sie Ihr Unternehmen mit permanenter Datenvernichtung und umweltfreundlicher Hardware-Entsorgung. Vollständig konform mit EU-Vorschriften und DSGVO-Standards.",
+      "btnText": "Beratung anfragen",
+      "btnTextB": "Unseren Prozess ansehen",
+      "bgAlt": "Professioneller Hintergrund für sichere Datenlöschung"
+    },
+    "Devices": {
+      "title": "Alte Geräte sind ein verstecktes Risiko",
+      "subtitle": "Die Entsorgung von IT-Geräten bedeutet mehr als nur Wegwerfen. Festplatten, Laptops und Server können immer noch vertrauliche Informationen enthalten.",
+      "subtitleB": "Die zertifizierte Löschung stellt sicher, dass Ihre Daten unwiederbringlich entfernt werden.",
+      "cards": [
+        {
+          "id": 1,
+          "title": "Daten schützen",
+          "text": "Wir stellen sicher, dass sensible Geschäfts- und Kundeninformationen vollständig von Ihren Altgeräten gelöscht werden."
+        },
+        {
+          "id": 2,
+          "title": "Compliance einhalten",
+          "text": "Wir helfen Ihnen, die Anforderungen der DSGVO und des Datenschutzes mit ordnungsgemäßer Dokumentation zu erfüllen."
+        },
+        {
+          "id": 3,
+          "title": "Ressourcen sparen",
+          "text": "Wir verwalten den gesamten Prozess, damit sich Ihr Team nicht um Logistik oder Risiken kümmern muss."
+        },
+        {
+          "id": 4,
+          "title": "Wert zurückgewinnen",
+          "text": "Wiederverwendbare Hardware kann zurückgekauft werden, was Ihr Budget und Ihre Nachhaltigkeitsziele unterstützt."
+        }
+      ]
+    },
+    "Services": {
+      "title": "Was wir übernehmen",
+      "text": "Ob Einzelgeräte oder komplette Büroräumungen, wir führen Sie zur richtigen Lösung.",
+      "cardA": "Firmenhandys und Tablets",
+      "cardB": "Große IT-Asset-Entsorgungsprojekte",
+      "cardC": "Laptops und PCs",
+      "cardD": "Festplatten und SSDs",
+      "cardE": "Server und Speichergeräte"
+    },
+    "Partners": {
+      "title": "Von Anfang bis Ende",
+      "services": [
+        {
+          "id": 1,
+          "text": "Beratung: Wir bewerten Ihren Bedarf und empfehlen den richtigen Ansatz."
+        },
+        {
+          "id": 2,
+          "text": "Logistik: Wir organisieren die sichere Abholung und den Transport."
+        },
+        {
+          "id": 3,
+          "text": "Löschen und Verifizieren: Geräte werden nach zertifizierten Standards und mit lückenlosen Audit-Trails gelöscht."
+        },
+        {
+          "id": 4,
+          "text": "Dokumentation und Zertifikate: Sie erhalten einen offiziellen Nachweis über die Löschung und Compliance."
+        },
+        {
+          "id": 5,
+          "text": "Nachbearbeitung: Geräte werden recycelt, wiederverwendet oder verantwortungsvoll entsorgt."
+        }
+      ],
+      "name": "Einzelhandels-Franchise",
+      "company": "aus Bonn",
+      "text": "Das Team ist professionell und zuverlässig. Was besonders auffiel, war ihre Transparenz und die Bereitstellung von Zertifikaten."
+    },
+    "Contact": {
+      "title": "Wir kümmern uns um Ihre Altgeräte – von Anfang bis Ende",
+      "text": "Sagen Sie uns, wie viele Geräte Sie entsorgen müssen, und wir melden uns mit klaren nächsten Schritten und einem transparenten Angebot bei Ihnen.",
+      "textB": "Sicher, dokumentiert und DSGVO-konform.",
+      "textC": "Wir antworten in der Regel innerhalb von 1–2 Werktagen.",
+      "bgAlt": "Abstrakter Tech-Hintergrund für den IT-Beratungsbereich"
+    },
+    "Faq": {
+      "title": "Häufig gestellte Fragen",
+      "items": [
+        {
+          "id": 1,
+          "question": "Stellen Sie ein offizielles Löschzertifikat aus?",
+          "answer": "Ja. Nach der Löschung erhalten Sie einen dokumentierten Nachweis, dass die Daten gemäß zertifizierten Standards entfernt wurden."
+        },
+        {
+          "id": 2,
+          "question": "Können gelöschte Daten nach einer zertifizierten Löschung wiederhergestellt werden?",
+          "answer": "Nein. Die zertifizierte Löschung entfernt Daten unwiederbringlich unter Verwendung verifizierter Methoden und Audit-Trails."
+        },
+        {
+          "id": 3,
+          "question": "Bieten Sie Abholung und Logistik an?",
+          "answer": "Ja. Wir organisieren die sichere Abholung und den Transport, egal ob Sie nur wenige Geräte oder eine größere Charge haben."
+        },
+        {
+          "id": 4,
+          "question": "Was passiert danach mit der Hardware?",
+          "answer": "Je nach Zustand werden die Geräte recycelt, wiederverwendet oder verantwortungsvoll entsorgt. Wiederverwendbare Geräte können auch zurückgekauft werden."
+        }
+      ]
+    }
+  },
+  "HWH": {
+    "Hero": {
+      "title": "Wie wir Unternehmen unterstützen",
+      "subtitle": "Echte Beispiele, wie wir Unternehmen mit sicherer Infrastruktur, zuverlässigem IT-Management und klarer Koordination unterstützen.",
+      "btnText": "Lösungen entdecken",
+      "btnTextB": "Kostenlose Beratung anfragen",
+      "bgAlt": "Hero Hintergrundbild"
+    },
+    "Cases": {
+      "textTimelineA": "Vier klare Phasen, ausgeführt ohne Unterbrechung der Geschäftszeiten",
+      "textTimelineB": "Sicher • Skalierbar • Vollständig dokumentiert • Bereit für Wachstum",
+      "titleA": "Physiopraxis",
+      "subtitleA": "Eine Physiotherapie-Praxis wurde innerhalb einer Woche von leeren Räumen in eine voll funktionsfähige digitale Praxis verwandelt, inklusive Microsoft 365, sicherem WLAN, Endpoint-Schutz, Backups und einer kompletten Website.",
+      "titleB": "POS-Rollout",
+      "subtitleB": "Modernisierung von 140 Kassensystemen landesweit für ein Einzelhandels-Franchise. Dabei wurden mehrere Anbieter koordiniert, die Ausfallzeit pro Filiale unter vier Stunden gehalten und der gesamte Rollout in weniger als zehn Wochen abgeschlossen.",
+      "titleC": "Car Tailor",
+      "subtitleC": "Eine neue Kfz-Werkstatt startete innerhalb von 14 Tagen mit einer voll einsatzbereiten IT-Umgebung, inklusive sicherer Vernetzung, Microsoft 365-Konfiguration und Geräteverwaltung.",
+      "statsA": [
+        {
+          "textTop": "Projektdauer",
+          "textBold": "1",
+          "textSmall": "Woche",
+          "textBottom": "Vollständig digitale Praxis"
+        },
+        {
+          "textTop": "Schutz",
+          "textBold": "Backup",
+          "textBottom": "DSGVO-konformes Setup ab dem ersten Tag"
+        }
+      ],
+      "statsB": [
+        {
+          "textTop": "Skalierung",
+          "textBold": "140",
+          "textBottom": "POS-Systeme landesweit modernisiert"
+        },
+        {
+          "textTop": "Koordination",
+          "textBold": "5+",
+          "textSmall": "Gewerke",
+          "textBottom": "Zentrale Projektverantwortung"
+        },
+        {
+          "textTop": "Betriebskontinuität",
+          "textBold": "<4",
+          "textSmall": "Stunden",
+          "textBottom": "Ausfallzeit pro Standort"
+        }
+      ],
+      "projectScope": {
+        "textTop": "Projektumfang",
+        "textBold": "6-10",
+        "textSmall": "Wochen",
+        "textBottom": "Vollständiger Rollout an allen Standorten"
+      },
+      "statsC": [
+        {
+          "textTop": "Zeit bis zum Start",
+          "textBold": "14",
+          "textSmall": "Tage",
+          "textBottom": "Vom leeren Büro zur voll einsatzbereiten IT-Umgebung"
+        },
+        {
+          "textTop": "Anbieter-Koordination",
+          "textBold": "360°",
+          "textBottom": "ISP. Hardware-Lieferanten. Microsoft Setup. Netzwerkinstallation"
+        },
+        {
+          "textTop": "Schutz",
+          "textBold": "Backup",
+          "textBottom": "Automatisierte Backups für Business Continuity konfiguriert"
+        }
+      ]
+    },
+    "Phases": [
+      { "card": { "title": "Phase 1", "subtitle": "Abbau" } },
+      { "card": { "title": "Phase 2", "subtitle": "Installation" } },
+      { "card": { "title": "Phase 3", "subtitle": "Konfiguration" } },
+      { "card": { "title": "Phase 4", "subtitle": "Validierung" } }
+    ],
+    "Dots": [
+      { "top": "Planung", "bottom": "Tag 0" },
+      { "top": "Netzwerk installiert", "bottom": "Tag 5" },
+      { "top": "Geräte konfiguriert", "bottom": "Tag 10" },
+      { "top": "Betriebsbereit", "bottom": "Tag 14" }
+    ],
+    "Solutions": {
+      "title": "Ein Partner.",
+      "titleB": "Kein Anbieter-Chaos.",
+      "subtitle": "Wir fungieren als Ihr zentraler Ansprechpartner für alle technischen Anbieter – von Internetdiensten über Softwarehersteller bis hin zu Logistikpartnern.",
+      "issuesTitle": "Was Unternehmen oft erleben",
+      "servicesTitle": "Wie wir arbeiten",
+      "solutionTitle": "Was das für Sie bedeutet",
+      "issues": [
+        { "id": 1, "text": "Vielzahl an Anbietern" },
+        { "id": 2, "text": "Unübersichtliche technische Kommunikation" },
+        { "id": 3, "text": "Verzögerungen durch Koordinationslücken" },
+        { "id": 4, "text": "Keine klare Verantwortlichkeit" }
+      ],
+      "services": [
+        { "id": 1, "text": "Wir koordinieren alle Anbieter" },
+        { "id": 2, "text": "Wir übernehmen die Kommunikation" },
+        { "id": 3, "text": "Wir übersetzen Komplexität in Entscheidungen" },
+        { "id": 4, "text": "Wir übernehmen Verantwortung für Ergebnisse" }
+      ],
+      "solution": [
+        { "id": 1, "text": "Weniger interner Stress" },
+        { "id": 2, "text": "Schnellere Umsetzung" },
+        { "id": 3, "text": "Klare Zuständigkeit" },
+        { "id": 4, "text": "Strukturierte langfristige IT" }
+      ]
+    }
+  },
+  "AboutUs": {
+    "Hero": {
+      "title": "Über uns",
+      "subtitle": "Unternehmen sollten immer wissen, wer für ihre IT-Systeme verantwortlich ist.",
+      "bgAlt": "Hero Hintergrundbild",
+      "heroImg": "QOSQO IT Team",
+      "cardA": "Gegründet",
+      "cardB": "Unterstützte Unternehmen",
+      "cardC": "Abgedeckte Länder"
+    },
+    "Map": {
+      "subtitleA": "Die <pa>Menschen</pa> hinter QOSQO IT",
+      "subtitleB": "Unterstützung für <pa>Unternehmen</pa> in ganz Europa",
+      "textA": "Wir arbeiten proaktiv, kommunizieren klar und bleiben eng am Geschehen. Kunden wissen immer, was mit ihren Systemen passiert und warum.",
+      "textB": "QOSQO IT unterstützt Unternehmen in verschiedenen europäischen Märkten mit strukturiertem Remote-IT-Management und Infrastruktur-Support.",
+      "mapAlt": "Karte, die zeigt, wo sich die von QOSQO IT unterstützten Unternehmen befinden."
+    },
+    "Founders": {
+      "titleA": "Gründer",
+      "titleB": "Mitbegründer",
+      "textA": "Unternehmen sollten sich keine Sorgen um ihre IT machen müssen. Unser Job ist es, sicherzustellen, dass die Systeme zuverlässig, sicher und einfach zu verwalten sind, damit sich die Teams auf ihre Arbeit konzentrieren können.",
+      "textB": "Ich glaube, dass man echte Technologie nicht sieht; sie funktioniert einfach tadellos und sicher. Mein Ziel ist es, Ihnen diese lückenlose Sorgenfreiheit zu bieten."
+    },
+    "HowWeWork": {
+      "title": "Wie wir arbeiten",
+      "subtitle": "QOSQO IT wurde gegründet, um Unternehmen dabei zu helfen, stabile und gut strukturierte IT-Systeme zu betreiben – ohne die Komplexität der Verwaltung mehrerer Anbieter.",
+      "cards": [
+        {
+          "id": 1,
+          "title": "Klarheit",
+          "text": "Kunden verstehen jederzeit, was in ihrer IT passiert."
+        },
+        {
+          "id": 2,
+          "title": "Verantwortung",
+          "text": "Ein Partner, der Infrastruktur und Anbieter verwaltet."
+        },
+        {
+          "id": 3,
+          "title": "Struktur",
+          "text": "Systeme werden dokumentiert, überwacht und gewartet."
+        },
+        {
+          "id": 4,
+          "title": "Langfristiges Denken",
+          "text": "IT wird als Infrastruktur betrachtet, nicht als schnelle Notlösung."
+        }
+      ]
+    }
+  },
+  "Systems&In": {
+    "Hero": {
+      "title": "Hochleistungs-Konnektivität und Sicherheit",
+      "subtitle": "Wir entwerfen, installieren und überwachen intelligente Netzwerkinfrastrukturen und CCTV-Systeme auf Basis der Ubiquiti-Technologie. Stabile, sichere und skalierbare Konnektivität für moderne Arbeitsplätze.",
+      "btnText": "Netzwerk-Assessment buchen",
+      "btnTextB": "Unsere Lösungen entdecken",
+      "bgAlt": "Professioneller Hintergrund für sichere Datenlöschung"
+    },
+    "Needs": {
+      "title": "Stabilität für Ihre geschäftlichen Anforderungen",
+      "subtitle": "Signalausfälle, Sicherheitslücken und Kabelchaos frustrieren nicht nur Ihr Team. Eine unzuverlässige Infrastruktur stoppt Ihre Abrechnung, schafft Sicherheitsrisiken und verhindert das Skalieren Ihres Unternehmens.",
+      "subtitleB": "Wir liefern das physische Rückgrat, das Ihre Technologie am Laufen hält.",
+      "cards": [
+        {
+          "id": 1,
+          "title": "Null Funklöcher",
+          "text": "Professionelle Signalanalyse für die Platzierung von Access Points (AP), um 100 % WLAN-Abdeckung in jedem Winkel Ihres Büros zu gewährleisten."
+        },
+        {
+          "id": 2,
+          "title": "Intelligente Sicherheit",
+          "text": "Strategisch platzierte CCTV-Kameras für die vollständige interne und externe Überwachung Ihres Betriebsgeländes."
+        },
+        {
+          "id": 3,
+          "title": "Leistungsstarke Racks",
+          "text": "Fachgerechte Installation von Server-Racks, Switches und Firewalls zur Vermeidung von Überhitzung und Systemausfällen."
+        },
+        {
+          "id": 4,
+          "title": "Telephonie der nächsten Generation",
+          "text": "Vollständige Integration mit Sipgate für kristallklare Geschäftskommunikation und effizientes Leitungsmanagement."
+        }
+      ]
+    },
+    "Services": {
+      "title": "High-End Infrastruktur",
+      "text": "Von Upgrades einzelner Büros bis hin zum kompletten Rollout von Industriestandorten übernehmen wir die technische Architektur.",
+      "cardA": "Greenfield Netzwerk-Setup",
+      "textA": "Vollständige Analyse, Verkabelung und Inbetriebnahme für neue Standorte.",
+      "cardB": "IP-Videoüberwachung",
+      "textB": "HD-Kameras mit Fernzugriff und sicherem lokalem Speicher.",
+      "cardC": "Enterprise WLAN-Architektur",
+      "textC": "Sichere, getrennte Gast- und Mitarbeiter-Netzwerke.",
+      "cardD": "VoIP-Lösungen",
+      "textD": "Modernisierung der Geschäftstelefonie für Mobilität und Kosteneffizienz."
+    },
+    "Partners": {
+      "title": "Ist Ihr Büro bereit?",
+      "subtitle": "Leistung beginnt mit einem stabilen physischen Fundament. Bewerten Sie Ihre aktuelle Konnektivität und Sicherheitsstandards, um versteckte Risiken und Engpässe zu identifizieren.",
+      "subtitleB": "Der alte Weg",
+      "subtitleC": "Der QOSQO-Weg",
+      "name": "Einzelhandels-Franchise",
+      "company": "aus Bonn",
+      "text": "Das Team ist professionell und zuverlässig. Besonders hervorzuheben war die Transparenz und die Bereitstellung von Zertifikaten.",
+      "cardtextA": "DSGVO-konform",
+      "cardtextB": "Professionelles Heatmapping",
+      "cardtextC": "24/7 Überwachung",
+      "cardtextD": "Internationale Standards",
+      "headers": [
+        "Traditionelles Setup (Das Problem)",
+        "QOSQO Managed IT (Die Lösung)"
+      ],
+      "features": [
+        {
+          "text": "Konnektivität",
+          "essential": false,
+          "professional": true,
+          "essentialLabel": "Instabiles WLAN & Funklöcher",
+          "professionalLabel": "100 % nahtlose Konnektivität"
+        },
+        {
+          "text": "Sicherheit",
+          "essential": false,
+          "professional": true,
+          "essentialLabel": "Körnige, unzuverlässige CCTV-Aufnahmen",
+          "professionalLabel": "HD-Sicherheit & lokaler EU-Speicher"
+        },
+        {
+          "text": "Management",
+          "essential": false,
+          "professional": true,
+          "essentialLabel": "Reaktiver 'Break-Fix' Support",
+          "professionalLabel": "Proaktive 24/7 Infrastruktur-Überwachung"
+        },
+        {
+          "text": "Leistung",
+          "essential": false,
+          "professional": true,
+          "essentialLabel": "Unordentliche, ungesteuerte Server-Racks",
+          "professionalLabel": "Professionelle, leistungsbereite Hardware"
+        }
+      ],
+      "positive": [
+        { "id": 1, "text": "100 % Abdeckung und sichere VLANs" },
+        { "id": 2, "text": "HD-Klarheit und lokaler EU-Speicher" },
+        { "id": 3, "text": "Proaktives Monitoring und saubere Racks" }
+      ],
+      "negative": [
+        { "id": 1, "text": "Funklöcher und geteilte Passwörter" },
+        { "id": 2, "text": "Körniges Bild und Cloud-Risiken" },
+        { "id": 3, "text": "Reaktives 'Flicken' und Kabelchaos" }
+      ]
+    },
+    "Solutions": {
+      "title": "Vom Audit bis zur ",
+      "titleB": "Nachhaltigkeit",
+      "subtitle": "Wir verwandeln physische Räume in Hochleistungsumgebungen. Unsere strukturierte Methodik gewährleistet einen nahtlosen Übergang von der ersten Analyse bis zum proaktiven 24/7-Management.",
+      "issuesTitle": "Assessment und Standortbegehung",
+      "servicesTitle": "Installation und Optimierung",
+      "solutionTitle": "Laufendes Monitoring",
+      "issueText": "Physische Analyse zur Bestimmung der exakten Hardware-Platzierung und Signalstärke.",
+      "servicesText": "Professionelle Rack-Montage, strukturierte Verkabelung und Firewall-Härtung. Echtzeit-Tests für Speed, Sicherheit und 100 % Abdeckung.",
+      "solutionText": "24/7 Fernüberwachung des Netzwerkzustands und sofortige Sicherheits-Updates."
+    },
+    "Contact": {
+      "title": "Lassen Sie uns über Ihre IT sprechen",
+      "text": "Erzählen Sie uns von Ihren Räumlichkeiten und Ihren Konnektivitätsbedarfen. Wir melden uns mit einer klaren Roadmap und einem transparenten Angebot bei Ihnen.",
+      "textB": "Sicher, dokumentiert und DSGVO-konform.",
+      "textC": "Wir antworten in der Regel innerhalb von 1–2 Werktagen.",
+      "bgAlt": "Abstrakter Tech-Hintergrund für den IT-Beratungsbereich"
+    },
+    "Faq": {
+      "title": "Häufige Fragen",
+      "items": [
+        {
+          "id": 1,
+          "question": "Warum wählen Sie Ubiquiti-Technologie?",
+          "answer": "Wir nutzen Ubiquiti für Enterprise-Leistung und High-End CCTV ohne die Last wiederkehrender monatlicher Lizenzgebühren."
+        },
+        {
+          "id": 2,
+          "question": "Wer übernimmt die physische Verkabelung?",
+          "answer": "QOSQO IT ist Ihr Single Point of Contact (SPOC). Wir verwalten die technische Architektur, während unsere Partner-Elektriker die Schwerverkabelung und DGUV V3 Prüfungen übernehmen."
+        },
+        {
+          "id": 3,
+          "question": "Ist das Kamerasystem DSGVO-konform?",
+          "answer": "Ja. Alle Videodaten werden lokal innerhalb der EU auf Ihrer eigenen Hardware gespeichert. So erfüllen Sie europäische Standards ohne Cloud-Risiken durch Drittanbieter."
+        },
+        {
+          "id": 4,
+          "question": "Unterstützen Sie internationale Projekte?",
+          "answer": "Wir sind auf internationale Rollout-Projekte spezialisiert, insbesondere für den Einzelhandel und den Gesundheitssektor in ganz Deutschland und der EU."
+        }
+      ]
+    }
+  },
+  "Blog": {
+    "title": "Blog",
+    "subtitle": "Klare, praxisnahe IT-Inhalte für Unternehmen, die sicher bleiben, Richtlinien einhalten und sich auf ihr Kerngeschäft konzentrieren wollen.",
+    "emptyMsg": "Keine Beiträge in dieser Kategorie verfügbar.",
+    "readMore": "Mehr lesen",
+    "popular": "Beliebte Artikel",
+    "subtitleB": "Unsicher, wie es um Ihre IT steht?",
+    "text": "Beantworten Sie ein paar einfache Fragen und erhalten Sie einen kostenlosen Überblick über Ihr aktuelles Setup. Wir zeigen Ihnen, was funktioniert, was Aufmerksamkeit erfordert und was Sie getrost ignorieren können.",
+    "healthCheck": "Kostenlosen IT-Check starten",
+    "categories": {
+      "All": "Alle",
+      "Security": "Sicherheit",
+      "Device Lifecycle": "Geräte-Lebenszyklus",
+      "IT Management": "IT-Management",
+      "Web Development": "Webentwicklung",
+      "Partnerships": "Partnerschaften",
+      "GDPR & Compliance": "DSGVO & Compliance"
+    }
+  },
+  "ContactForm": {
+    "labels": {
+      "name": "Vollständiger Name",
+      "email": "E-Mail",
+      "company": "Firmenname",
+      "phone": "Telefonnummer",
+      "message": "Nachricht",
+      "optional": "(optional)"
+    },
+    "placeholders": {
+      "email": "beispiel@mail.de",
+      "message": "Sagen Sie uns, wie wir Ihnen helfen können..."
+    },
+    "questions": {
+      "employees": "Wie viele Ihrer Mitarbeiter benötigen IT-Support?",
+      "help": "Wobei benötigen Sie Hilfe?",
+      "employee_options": "weniger als 10, 10-50, 51-100, mehr als 100",
+      "service_options": "Managed IT Support, Web- oder App-Entwicklung, Zertifizierte Datenlöschung, Noch nicht sicher"
+    },
+    "errors": {
+      "terms_required": "Sie müssen den Geschäftsbedingungen zustimmen, um fortzufahren.",
+      "name_required": "Geben Sie Ihren Namen an",
+      "email_required": "Geben Sie Ihre E-Mail-Adresse an"
+    },
+    "checkboxA": "Ich stimme der ",
+    "checkboxB": " zu und erlaube QOSQO IT, mich zu kontaktieren.",
+    "button": "Kostenlose Beratung anfragen",
+    "success_message": "Nachricht wurde erfolgreich gesendet!",
+    "error_message": "Beim Senden ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.",
+    "sending_message": "Wird gesendet..."
+  },
+  "Navbar": {
+    "managed": "IT-Management",
+    "HWH": "Wie wir helfen",
+    "aboutUs": "Über uns",
+    "blog": "Blog",
+    "consultation": "Beratung anfragen",
+    "open": "Menü",
+    "prices": "Preise"
+  },
+  "Footer": {
+    "privacy": "Datenschutzerklärung",
+    "cookiePolicy": "Cookie-Richtlinie",
+    "legalNotice": "Impressum",
+    "disclaimer": "Haftungsausschluss",
+    "copyright": "© 2026 QOSQO IT –  Solutions & Projects.",
+    "rights": "Alle Rechte vorbehalten.",
+    "location": "Standort:",
+    "socials": "Social Media",
+    "contact": "Kontakt",
+    "phoneG": "Deutschland",
+    "phoneS": "Spanien",
+    "phoneE": "Estland"
+  },
+  "Imprint": {
+    "title": "Impressum",
+    "regCode": "Registernummer",
+    "vat": "USt-IdNr.",
+    "address": "Adresse",
+    "businessArea": "Geschäftsbereich",
+    "businessDesc": "Telekommunikation, Computerprogrammierung, Beratung, Computerinfrastruktur und andere Informationsdienstleistungen.",
+    "activityCode": "Aktivitätscode",
+    "activityDesc": "62201 Computerberatung",
+    "shareCapital": "Stammkapital",
+    "bank": "Bankverbindung"
+  },
+  "Disclaimer": {
+    "title": "Haftungsausschluss für redaktionelle Inhalte",
+    "section1Title": "Inhaltliche Verantwortung",
+    "section1Desc": "Die auf dieser Website bereitgestellten Inhalte dienen ausschließlich Informationszwecken. QOSQO IT OÜ bemüht sich um die Richtigkeit und Vollständigkeit der Informationen, übernimmt jedoch keine Haftung für deren Korrektheit oder Aktualität. Dies gilt auch für Links zu externen Websites; wir haben keinen Einfluss auf deren Inhalt und übernehmen dafür keine Verantwortung.",
+    "section2Title": "Keine Rechtsberatung",
+    "section2Desc": "Die Inhalte dieser Website stellen keine Rechts-, Finanz- oder Fachberatung dar. Nutzer sollten für ihre spezifische Situation qualifizierte Fachleute zu Rate ziehen.",
+    "section3Title": "Änderungen und Aktualisierungen",
+    "section3Desc": "QOSQO IT OÜ behält sich das Recht vor, jederzeit und ohne vorherige Ankündigung Änderungen an den Inhalten der Website vorzunehmen."
+  },
+  "MetaData": {
+    "description": "QOSQO IT bietet erstklassige Managed IT-Services, innovative IT-Lösungen und zuverlässigen technischen Support für Unternehmen jeder Größe. Wir unterstützen Unternehmen dabei, durch sichere, effiziente und skalierbare Technologie zu wachsen.",
+    "testDescription": "Beantworten Sie ein paar kurze Fragen und erhalten Sie einen klaren Überblick über Ihr aktuelles IT-Setup. Finden Sie heraus, was Ihr Unternehmen braucht, um sicher, effizient und zukunftssicher zu bleiben.",
+    "homeDescription": "IT-Lösungen für Unternehmen — Sicherheit & Schutz, Systeme & Infrastruktur, Projekte & Entwicklung sowie Geräte-Lebenszyklus. Ihr vertrauenswürdiger IT-Partner.",
+    "managedDescription": "Zuverlässiger IT-Support für kleine und mittlere Unternehmen. Wir kümmern uns um Ihre täglichen IT-Aufgaben, Sicherheit, Systeme und Microsoft 365, damit sich Ihr Team auf das Wesentliche konzentrieren kann.",
+    "certifiedDescription": "Zertifizierte Datenlöschung und sichere IT-Entsorgung für Unternehmen. DSGVO-konform, lückenlos dokumentiert und umweltfreundlich. Schützen Sie Ihre Daten und entsorgen Sie Altgeräte verantwortungsbewusst.",
+    "howWeHelpDescription": "Echte Beispiele, wie wir Unternehmen mit sicherer Infrastruktur, zuverlässigem IT-Management und klarer Koordination unterstützen. Erfahren Sie, wie QOSQO IT Ihr Unternehmen voranbringt.",
+    "aboutUsDescription": "Lernen Sie das Team hinter QOSQO IT kennen. Wir helfen Unternehmen in ganz Europa, stabile, sichere und gut strukturierte IT-Systeme mit Klarheit und langfristigem Denken zu betreiben.",
+    "sys&InDescription": "Professionelle Netzwerkinfrastruktur, Enterprise-WLAN, Videoüberwachung und VoIP-Lösungen für Unternehmen. Mit Ubiquiti-Technologie, DSGVO-konform und für stabile, sichere Arbeitsumgebungen konzipiert.",
+    "blogDescription": "Klare, praxisnahe IT-Inhalte für Unternehmen, die sicher bleiben, Richtlinien einhalten und sich auf ihr Kerngeschäft konzentrieren wollen."
+  },
+  "HealthCheck": {
+    "title": "Kostenloser IT-Health-Check",
+    "subtitle": "Ihr IT-Health-Score",
+    "text": "Beantworten Sie ein paar kurze Fragen und erhalten Sie einen klaren Überblick über Ihr aktuelles IT-Setup.",
+    "disclaimer": "*Ihre Antworten bleiben privat und werden nur dann mit unserem Team geteilt, wenn Sie uns kontaktieren möchten.",
+    "textResults": "Gut gemacht! Ihr persönlicher IT-Gesundheits-Score steht bereit. Schauen wir gemeinsam, was das für Ihr Unternehmen bedeutet.",
+    "questions": "Fragen",
+    "q1": {
+      "title": "Verfügen Sie über regelmäßige Backups Ihrer wichtigen Geschäftsdaten?",
+      "options": {
+        "1": "Ja, automatisch und regelmäßig",
+        "2": "Manchmal, aber nicht konsequent",
+        "3": "Nein, wir haben keine regelmäßigen Backups"
+      }
+    },
+    "q2": {
+      "title": "Nutzen Mitarbeiter und Gäste separate WLAN-Netzwerke?",
+      "options": {
+        "1": "Ja, sie sind vollständig getrennt",
+        "2": "Teilweise, aber nicht klar getrennt",
+        "3": "Nein, alle nutzen dasselbe Netzwerk"
+      }
+    },
+    "q3": {
+      "title": "Sind Ihre Computer und Laptops mit aktueller Sicherheitssoftware geschützt?",
+      "options": {
+        "1": "Ja, auf allen Geräten",
+        "2": "Nur auf einigen Geräten",
+        "3": "Nein, momentan nicht"
+      }
+    },
+    "q4": {
+      "title": "Werden Ihre Systeme und Software regelmäßig aktualisiert?",
+      "options": {
+        "1": "Ja, Updates erfolgen automatisch",
+        "2": "Manchmal, aber oft verzögert",
+        "3": "Selten oder nie"
+      }
+    },
+    "q5": {
+      "title": "Wer kümmert sich um Ihre IT, wenn etwas schiefgeht?",
+      "options": {
+        "1": "Ein externer IT-Partner",
+        "2": "Jemand intern, neben anderen Aufgaben",
+        "3": "Niemand regelmäßig, wir lösen Probleme, wenn sie auftreten"
+      }
+    },
+    "q6": {
+      "title": "Was passiert mit alten Laptops, PCs oder Festplatten, wenn Sie diese nicht mehr benötigen?",
+      "options": {
+        "1": "Sie werden sicher gelöscht und ordnungsgemäß entsorgt",
+        "2": "Wir löschen die Daten selbst, aber ohne Zertifizierung",
+        "3": "Sie werden gelagert oder ohne klare Datenlöschung entsorgt"
+      }
+    },
+    "q7": {
+      "title": "Wer verwaltet Ihre Website und Online-Systeme?",
+      "options": {
+        "1": "Eine Agentur oder ein externer Partner",
+        "2": "Jemand intern",
+        "3": "Niemand regelmäßig"
+      }
+    },
+    "q8": {
+      "title": "Welches E-Mail- und Arbeitssystem nutzt Ihr Unternehmen?",
+      "options": {
+        "1": "Microsoft 365",
+        "2": "Google Workspace",
+        "3": "Eine andere Lösung oder nicht sicher"
+      }
+    },
+    "q9": {
+      "title": "Wie sicher fühlen Sie sich in Bezug auf das Sicherheitsbewusstsein Ihres Teams?",
+      "options": {
+        "1": "Sehr sicher, wir haben klare Richtlinien",
+        "2": "Etwas sicher, aber Schulungen finden nur gelegentlich statt",
+        "3": "Nicht sicher, wir haben das Thema noch nicht adressiert"
+      }
+    },
+    "q10": {
+      "title": "Haben Sie klare Prozesse für den Umgang mit sensiblen Geschäfts- oder Kundendaten?",
+      "options": {
+        "1": "Ja, dokumentiert und regelmäßig überprüft",
+        "2": "Teilweise, aber nicht vollständig strukturiert",
+        "3": "Nein, das haben wir noch nicht eingerichtet"
+      }
+    },
+    "results": {
+      "score_20": {
+        "title": "Ihr IT-Setup benötigt Aufmerksamkeit",
+        "message": "Danke für Ihre Ehrlichkeit. Ihre Antworten zeigen, dass mehrere wichtige Bereiche gerade ungeschützt sind – das lässt sich ändern, und wir helfen Ihnen dabei.",
+        "subtitle": "Im Moment könnte Ihr Unternehmen folgenden Risiken ausgesetzt sein:",
+        "list": [
+          "Datenverlust durch fehlende Backups",
+          "Sicherheitsrisiken durch veraltete Systeme",
+          "unklarer Umgang mit Altgeräten und sensiblen Daten"
+        ]
+      },
+      "score_40": {
+        "title": "Ein Anfang, aber es gibt Lücken",
+        "message": "Ihr IT-Setup verfügt über einige Grundlagen, aber einige Schlüsselbereiche müssen verbessert werden, um sicher und zuverlässig zu bleiben. Viele KMU erreichen diese Phase, bevor sie klare IT-Prozesse einführen.",
+        "subtitle": "Sie könnten profitieren von:",
+        "list": [
+          "konsistenteren Backups und Updates",
+          "klareren Sicherheitsrichtlinien",
+          "einem sichereren Prozess für Altgeräte und Datenlöschung"
+        ]
+      },
+      "score_60": {
+        "title": "Sie sind auf dem richtigen Weg",
+        "message": "Ihr IT-Setup funktioniert einigermaßen gut und Sie haben bereits mehrere gute Praktiken eingeführt. Mit ein paar Verbesserungen können Sie Ihre Systeme sicherer, stabiler und einfacher zu verwalten machen.",
+        "subtitle": "Vielleicht möchten Sie Bereiche stärken wie:",
+        "list": [
+          "proaktives Monitoring",
+          "klarere Verantwortlichkeiten",
+          "bessere langfristige Planung für Geräte und Daten"
+        ]
+      },
+      "score_80": {
+        "title": "Kleine Verbesserungen möglich",
+        "message": "Ihr IT-Setup ist in gutem Zustand. Die meisten wesentlichen Bereiche sind abgedeckt und Ihr Unternehmen ist gut geschützt. Es gibt nur wenige Möglichkeiten, die Effizienz zu steigern und zukünftige Risiken zu reduzieren.",
+        "subtitle": "Sie könnten profitieren von:",
+        "list": [
+          "Feinabstimmung der Sicherheitsprozesse",
+          "Verbesserung der Dokumentation und Compliance",
+          "Planung des Geräte-Lebenszyklus"
+        ]
+      },
+      "score_100": {
+        "title": "Hervorragende IT-Gesundheit",
+        "message": "Ihre Antworten deuten darauf hin, dass Ihr IT-Setup gut verwaltet, sicher und klar strukturiert ist. Das ist eine großartige Ausgangslage.",
+        "subtitle": "Sie haben bereits starke Praktiken etabliert in den Bereichen:",
+        "list": [
+          "Backups und Updates",
+          "Gerätesicherheit",
+          "Verantwortungsbewusster Umgang mit Daten"
+        ]
+      },
+      "description": "Erhalten Sie jetzt Ihre detaillierte Scorecard per E-Mail mit individuellen Empfehlungen und einem kostenlosen Rückruf von unserem IT-Experten.",
+      "privacy_policy": "Ich stimme der Datenschutzerklärung zu",
+      "textA": "IT-Management kann Ihnen helfen, diese Bereiche mit klarer Unterstützung abzudecken.",
+      "textB": "Selbst starke Setups profitieren von einer regelmäßigen Überprüfung, insbesondere wenn Unternehmen wachsen. Falls Sie jemals Unterstützung, zertifizierte Löschung oder einen vertrauenswürdigen IT-Partner benötigen, sind wir für Sie da."
+    },
+    "button": {
+      "back": "Vorherige Frage",
+      "managed": "IT-Management entdecken",
+      "consultation": "Beratung anfragen",
+      "retake": "Check wiederholen",
+      "backHome": "Zurück",
+      "close": "Schließen",
+      "start": "Starten"
+    }
+  },
+  "Accordion": {
+    "sections": {
+      "security": {
+        "id": "01",
+        "title": "Sicherheit und Schutz",
+        "bullets": [
+          "Cybersicherheit",
+          "Notfallwiederherstellung und Backups",
+          "Datenschutz und Compliance"
+        ]
+      },
+      "systems": {
+        "id": "02",
+        "title": "Systeme und Infrastruktur",
+        "bullets": [
+          "Netzwerkmanagement",
+          "Microsoft 365 Einrichtung und Support",
+          "Geräte- und Benutzerverwaltung"
+        ]
+      },
+      "projects": {
+        "id": "03",
+        "title": "Projekte und Entwicklung",
+        "bullets": [
+          "IT-Projektmanagement",
+          "Website- und Anwendungsentwicklung",
+          "Systemverbesserungen und Migrationen"
+        ]
+      },
+      "lifecycle": {
+        "id": "04",
+        "title": "Geräte-Lebenszyklus",
+        "bullets": [
+          "Zertifizierte Datenlöschung",
+          "Sichere Geräteentsorgung",
+          "Hardware-Wiederverwendung und Recycling"
+        ]
+      }
+    }
+  },
+  "Marquee": {
+    "items": ["EINFACH.", "SICHER.", "MÜHELOS."]
+  },
+  "PackagesTable": {
+    "headers": ["Essential", "Professional"],
+    "features": [
+      {
+        "text": "Verwalteter Antivirus- & Ransomware-Schutz",
+        "essential": true,
+        "professional": true
+      },
+      {
+        "text": "Tägliche oder wöchentliche Sicherung der Computer Ihrer Mitarbeiter",
+        "essential": true,
+        "professional": true
+      },
+      {
+        "text": "Automatische Betriebssystem-Updates & Patches",
+        "essential": true,
+        "professional": true
+      },
+      {
+        "text": "Monatlicher Leistungsbericht",
+        "essential": true,
+        "professional": true
+      },
+      {
+        "text": "E-Mail-Support",
+        "essential": true,
+        "professional": true
+      },
+      {
+        "text": "SaaS-Backup für Patientendaten (M365 & Google)",
+        "essential": false,
+        "professional": true
+      },
+      {
+        "text": "Microsoft 365 Verwaltung",
+        "essential": false,
+        "professional": true
+      },
+      {
+        "text": "Mobile Geräteverwaltung (MDM)",
+        "essential": false,
+        "professional": true
+      },
+      {
+        "text": "Detaillierter Status- & Compliance-Bericht",
+        "essential": false,
+        "professional": true
+      },
+      {
+        "text": "Priorisierter Telefon- & Remote-Support",
+        "essential": false,
+        "professional": true
+      }
+    ]
+  },
+  "PackageConfig": {
+    "recommended": "Empfohlen",
+    "viewFeatures": "Alle Funktionen anzeigen",
+    "opBasic": "Basic",
+    "opStandard": "Business Standard",
+    "opStandardShort": "Standard",
+    "opPremium": "Business Premium",
+    "opPremiumShort": "Premium",
+    "oneTime": "einmalig",
+    "includes": "Beinhaltet",
+    "estimate": "Ihr Kostenvoranschlag",
+    "monthly": "Monatlicher Gesamtpreis",
+    "oneT": "Einmalige Kosten",
+    "total": "Gesamtkosten",
+    "request": "Dieses Paket anfordern",
+    "vat": "Alle Preise verstehen sich zzgl. MwSt.",
+    "disclaimer": "Monatliche Services können mit einer Frist gekündigt werden. Einmalprojekte werden im Voraus klar angeboten.",
+    "subtitleA": "Support-Paket:",
+    "subtitleB": "Monatliche Add-ons:",
+    "subtitleC": "Einmalige Projekte:",
+    "essential": {
+      "type": "Essential",
+      "description": "Für kleine Teams, die schnelle und zuverlässige IT-Hilfe benötigen",
+      "price": "€29 / Benutzer / Monat",
+      "text": "Inklusive Basis-Support und grundlegendem Schutz",
+      "mobileTxt": "Beinhaltet Basis-Support und grundlegenden Schutz"
+    },
+    "professional": {
+      "type": "Professional",
+      "description": "Für wachsende Unternehmen, die proaktiven Support und stärkere Sicherheit wünschen",
+      "price": "€39 / Benutzer / Monat",
+      "text": "Inklusive Überwachung, Backups und Arbeitsplatzmanagement",
+      "mobileTxt": "Beinhaltet Monitoring, Backups und Workplace-Management"
+    },
+    "labelA": "Microsoft 365 Lizenzen",
+    "labelB": "Microsoft 365 Verwaltung",
+    "labelC": "Anzahl:",
+    "addons": {
+      "typeA": "Branding-Paket",
+      "descriptionA": "Eine klare und konsistente Markenbasis",
+      "listA": [
+        "Logo-Verfeinerungen",
+        "grundlegende Markenrichtlinien",
+        "wesentliche Vorlagen für den geschäftlichen Gebrauch"
+      ],
+      "typeB": "Asset-Paket",
+      "descriptionB": "Professionelle Materialien für Ihre Geschäftskommunikation",
+      "listB": [
+        "Präsentationsvorlagen",
+        "Dokument- und E-Mail-Assets",
+        "visuelle Konsistenz über alle Kanäle hinweg"
+      ],
+      "typeC": "Webdesign-Paket",
+      "descriptionC": "Eine moderne Website, die zu Ihrem Unternehmen passt und zuverlässig funktioniert",
+      "listC": [
+        "professionelles Design und Entwicklung",
+        "responsive und DSGVO-konforme Einrichtung",
+        "Launch-Support und Übergabe"
+      ]
+    }
+  }
+}

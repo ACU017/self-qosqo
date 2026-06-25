@@ -1,0 +1,368 @@
+.sectionContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  margin: 0 auto;
+  padding: 50px 0;
+  background-color: var(--color-primary);
+}
+.contentContainerA {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 200px;
+  padding: 54px 140px;
+  margin: 240px 0;
+}
+.headerContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 32px;
+  width: 100%;
+}
+.headerContainer h2 {
+  font-family: var(--font-family-titles);
+  font-size: var(--font-title-xl);
+  width: 75%;
+}
+.headerContainer h3 {
+  font-family: var(--font-family-base);
+  font-size: var(--font-p-m);
+  line-height: 30px;
+  width: 80%;
+}
+.accordionContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 22px;
+  width: 100%;
+}
+.btnAccordion {
+  width: fit-content !important;
+  font-size: var(--font-subt-xs) !important;
+}
+.contentContainerB {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  padding: 54px 0px;
+  background-color: var(--content-secondary);
+  width: 100%;
+}
+.cardContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  max-width: 550px;
+  font-family: var(--font-family-base);
+  color: var(--content-primary);
+}
+.cardContainer h4 {
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-subt-l);
+}
+.cardContainer p {
+  font-weight: var(--font-weight-regular);
+  font-size: var(--font-p-m);
+}
+.highlight {
+  color: var(--accent-color-secondary);
+}
+.marqueeContainer {
+  width: 100%;
+  margin-top: 240px;
+  overflow: hidden;
+}
+
+/* ==========================================
+   BREAKPOINTS 
+   ========================================== */
+
+/* --- SMALLER MOBILES --- */
+@media (max-width: 345px) {
+  .sectionContainer {
+    padding: 0px 0;
+  }
+  .contentContainerA {
+    flex-direction: column;
+    justify-content: center;
+    gap: 50px;
+    padding: 54px 10px;
+    margin: 100px 0;
+  }
+  .headerContainer {
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+  }
+  .headerContainer h2 {
+    font-size: var(--font-title-l);
+    width: 100%;
+  }
+  .headerContainer h3 {
+    width: 100%;
+  }
+  .accordionContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 22px;
+    width: 100%;
+  }
+  .btnAccordion {
+    width: 100% !important;
+
+    font-size: var(--font-p-s);
+  }
+  .contentContainerB {
+    flex-direction: column;
+    justify-content: center;
+    padding: 54px 10px;
+    gap: 54px;
+  }
+  .cardContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+  }
+  .cardContainer h4 {
+    font-size: var(--font-subt-l);
+  }
+  .cardContainer p {
+    font-size: var(--font-subt-xs);
+  }
+  .marqueeContainer {
+    width: 100%;
+    margin-top: 100px;
+    overflow: hidden;
+  }
+}
+
+/* --- MOBILE ---  */
+@media (min-width: 346px) and (max-width: 480px) {
+  .sectionContainer {
+    padding: 0px 0;
+  }
+  .contentContainerA {
+    flex-direction: column;
+    justify-content: center;
+    gap: 50px;
+    padding: 54px 10px;
+    margin: 100px 0;
+  }
+  .headerContainer {
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+  }
+  .headerContainer h2 {
+    font-size: var(--font-title-l);
+    width: 100%;
+  }
+  .headerContainer h3 {
+    width: 100%;
+  }
+  .accordionContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 22px;
+    width: 100%;
+  }
+  .btnAccordion {
+    width: 100% !important;
+    font-size: var(--font-p-s);
+  }
+  .contentContainerB {
+    flex-direction: column;
+    justify-content: center;
+    padding: 54px 10px;
+    gap: 54px;
+  }
+  .cardContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+  }
+  .cardContainer h4 {
+    font-size: var(--font-subt-l);
+  }
+  .cardContainer p {
+    font-size: var(--font-subt-xs);
+  }
+  .marqueeContainer {
+    width: 100%;
+    margin-top: 100px;
+    overflow: hidden;
+  }
+}
+/* --- MOBILE LARGE / PHABLETS ---  */
+@media screen and (min-width: 481px) and (max-width: 767px) {
+  .sectionContainer {
+    padding: 0px 0;
+  }
+  .contentContainerA {
+    gap: 30px;
+    padding: 0px 20px;
+    margin: 200px 0;
+    width: 100%;
+  }
+  .headerContainer {
+    gap: 0px;
+    width: 100%;
+  }
+  .headerContainer h2 {
+    font-size: var(--font-title-l);
+    width: 100%;
+  }
+  .headerContainer h3 {
+    width: 100%;
+  }
+  .accordionContainer {
+    width: 100%;
+  }
+  .btnAccordion {
+    width: 90%;
+    font-size: var(--font-p-s);
+  }
+  .contentContainerB {
+    padding: 54px 10px;
+    gap: 20px;
+  }
+  .cardContainer h4 {
+    font-size: var(--font-subt-m);
+  }
+  .cardContainer p {
+    font-size: var(--font-p-s);
+  }
+  .marqueeContainer {
+    width: 100%;
+    margin-top: 200px;
+    overflow: hidden;
+  }
+  .sectionContainer {
+    padding: 0px 0;
+  }
+  .contentContainerA {
+    flex-direction: column;
+    justify-content: center;
+    gap: 50px;
+    padding: 54px 10px;
+    margin: 100px 0;
+  }
+  .headerContainer {
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+  }
+  .headerContainer h2 {
+    font-size: var(--font-title-l);
+    width: 100%;
+  }
+  .headerContainer h3 {
+    width: 100%;
+  }
+  .accordionContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 22px;
+    width: 100%;
+  }
+  .btnAccordion {
+    width: 90%;
+    font-size: var(--font-p-s);
+  }
+  .contentContainerB {
+    flex-direction: column;
+    justify-content: center;
+    padding: 54px 10px;
+      gap: 54px;
+  }
+  .cardContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+  }
+  .cardContainer h4 {
+    font-size: var(--font-subt-l);
+  }
+  .cardContainer p {
+    font-size: var(--font-subt-xs);
+  }
+  .marqueeContainer {
+    width: 100%;
+    margin-top: 100px;
+    overflow: hidden;
+  }
+}
+
+/* ---  TABLETS PORTRAIT ---  */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+  .sectionContainer {
+    padding: 0px 0;
+  }
+  .contentContainerA {
+    gap: 30px;
+    padding: 0px 20px;
+    margin: 200px 0;
+    width: 100%;
+  }
+  .headerContainer {
+    gap: 0px;
+    width: 100%;
+  }
+  .headerContainer h2 {
+    font-size: var(--font-title-l);
+    width: 100%;
+  }
+  .headerContainer h3 {
+    width: 100%;
+  }
+  .accordionContainer {
+    width: 100%;
+  }
+  .btnAccordion {
+    width: 90%;
+    font-size: var(--font-p-s);
+  }
+  .contentContainerB {
+    padding: 54px 10px;
+    gap: 20px;
+  }
+  .cardContainer h4 {
+    font-size: var(--font-subt-m);
+  }
+  .cardContainer p {
+    font-size: var(--font-p-s);
+  }
+  .marqueeContainer {
+    width: 100%;
+    margin-top: 200px;
+    overflow: hidden;
+  }
+}
+
+/* --- 5. DESKTOP WIDER --- */
+@media (min-width: 1440px) {
+}
+/* 6.LANDSCAPE*/
+@media (max-height: 480px) and (orientation: landscape) {
+}

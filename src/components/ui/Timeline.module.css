@@ -1,0 +1,561 @@
+.timelineContainer {
+  position: relative;
+  width: 100%;
+}
+
+/*---CARDS---*/
+.timelineContainer[data-variant="cards"] .line {
+  background-color: var(--color-primary);
+  position: absolute;
+  top: -20px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  transform: translateY(-50%);
+}
+.timelineContainer[data-variant="cards"] .dot {
+  margin-top: -24px;
+  margin-left: 85px;
+  width: 10px;
+  height: 10px;
+  background-color: var(--color-primary);
+  border-radius: 50%;
+}
+.timelineContainer[data-variant="cards"] .step {
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.timelineContainer[data-variant="cards"] .stepsRow {
+  position: relative;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: 0px;
+}
+.card {
+  display: flex;
+  padding: 32px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 4px;
+  background: var(--color-primary);
+  width: 160px;
+  height: 130px;
+  margin-top: 16px;
+}
+.cardText {
+  font-family: var(--font-family-base);
+  font-size: var(--font-subt-xs);
+  font-weight: 400;
+  color: var(--content-primary);
+}
+
+/*---DOTS---*/
+.timelineContainer[data-variant="dots"] .line {
+  background-color: #442c74;
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 2px;
+  transform: translateY(-50%);
+}
+.timelineContainer[data-variant="dots"] .dot {
+  width: 12px;
+  height: 12px;
+  background-color: #442c74;
+  border-radius: 50%;
+}
+.timelineContainer[data-variant="dots"] .step {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px !important;
+  width: fit-content;
+}
+.timelineContainer[data-variant="dots"] .stepsRow {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px 10px;
+}
+.topLabel {
+  color: #442c74;
+  font-family: var(--font-family-base);
+  font-size: var(--font-subt-xs);
+  font-weight: 400;
+}
+.bottomLabel {
+  color: var(--content-tetriary);
+  font-family: var(--font-family-base);
+  font-size: var(--font-p-s);
+  font-weight: 400;
+  align-self: center !important;
+  text-align: center !important;
+}
+
+/*---NUMBERS---*/
+.timelineContainer[data-variant="numbers"] .line {
+  background-color: var(--color-primary);
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 2px;
+  transform: translateY(-50%);
+}
+.timelineContainer[data-variant="numbers"] .stepsRow {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 130px;
+}
+.numberBox {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 59px;
+  height: 48px;
+  padding: 12px 8px;
+  border-radius: 6px;
+  background-color: var(--color-primary);
+  color: var(--content-primary);
+  font-family: var(--font-family-titles);
+  font-size: var(--font-title-s);
+  font-weight: var(--font-weight-regular);
+  flex-shrink: 0;
+}
+/* ==========================================
+   BREAKPOINTS 
+   ========================================== */
+
+/* --- SMALLER MOBILES --- */
+@media (max-width: 345px) {
+  /*---CARDS---*/
+  .timelineContainer[data-variant="cards"] .stepsRow {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    padding-left: 32px;
+  }
+  .timelineContainer[data-variant="cards"] .line {
+    width: 2px;
+    height: 100%;
+    top: 0;
+    left: 10px;
+    right: auto;
+    transform: none;
+    transform-origin: top;
+  }
+  .timelineContainer[data-variant="cards"] .dot {
+    display: flex;
+    position: absolute;
+    left: -27px;
+    top: 50%;
+    margin-top: 0;
+    margin-left: 0;
+  }
+  .timelineContainer[data-variant="cards"] .step {
+    position: relative;
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+  }
+  .card {
+    width: 100%;
+    height: auto;
+    padding: 20px;
+    margin-top: 0;
+  }
+  /*---DOTS---*/
+  .timelineContainer[data-variant="dots"] .bottomLabel {
+    order: 1;
+  }
+  .timelineContainer[data-variant="dots"] .dot {
+    order: 2;
+  }
+  .timelineContainer[data-variant="dots"] .topLabel {
+    order: 3;
+  }
+  .timelineContainer[data-variant="dots"] .step {
+    display: grid;
+    grid-template-columns: 1fr 20px 1fr;
+    align-items: center;
+    width: 100%;
+  }
+
+  .timelineContainer[data-variant="dots"] .bottomLabel {
+    grid-column: 1;
+    text-align: right;
+    position: relative;
+    left: auto;
+    right: auto;
+    white-space: nowrap;
+  }
+
+  .timelineContainer[data-variant="dots"] .dot {
+    grid-column: 2;
+    position: relative;
+    left: auto;
+    right: auto;
+    top: auto;
+    transform: none;
+    justify-self: center;
+  }
+
+  .timelineContainer[data-variant="dots"] .topLabel {
+    grid-column: 3;
+    position: relative;
+  }
+
+  .timelineContainer[data-variant="dots"] .stepsRow {
+    flex-direction: column;
+    gap: 22px;
+    padding: 0;
+    width: 100%;
+  }
+
+  .timelineContainer[data-variant="dots"] .line {
+    width: 2px;
+    height: 100%;
+    top: 0;
+    left: calc(50% - 1px);
+    right: auto;
+    transform: none;
+  }
+  /*---NUMBERS---*/
+  .timelineContainer[data-variant="numbers"] .stepsRow {
+    flex-direction: column;
+    align-items: flex-start;
+    padding-left: 0px;
+    gap: 32px;
+  }
+  .timelineContainer[data-variant="numbers"] .line {
+    width: 2px;
+    height: 100%;
+    top: 0;
+    bottom: 0;
+    left: 15%;
+    right: auto;
+    transform: none;
+    transform-origin: top;
+  }
+  .timelineContainer[data-variant="numbers"] .step {
+    position: relative;
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+    padding-bottom: 135px;
+  }
+  .timelineContainer {
+    height: 100%;
+    width: fit-content;
+  }
+  .stepsRow {
+    height: 100%;
+  }
+}
+
+/* --- MOBILE --- */
+@media (min-width: 346px) and (max-width: 480px) {
+  /*---CARDS---*/
+  .timelineContainer[data-variant="cards"] .stepsRow {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    padding-left: 32px;
+  }
+  .timelineContainer[data-variant="cards"] .line {
+    width: 2px;
+    height: 100%;
+    top: 0;
+    left: 10px;
+    right: auto;
+    transform: none;
+    transform-origin: top;
+  }
+  .timelineContainer[data-variant="cards"] .dot {
+    display: flex;
+    position: absolute;
+    left: -27px;
+    top: 50%;
+    margin-top: 0;
+    margin-left: 0;
+  }
+  .timelineContainer[data-variant="cards"] .step {
+    position: relative;
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+  }
+  .card {
+    width: 100%;
+    height: auto;
+    padding: 22px;
+    margin-top: 0;
+  }
+
+  /*---DOTS---*/
+  .timelineContainer[data-variant="dots"] .bottomLabel {
+    order: 1;
+  }
+  .timelineContainer[data-variant="dots"] .dot {
+    order: 2;
+  }
+  .timelineContainer[data-variant="dots"] .topLabel {
+    order: 3;
+  }
+  .timelineContainer[data-variant="dots"] .step {
+    display: grid;
+    grid-template-columns: 1fr 20px 1fr;
+    align-items: center;
+    width: 100%;
+  }
+
+  .timelineContainer[data-variant="dots"] .bottomLabel {
+    grid-column: 1;
+    text-align: right;
+    position: relative;
+    left: auto;
+    right: auto;
+    white-space: nowrap;
+  }
+
+  .timelineContainer[data-variant="dots"] .dot {
+    grid-column: 2;
+    position: relative;
+    left: auto;
+    right: auto;
+    top: auto;
+    transform: none;
+    justify-self: center;
+  }
+
+  .timelineContainer[data-variant="dots"] .topLabel {
+    grid-column: 3;
+    position: relative;
+  }
+
+  .timelineContainer[data-variant="dots"] .stepsRow {
+    flex-direction: column;
+    gap: 22px;
+    padding: 0;
+    width: 100%;
+  }
+
+  .timelineContainer[data-variant="dots"] .line {
+    width: 2px;
+    height: 100%;
+    top: 0;
+    left: calc(50% - 1px);
+    right: auto;
+    transform: none;
+  }
+  /*---NUMBERS---*/
+  .timelineContainer[data-variant="numbers"] .stepsRow {
+    flex-direction: column;
+    align-items: flex-start;
+    padding-left: 0px;
+    gap: 32px;
+  }
+  .timelineContainer[data-variant="numbers"] .line {
+    width: 2px;
+    height: 100%;
+    top: 0;
+    bottom: 0;
+    left: 15%;
+    right: auto;
+    transform: none;
+    transform-origin: top;
+  }
+  .timelineContainer[data-variant="numbers"] .step {
+    position: relative;
+    flex-direction: row;
+    align-items: center;
+    padding-bottom: 135px;
+    gap: 16px;
+    width: 100%;
+  }
+  .timelineContainer {
+    height: 100%;
+    width: fit-content;
+  }
+  .stepsRow {
+    height: 100%;
+  }
+}
+
+/* --- MOBILE LARGE / PHABLETS --- */
+@media screen and (min-width: 481px) and (max-width: 767px) {
+  /*---CARDS---*/
+  .timelineContainer[data-variant="cards"] .stepsRow {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    padding-left: 32px;
+  }
+  .timelineContainer[data-variant="cards"] .line {
+    width: 2px;
+    height: 100%;
+    top: 0;
+    left: 10px;
+    right: auto;
+    transform: none;
+    transform-origin: top;
+  }
+  .timelineContainer[data-variant="cards"] .dot {
+    display: flex;
+    position: absolute;
+    left: -27px;
+    top: 50%;
+    margin-top: 0;
+    margin-left: 0;
+  }
+  .timelineContainer[data-variant="cards"] .step {
+    position: relative;
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+  }
+  .card {
+    width: 100%;
+    height: auto;
+    padding: 22px;
+    margin-top: 0;
+  }
+  /*---DOTS---*/
+  .timelineContainer[data-variant="dots"] .stepsRow {
+    flex-direction: column;
+    align-items: flex-start;
+    padding-left: 40%;
+    gap: 32px;
+  }
+  .timelineContainer[data-variant="dots"] .line {
+    width: 2px;
+    height: 100%;
+    top: 0;
+    left: 30%;
+    right: auto;
+    transform: none;
+    transform-origin: top;
+  }
+  .timelineContainer[data-variant="dots"] .step {
+    display: grid;
+    grid-template-columns: 80px 20px 1fr;
+    align-items: center;
+  }
+  .timelineContainer[data-variant="dots"] .dot {
+    position: absolute;
+    left: -50px;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+  .timelineContainer[data-variant="dots"] .bottomLabel {
+    width: 100px;
+    text-align: left !important;
+    position: relative;
+    right: 240px;
+    white-space: nowrap;
+  }
+  .topLabel {
+    margin-left: 0;
+  }
+  .timelineContainer {
+    width: 100% !important;
+    margin: 0 auto;
+  }
+  /*---NUMBERS---*/
+  .timelineContainer[data-variant="numbers"] .stepsRow {
+    flex-direction: column;
+    align-items: flex-start;
+    padding-left: 0px;
+    gap: 32px;
+  }
+  .timelineContainer[data-variant="numbers"] .line {
+    width: 2px;
+    height: 100%;
+    top: 0;
+    bottom: 0;
+    left: 15%;
+    right: auto;
+    transform: none;
+    transform-origin: top;
+  }
+  .timelineContainer[data-variant="numbers"] .step {
+    position: relative;
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+    padding-bottom: 135px;
+  }
+  .timelineContainer {
+    height: 100%;
+    width: fit-content;
+  }
+  .stepsRow {
+    height: 100%;
+  }
+}
+
+/* --- TABLETS PORTRAIT --- */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+  /*---CARDS---*/
+  .timelineContainer[data-variant="cards"] .dot {
+    margin-left: 65px;
+  }
+  .card {
+    padding: 22px;
+    width: 135px;
+    height: 110px;
+  }
+  .timelineContainer[data-variant="cards"] .dot {
+    top: 20%;
+  }
+
+  /*---DOTS---*/
+  .timelineContainer[data-variant="dots"] .stepsRow {
+    padding: 0 8px;
+  }
+  /*---NUMBERS---*/
+  .timelineContainer[data-variant="numbers"] .stepsRow {
+    flex-direction: column;
+    align-items: flex-start;
+    padding-left: 0px;
+    gap: 32px;
+  }
+  .timelineContainer[data-variant="numbers"] .line {
+    width: 2px;
+    height: 100%;
+    top: 0;
+    bottom: 0;
+    left: 15%;
+    right: auto;
+    transform: none;
+    transform-origin: top;
+  }
+  .timelineContainer[data-variant="numbers"] .step {
+    position: relative;
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+  }
+  .timelineContainer {
+    height: 100%;
+    width: fit-content;
+  }
+  .stepsRow {
+    height: 100%;
+  }
+}

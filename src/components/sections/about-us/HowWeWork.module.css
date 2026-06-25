@@ -1,0 +1,196 @@
+.sectionContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 98px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0px 98px 224px;
+}
+.headerContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+  color: var(--content-primary);
+  width: 100%;
+}
+.headerContainer h2 {
+  font-family: var(--font-family-titles);
+  font-size: var(--font-title-xl);
+}
+.headerContainer h3 {
+  font-family: var(--font-family-base);
+  font-size: var(--font-p-m);
+  line-height: 30px;
+  margin: 0;
+  width: 50%;
+  text-align: center;
+}
+.contentContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+  padding: 0 98px;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center !important;
+  gap: 0px;
+  align-self: stretch !important;
+  text-align: center !important;
+  height: 275px !important;
+  padding: 32px 42px !important;
+}
+.card :global(.card-title) {
+  text-align: center;
+  font-family: var(--font-family-base);
+  font-size: var(--font-p-m);
+  font-weight: var(--font-weight-medium);
+  margin-bottom: 22px;
+}
+.card :global(.card-text) {
+  font-family: var(--font-family-base);
+  font-size: var(--font-p-s);
+  font-weight: var(--font-weight-regular);
+}
+
+/* ==========================================
+   BREAKPOINTS 
+   ========================================== */
+
+/* --- SMALLER MOBILES --- */
+@media (max-width: 345px) {
+  .sectionContainer {
+    gap: 54px;
+    padding: 0px 20px 186px;
+    flex-direction: column;
+  }
+  .headerContainer {
+    gap: 22px;
+    width: 100%;
+  }
+  .headerContainer h2 {
+    font-size: var(--font-title-l);
+    width: 100%;
+  }
+  .headerContainer h3 {
+    font-size: var(--font-p-m);
+    width: 100%;
+    text-align: left;
+  }
+  .contentContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+    padding: 0px;
+  }
+  .card {
+    width: 100%;
+  }
+}
+
+/* --- MOBILE ---  */
+@media (min-width: 346px) and (max-width: 480px) {
+  .sectionContainer {
+    gap: 54px;
+    padding: 0px 20px 186px;
+    flex-direction: column;
+  }
+  .headerContainer {
+    gap: 22px;
+    width: 100% !important;
+  }
+  .headerContainer h2 {
+    font-size: var(--font-title-l);
+    width: 100% !important;
+  }
+  .headerContainer h3 {
+    font-size: var(--font-p-m);
+    width: 100% !important;
+    text-align: left;
+  }
+  .contentContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+    padding: 0px;
+  }
+  .card {
+    width: 100%;
+  }
+}
+/* --- MOBILE LARGE / PHABLETS ---  */
+@media screen and (min-width: 481px) and (max-width: 767px) {
+    .sectionContainer {
+    gap: 54px;
+    padding: 0px 20px 186px;
+    flex-direction: column;
+  }
+  .headerContainer {
+    gap: 22px;
+    width: 100% !important;
+  }
+  .headerContainer h2 {
+    font-size: var(--font-title-l);
+    width: 100% !important;
+  }
+  .headerContainer h3 {
+    font-size: var(--font-p-m);
+    width: 100% !important;
+    text-align: left;
+  }
+  .contentContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+    padding: 0px;
+  }
+  .card {
+    width: 100%;
+  }
+}
+
+/* ---  TABLETS PORTRAIT ---  */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+    .sectionContainer {
+    gap: 54px;
+    padding: 0px 40px 186px;
+    flex-direction: column;
+  }
+  .headerContainer {
+    gap: 22px;
+    width: 100% !important;
+  }
+  .headerContainer h2 {
+    font-size: var(--font-title-l);
+    width: 100% !important;
+    text-align: center;
+  }
+  .headerContainer h3 {
+    font-size: var(--font-p-m);
+    width: 100% !important;
+  }
+  .contentContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+    padding: 0px;
+  }
+  .card {
+    width: 100%;
+  }
+}
+
+/* --- 5. DESKTOP WIDER --- */
+@media (min-width: 1440px) {
+}
+/* 6.LANDSCAPE*/
+@media (max-height: 480px) and (orientation: landscape) {
+}

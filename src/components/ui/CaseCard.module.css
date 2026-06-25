@@ -1,0 +1,98 @@
+.cardContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-radius: 6px;
+  background-color: var(--content-secondary);
+  padding: 42px 0;
+}
+.topContent,
+.bottomContent {
+  padding: 0 42px;
+  color: var(--content-primary);
+  font-family: var(--font-family-base);
+  text-align: right;
+}
+.badgeTxt {
+  font-size: var(--font-p-s);
+  border-radius: 40px;
+  background-color: var(--color-primary);
+  padding: 12px 24px;
+  text-align: center;
+  margin-bottom: 5px;
+}
+.bold {
+  font-size: var(--font-subt-l);
+  font-weight: 700;
+  margin: 10px 0px;
+}
+.normal {
+  font-size: var(--font-subt-xs);
+}
+.bottomContent ul{
+    margin: 0;
+    padding: 0;
+}
+.bottomContent li{
+    margin: 0;
+    padding: 0;
+}
+/* ==========================================
+   BREAKPOINTS 
+   ========================================== */
+
+/* --- SMALLER MOBILES --- */
+@media (max-width: 345px) {
+  .cardContainer {
+    padding: 22px 0;
+    height: auto;
+  }
+  .topContent,
+  .bottomContent {
+    padding: 0 22px;
+    text-align: left;
+  }
+}
+
+/* --- MOBILE ---  */
+@media (min-width: 346px) and (max-width: 480px) {
+  .cardContainer {
+    padding: 22px 0;
+    height: auto;
+  }
+  .topContent,
+  .bottomContent {
+    padding: 0 22px;
+    text-align: left;
+  }
+}
+/* --- MOBILE LARGE / PHABLETS ---  */
+@media screen and (min-width: 481px) and (max-width: 767px) {
+  .cardContainer {
+    padding: 22px 0;
+  }
+  .topContent,
+  .bottomContent {
+    padding: 0 22px;
+    text-align: left;
+  }
+}
+
+/* ---  TABLETS PORTRAIT ---  */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+  .cardContainer {
+    padding: 22px 0;
+    height: auto;
+  }
+  .topContent,
+  .bottomContent {
+    padding: 0 22px;
+  }
+}
+
+/* --- 5. DESKTOP WIDER --- */
+@media (min-width: 1440px) {
+}
+/* 6.LANDSCAPE*/
+@media (max-height: 480px) and (orientation: landscape) {
+}

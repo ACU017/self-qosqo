@@ -1,0 +1,246 @@
+.sectionContainer {
+  width: 100%;
+  position: relative;
+  overflow: clip;
+  padding: 98px 0;
+  margin: 0 auto;
+}
+.bcgImage {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover;
+  z-index: -1;
+}
+.contentContainer {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  padding: 0 98px;
+}
+.top {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 150px;
+}
+.headerContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 32px;
+  width: 50%;
+  text-align: left;
+  color: var(--content-primary);
+}
+.headerContainer h2 {
+  font-family: var(--font-family-titles);
+  font-size: var(--font-title-xl);
+  width: 75%;
+}
+.headerContainer h3 {
+  font-family: var(--font-family-base);
+  font-size: var(--font-p-m);
+  line-height: 30px;
+  width: 80%;
+}
+.formContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center;
+  width: 80%;
+  color: var(--content-primary);
+  background-color: var(--background-primary);
+  padding: 44px 64px;
+  border: 1px solid var(--color-primary);
+  border-radius: 6px;
+}
+.lightText {
+  font-family: var(--font-family-base);
+  font-size: var(--font-p-s);
+  color: var(--content-tetriary);
+  text-align: center;
+  margin-top: 10px;
+}
+.bottomContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  align-self: stretch;
+  gap: 32px;
+  width: 30%;
+  color: var(--content-primary);
+  font-family: var(--font-family-base);
+}
+.bottomContainer h4 {
+  font-size: var(--font-subt-l);
+  font-weight: var(--font-weight-bold);
+}
+.bottomContainer p {
+  font-size: var(--font-p-m);
+  font-weight: var(--font-weight-regular);
+}
+
+/* ==========================================
+   BREAKPOINTS 
+   ========================================== */
+
+/* --- SMALLER MOBILES --- */
+@media (max-width: 345px) {
+  .sectionContainer {
+    padding: 98px 0;
+  }
+  .contentContainer {
+    padding: 0 20px;
+  }
+  .top {
+    flex-direction: column;
+    gap: 50px;
+  }
+  .headerContainer {
+    width: 100%;
+  }
+  .headerContainer h2 {
+    font-size: var(--font-title-m);
+    width: 100%;
+  }
+  .headerContainer h3 {
+    font-size: var(--font-p-m);
+    width: 100%;
+  }
+  .formContainer {
+    width: 100%;
+    padding: 18px 22px;
+  }
+  .lightText {
+    font-family: var(--font-family-base);
+    font-size: var(--font-p-s);
+    color: var(--content-tetriary);
+    text-align: center;
+    margin-top: 10px;
+  }
+}
+
+/* --- MOBILE ---  */
+@media (min-width: 346px) and (max-width: 480px) {
+  .sectionContainer {
+    padding: 98px 0;
+  }
+  .contentContainer {
+    padding: 0 20px;
+  }
+  .top {
+    flex-direction: column;
+    gap: 50px;
+  }
+  .headerContainer {
+    width: 100%;
+  }
+  .headerContainer h2 {
+    font-size: var(--font-title-m);
+    width: 100%;
+  }
+  .headerContainer h3 {
+    font-size: var(--font-p-m);
+    width: 100%;
+  }
+  .formContainer {
+    width: 100%;
+    padding: 18px 22px;
+  }
+  .lightText {
+    font-family: var(--font-family-base);
+    font-size: var(--font-p-s);
+    color: var(--content-tetriary);
+    text-align: center;
+    margin-top: 10px;
+  }
+}
+/* --- MOBILE LARGE / PHABLETS ---  */
+@media screen and (min-width: 481px) and (max-width: 767px) {
+  .sectionContainer {
+    padding: 98px 0;
+  }
+  .contentContainer {
+    padding: 0 20px;
+  }
+  .top {
+    flex-direction: column;
+    gap: 50px;
+  }
+  .headerContainer {
+    width: 100%;
+  }
+  .headerContainer h2 {
+    font-size: var(--font-title-l);
+    width: 100%;
+  }
+  .headerContainer h3 {
+    font-size: var(--font-p-m);
+    width: 100%;
+  }
+  .formContainer {
+    width: 100%;
+    padding: 18px 22px;
+  }
+  .lightText {
+    font-family: var(--font-family-base);
+    font-size: var(--font-p-s);
+    color: var(--content-tetriary);
+    text-align: center;
+    margin-top: 10px;
+  }
+}
+
+/* ---  TABLETS PORTRAIT ---  */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+  .sectionContainer {
+    padding: 98px 0;
+  }
+  .contentContainer {
+    padding: 0 40px;
+  }
+  .top {
+    flex-direction: column;
+    gap: 50px;
+  }
+  .headerContainer {
+    width: 100%;
+  }
+  .headerContainer h2 {
+    font-size: var(--font-title-l);
+    width: 100%;
+  }
+  .headerContainer h3 {
+    font-size: var(--font-p-m);
+  }
+  .formContainer {
+    width: 100%;
+    padding: 18px 22px;
+  }
+  .lightText {
+    font-family: var(--font-family-base);
+    font-size: var(--font-p-s);
+    color: var(--content-tetriary);
+    text-align: center;
+    margin-top: 10px;
+  }
+
+}
+
+/* --- 5. DESKTOP WIDER --- */
+@media (min-width: 1440px) {
+}
+/* 6.LANDSCAPE*/
+@media (max-height: 480px) and (orientation: landscape) {
+}
